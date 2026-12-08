@@ -70,6 +70,9 @@ for f, mkt in (("raw/motion_ie.json", "IE"), ("raw/adlib_ie.json", "IE"), ("raw/
             m = mkt
         raw.append((r, m, f.split("/")[-1].split("_")[0] + ("_" + m.lower() if f.endswith(("motion_wide.json", "motion_heavy.json")) else ""), tier))
 hooks = jl("hooks.json", {})
+# OCR-tier hooks (src "ocr", 7 Dec 2026) were too garbled to use: keep them in hooks.json for reference but
+# leave them off the page, the Hooks tab and the gap list until they are read properly.
+hooks = {k: v for k, v in hooks.items() if v.get("src") != "ocr"}
 done = jl("media_done.json", {})
 msrc = jl("media_src.json", {})
 lang_review = jl("lang_review.json", {})
