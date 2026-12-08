@@ -48,8 +48,15 @@ WIDE_MKT = {"Oriel Magnesium": "IE", "Revive Collagen": "UK", "Gold Collagen": "
             "Your Heights": "UK", "Metagenics ANZ": "AU", "The Gut Co": "AU", "Naternal": "AU"}
 HEAVY = {"IM8", "Grüns", "Winks Sleep", "AG1", "Cymbiotika", "Seed", "Bloom Nutrition"}
 # brands removed from the build entirely (Ryan, 10 Nov 2026: Hello Klean not relevant)
-EXCLUDE_BRANDS = {"Hello Klean"}
+EXCLUDE_BRANDS = {"Hello Klean", "Her Vitality"}  # Her Vitality removed by Ryan, 7 Dec 2026
+# ads that mention vaginal dryness are removed entirely (Ryan, 7 Dec 2026), matched on ad copy, titles and on-screen text
+EXCLUDE_TOPIC = re.compile(r"vaginal-dryness|vagin\w*[\s-]+(dry|moisture)|dry\w*[\s-]+(down there|vagin)|vaginal\s*atrophy|revaree|her moisture", re.I)
+DRY = re.compile(r"\bdry(ness)?\b(?! ingredient| scoop)", re.I)
+NOT_DRY = re.compile(r"\bruns? dry\b|\bran dry\b", re.I)
+INTIMATE = re.compile(r"\b(sex|sexual|intima\w*|libido|lube|lubricant|in the mood|kill the mood|vagin\w*|vulva\w*|down there|painful sex|estrogen-free|feminine)\b", re.I)
 MARKETS = {"IE": "Ireland", "UK": "UK", "NA": "North America", "AU": "Australia"}
+HOOKS_ALL = jl("hooks.json", {})
+EXCLUDED_TOPIC = []
 raw = []
 for f, mkt in (("raw/motion_ie.json", "IE"), ("raw/adlib_ie.json", "IE"), ("raw/herology_ads.json", "IE"),
                ("raw/motion_uk.json", "UK"), ("raw/motion_na.json", "NA"), ("raw/motion_wide.json", None),
@@ -58,6 +65,14 @@ for f, mkt in (("raw/motion_ie.json", "IE"), ("raw/adlib_ie.json", "IE"), ("raw/
     for r in rows:
         r = list(r) + [None] * (12 - len(r))
         if r[1] in EXCLUDE_BRANDS:
+            continue
+        _h = HOOKS_ALL.get(r[0]) or {}
+        _txt = " ".join([" ".join(str(x[j] or "") for j in (0, 4, 7) if j < len(x)) for x in (r[10] or []) if isinstance(x, list)]
+                        + [str(_h.get("h") or ""), str(_h.get("o") or "")])
+        _dry = [m.start() for m in DRY.finditer(NOT_DRY.sub(" ", _txt))]
+        _int = [m.start() for m in INTIMATE.finditer(_txt)]
+        if EXCLUDE_TOPIC.search(_txt) or any(abs(d - i) < 160 for d in _dry for i in _int):
+            EXCLUDED_TOPIC.append([r[0], r[1]])
             continue
         tier = None
         if f.endswith(("motion_wide.json", "motion_heavy.json")):
@@ -774,6 +789,7 @@ for i, g in enumerate(GAPS[:8], 1):
     print(f"gap {i}: {g['title']} [{g['dim']}] H {g['herology']}% M {g['market']}% P {g['proven']}% score {g['score']}")
 print("markets", MKTLOG)
 print("card fix", CARDLOG)
+print("removed for vaginal dryness:", len(EXCLUDED_TOPIC), collections.Counter(b for _, b in EXCLUDED_TOPIC).most_common())
 print(f"cards {len(out)}  ads {len(ads)}  media jobs {len(jobs_u)}  video ads {len(hook_jobs)}  hooks on cards {sum(1 for c in out if c[F['hookKind']])}  media done {len(done)}")
 if SHOW_DOUBTFUL:
     json.dump(doubt, open("/tmp/cd_doubt.json", "w"), ensure_ascii=False, indent=0)

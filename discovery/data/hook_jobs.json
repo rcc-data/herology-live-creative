@@ -1967,26 +1967,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/create-wellness/6b022053d309144ebc3096d1/poster.jpg?v=20261207"
 },
 {
-"id": "6a8d7f1054d81c5891e7ab4b",
-"brand": "Bonafide",
-"proven": 407,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a8d7f1054d81c5891e7ab4b/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2137973203770622/6a8d7f1054d81c5891e7ab4b/a2aca3ea-dfc4-4bf8-824d-59e5f8dbf718.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a8d7f1054d81c5891e7ab4b/poster.jpg?v=20261207"
-},
-{
-"id": "6a810fe4bd1fb9616683a27d",
-"brand": "Bonafide",
-"proven": 400,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a27d/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1677855609984661/6a810fe4bd1fb9616683a27d/208e9d92-31da-4af5-aa09-c7457c99e57f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a27d/poster.jpg?v=20261207"
-},
-{
 "id": "6b1043ebd309144ebc45c7c0",
 "brand": "Create Wellness",
 "proven": 398,
@@ -2107,86 +2087,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/create-wellness/6b1043ebd309144ebc45c87c/poster.jpg?v=20261207"
 },
 {
-"id": "6acb27aa5c0724606c1d19cd",
-"brand": "Bonafide",
-"proven": 389,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6acb27aa5c0724606c1d19cd/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1756073032337207/6acb27aa5c0724606c1d19cd/66baa713-24f5-4c43-9a80-1512d0556847.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6acb27aa5c0724606c1d19cd/poster.jpg?v=20261207"
-},
-{
-"id": "6acb27aa5c0724606c1d19ce",
-"brand": "Bonafide",
-"proven": 389,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6acb27aa5c0724606c1d19ce/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1820893622252405/6acb27aa5c0724606c1d19ce/0991339a-3139-45a3-a4d8-4a2d143d5c02.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6acb27aa5c0724606c1d19ce/poster.jpg?v=20261207"
-},
-{
-"id": "6a810fe4bd1fb9616683a27e",
-"brand": "Bonafide",
-"proven": 385,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a27e/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1731683948064467/6a810fe4bd1fb9616683a27e/f6d3e24e-db01-4d33-9dcf-9f8379706e6e.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a27e/poster.jpg?v=20261207"
-},
-{
-"id": "6a810fe4bd1fb9616683a28a",
-"brand": "Bonafide",
-"proven": 376,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a28a/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2500881107008821/6a810fe4bd1fb9616683a28a/d5564ac7-060d-46f5-a75c-2a7fd60c23d1.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a28a/poster.jpg?v=20261207"
-},
-{
-"id": "6a810fe4bd1fb9616683a28b",
-"brand": "Bonafide",
-"proven": 376,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a28b/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2151683718790058/6a810fe4bd1fb9616683a28b/25ed1c4d-ac96-4339-9eb7-862c0f7ec190.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a28b/poster.jpg?v=20261207"
-},
-{
-"id": "6a810fe4bd1fb9616683a28c",
-"brand": "Bonafide",
-"proven": 376,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a28c/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2089066405018412/6a810fe4bd1fb9616683a28c/72670a86-5c01-4fb8-8972-04d5d84d30ac.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a28c/poster.jpg?v=20261207"
-},
-{
-"id": "6a810fe4bd1fb9616683a280",
-"brand": "Bonafide",
-"proven": 375,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a280/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1036079762471769/6a810fe4bd1fb9616683a280/90edc956-42c5-4687-ad99-ddf0f8d8a9f6.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe4bd1fb9616683a280/poster.jpg?v=20261207"
-},
-{
-"id": "6ad453271aa640195b76ca1d",
-"brand": "Bonafide",
-"proven": 363,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6ad453271aa640195b76ca1d/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1843236296670404/6ad453271aa640195b76ca1d/f385aa28-2956-4cc1-bd08-5f853e056ad1.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6ad453271aa640195b76ca1d/poster.jpg?v=20261207"
-},
-{
 "id": "6abb3f0667369d32ccc0f088",
 "brand": "Needed",
 "proven": 360,
@@ -2215,106 +2115,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1732108081205798/6aa4a5f1fce96c9e2551d76e/a02f0714-f8ea-472b-ba11-3d0b747e12b3.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/needed/6aa4a5f1fce96c9e2551d76e/poster.jpg?v=20261207"
-},
-{
-"id": "6b030c85d309144ebc355a2a",
-"brand": "Bonafide",
-"proven": 329,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a2a/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2186164202022078/6b030c85d309144ebc355a2a/8c9824ea-fbad-49f3-959e-73630bb9e56d.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a2a/poster.jpg?v=20261207"
-},
-{
-"id": "6b030c85d309144ebc355a35",
-"brand": "Bonafide",
-"proven": 329,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a35/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1455119346059870/6b030c85d309144ebc355a35/3203e4e9-e834-4d8a-a2e9-a3b0144cb4bb.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a35/poster.jpg?v=20261207"
-},
-{
-"id": "6b030c85d309144ebc355a20",
-"brand": "Bonafide",
-"proven": 325,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a20/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1483797916965952/6b030c85d309144ebc355a20/d3f17395-e9fb-4b09-b3d9-72c09082c2fe.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a20/poster.jpg?v=20261207"
-},
-{
-"id": "6b030c86d309144ebc355ac2",
-"brand": "Bonafide",
-"proven": 323,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c86d309144ebc355ac2/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2211758546431680/6b030c86d309144ebc355ac2/68849b2c-1540-44e0-be06-5f8990fb93c0.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c86d309144ebc355ac2/poster.jpg?v=20261207"
-},
-{
-"id": "6b030c86d309144ebc355ad2",
-"brand": "Bonafide",
-"proven": 323,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c86d309144ebc355ad2/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2254618211936699/6b030c86d309144ebc355ad2/c7be5558-811c-4b81-acef-99b1becf036b.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c86d309144ebc355ad2/poster.jpg?v=20261207"
-},
-{
-"id": "6b030c85d309144ebc355a10",
-"brand": "Bonafide",
-"proven": 317,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a10/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1671323674470902/6b030c85d309144ebc355a10/9809cad2-4ba1-494a-ac27-d45b5d79a003.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c85d309144ebc355a10/poster.jpg?v=20261207"
-},
-{
-"id": "6b0889fbd309144ebc310cf6",
-"brand": "Bonafide",
-"proven": 317,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310cf6/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1666324171542942/6b0889fbd309144ebc310cf6/4f00effa-c403-4027-852d-56677ac19506.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310cf6/poster.jpg?v=20261207"
-},
-{
-"id": "6b0889fbd309144ebc310c61",
-"brand": "Bonafide",
-"proven": 314,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310c61/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1096823246764902/6b0889fbd309144ebc310c61/876bbf8b-402c-4ef5-bcce-004ba50e7fb6.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310c61/poster.jpg?v=20261207"
-},
-{
-"id": "6b0889fbd309144ebc310c77",
-"brand": "Bonafide",
-"proven": 314,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310c77/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/963876326659261/6b0889fbd309144ebc310c77/5f78b914-f444-4ca0-9043-aa8c845ef51b.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310c77/poster.jpg?v=20261207"
-},
-{
-"id": "6a4818d9708e10d242551d57",
-"brand": "Bonafide",
-"proven": 304,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a4818d9708e10d242551d57/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1660561508349071/6a4818d9708e10d242551d57/0ce42af5-53ff-4eb3-9552-4c7c4dd657b8.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a4818d9708e10d242551d57/poster.jpg?v=20261207"
 },
 {
 "id": "6a4bd1a21a538591a18b97d5",
@@ -3057,46 +2857,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/free-soul/6a3d10413d28426734548d89/poster.jpg?v=20261207"
 },
 {
-"id": "6a9325670973d6759930b49f",
-"brand": "Her Vitality",
-"proven": 257,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b49f/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1083074310902917/6a9325670973d6759930b49f/bdeecece-8da3-45cd-8073-9e97a0a0571f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b49f/poster.jpg?v=20261207"
-},
-{
-"id": "6a9325670973d6759930b4a0",
-"brand": "Her Vitality",
-"proven": 257,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b4a0/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1245754551018017/6a9325670973d6759930b4a0/57607919-11a1-420a-bcaa-2d099cf79458.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b4a0/poster.jpg?v=20261207"
-},
-{
-"id": "6a9325670973d6759930b4a1",
-"brand": "Her Vitality",
-"proven": 257,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b4a1/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27505202739155178/6a9325670973d6759930b4a1/0f96fa9b-cd05-4285-9c85-b651beb915ec.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b4a1/poster.jpg?v=20261207"
-},
-{
-"id": "6a81e5b3bd1fb961668890b1",
-"brand": "Her Vitality",
-"proven": 250,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a81e5b3bd1fb961668890b1/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2485328421941681/6a81e5b3bd1fb961668890b1/3607df1b-d1c5-42d7-a6f2-13b8c202f63d.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a81e5b3bd1fb961668890b1/poster.jpg?v=20261207"
-},
-{
 "id": "6b0e2210d309144ebc359344",
 "brand": "Happy Mammoth",
 "proven": 246,
@@ -3105,76 +2865,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1592425549566077/6b0e2210d309144ebc359344/d0e5587d-d786-4541-a6f5-507caa50533a.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/happy-mammoth/6b0e2210d309144ebc359344/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c90",
-"brand": "Her Vitality",
-"proven": 245,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c90/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2572851753193678/6ae715fadb863692123d2c90/86901efc-5869-49e4-acc8-f03af88b4309.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c90/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c92",
-"brand": "Her Vitality",
-"proven": 245,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c92/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1724801798621005/6ae715fadb863692123d2c92/83b994cd-1910-4225-b31b-ce1b6def5bf8.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c92/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c93",
-"brand": "Her Vitality",
-"proven": 245,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c93/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/39331645503150492/6ae715fadb863692123d2c93/1442f83e-e644-4b6c-aefa-851fb00f19af.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c93/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c94",
-"brand": "Her Vitality",
-"proven": 245,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c94/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3768954133257806/6ae715fadb863692123d2c94/5b7a7474-4e4b-4d17-8705-5426f49ab0d7.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c94/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c6e",
-"brand": "Her Vitality",
-"proven": 245,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c6e/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1409643585560638/6ae715fadb863692123d2c6e/be8c41fd-7216-40e9-81c9-239a72a64460.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c6e/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c76",
-"brand": "Her Vitality",
-"proven": 245,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c76/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1849788726335450/6ae715fadb863692123d2c76/89204b62-86e9-49e0-b508-c1161f6b6aa6.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c76/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c72",
-"brand": "Her Vitality",
-"proven": 245,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c72/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2263843831138884/6ae715fadb863692123d2c72/6b01147a-cb3e-4208-b664-91980e206f40.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c72/poster.jpg?v=20261207"
 },
 {
 "id": "6b0e220fd309144ebc359324",
@@ -3205,56 +2895,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1811638319955453/6b0e2210d309144ebc359328/99302730-5c09-4c3d-9770-821f7cef7ac5.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/happy-mammoth/6b0e2210d309144ebc359328/poster.jpg?v=20261207"
-},
-{
-"id": "6adb05102f2f8b66ebdb5f52",
-"brand": "Her Vitality",
-"proven": 244,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6adb05102f2f8b66ebdb5f52/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1927241125351182/6adb05102f2f8b66ebdb5f52/aac29903-a83f-4b13-8aa4-cc3bcd3e106d.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6adb05102f2f8b66ebdb5f52/poster.jpg?v=20261207"
-},
-{
-"id": "6adb05102f2f8b66ebdb5f56",
-"brand": "Her Vitality",
-"proven": 244,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6adb05102f2f8b66ebdb5f56/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1663645631969445/6adb05102f2f8b66ebdb5f56/46c7ea0d-e9f8-47aa-9a5c-ce32d5ed0ee5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6adb05102f2f8b66ebdb5f56/poster.jpg?v=20261207"
-},
-{
-"id": "6adb05102f2f8b66ebdb5f5a",
-"brand": "Her Vitality",
-"proven": 244,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6adb05102f2f8b66ebdb5f5a/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2567388320394017/6adb05102f2f8b66ebdb5f5a/2040409c-2710-44d2-a949-70970978f391.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6adb05102f2f8b66ebdb5f5a/poster.jpg?v=20261207"
-},
-{
-"id": "6ae715fadb863692123d2c71",
-"brand": "Her Vitality",
-"proven": 244,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c71/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1660675309064268/6ae715fadb863692123d2c71/f6a225d2-9dc4-4c64-8cbd-3b282d3f244f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ae715fadb863692123d2c71/poster.jpg?v=20261207"
-},
-{
-"id": "68dea62646a3f87130189ffc",
-"brand": "O Positiv",
-"proven": 241,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/68dea62646a3f87130189ffc/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2656122178104271/68dea62646a3f87130189ffc/20f48e3f-ab2d-4b79-bf4f-9eed00878923.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/68dea62646a3f87130189ffc/poster.jpg?v=20261207"
 },
 {
 "id": "6a5a5e543df6cffa88c18d27",
@@ -3375,6 +3015,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1153285860439828/6b075258d309144ebc188bbc/cca8101b-4560-4c3e-a11c-fe0b0c17e163.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/free-soul/6b075258d309144ebc188bbc/poster.jpg?v=20261207"
+},
+{
+"id": "68dea62646a3f87130189ffc",
+"brand": "O Positiv",
+"proven": 227,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/68dea62646a3f87130189ffc/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2656122178104271/68dea62646a3f87130189ffc/20f48e3f-ab2d-4b79-bf4f-9eed00878923.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/68dea62646a3f87130189ffc/poster.jpg?v=20261207"
 },
 {
 "id": "6b075258d309144ebc188bb8",
@@ -3545,16 +3195,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/882645401544312/6a2608cf1e4a1b7b5761ea15/ec23c53b-7d2c-4fdd-a64e-3ee45a7a2f55.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/free-soul/6a2608cf1e4a1b7b5761ea15/poster.jpg?v=20261207"
-},
-{
-"id": "6a5be66c3df6cffa88d2f1dc",
-"brand": "O Positiv",
-"proven": 216,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a5be66c3df6cffa88d2f1dc/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2114961092441485/6a5be66c3df6cffa88d2f1dc/da8515f1-f372-4b99-80f4-279d0bb64631.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a5be66c3df6cffa88d2f1dc/poster.jpg?v=20261207"
 },
 {
 "id": "6a62dbe4e279571c53a82444",
@@ -4067,26 +3707,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/sunna-supplements/68cf8b3140f3f2ab54b1614e/poster.jpg?v=20261207"
 },
 {
-"id": "6b088037d309144ebc07b31a",
-"brand": "Her Vitality",
-"proven": 194,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b31a/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1675023127335376/6b088037d309144ebc07b31a/323ea578-decf-425b-8462-d7a219ec3631.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b31a/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b325",
-"brand": "Her Vitality",
-"proven": 194,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b325/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2070761606921383/6b088037d309144ebc07b325/3065180c-eabc-4c44-941c-5c6e4b9a8f29.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b325/poster.jpg?v=20261207"
-},
-{
 "id": "688b916aa3c9069ec4645bc1",
 "brand": "Vitabiotics",
 "proven": 193,
@@ -4135,66 +3755,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2098829630751358/6acb27ba5c0724606c1d1a44/fcaa282b-502f-4d18-8cd4-b33faafe93ed.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6acb27ba5c0724606c1d1a44/poster.jpg?v=20261207"
-},
-{
-"id": "6b11b855d309144ebc3e0341",
-"brand": "Her Vitality",
-"proven": 185,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0341/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1707054124090767/6b11b855d309144ebc3e0341/b5936811-0d52-48f5-848a-69132bf62aff.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0341/poster.jpg?v=20261207"
-},
-{
-"id": "6b11b855d309144ebc3e0404",
-"brand": "Her Vitality",
-"proven": 185,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0404/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2616271772226939/6b11b855d309144ebc3e0404/8a847402-004c-4577-a378-9f2d4fdec13b.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0404/poster.jpg?v=20261207"
-},
-{
-"id": "6b11b855d309144ebc3e041f",
-"brand": "Her Vitality",
-"proven": 185,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e041f/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1797079318219830/6b11b855d309144ebc3e041f/c6e3d5b6-f5ca-4e6e-b233-732abe067789.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e041f/poster.jpg?v=20261207"
-},
-{
-"id": "6b11b855d309144ebc3e0445",
-"brand": "Her Vitality",
-"proven": 185,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0445/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1989525798692886/6b11b855d309144ebc3e0445/579cd1b8-1fb0-42f7-afc2-348a24b9fbb3.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0445/poster.jpg?v=20261207"
-},
-{
-"id": "6b11b855d309144ebc3e045f",
-"brand": "Her Vitality",
-"proven": 185,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e045f/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/978605881743419/6b11b855d309144ebc3e045f/cd874121-6758-40fe-a85e-9cf076f402f5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e045f/poster.jpg?v=20261207"
-},
-{
-"id": "6b11b855d309144ebc3e0475",
-"brand": "Her Vitality",
-"proven": 185,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0475/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1132007329811786/6b11b855d309144ebc3e0475/c1c8f630-bb10-4b2f-ae24-9b6eeebab536.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b11b855d309144ebc3e0475/poster.jpg?v=20261207"
 },
 {
 "id": "6a9e67c20973d6759978f186",
@@ -4285,76 +3845,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1558221049460108/6acd72e15c0724606c2bc0c5/4fdb9653-e7a7-4fbe-a13d-1afebbb53b14.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6acd72e15c0724606c2bc0c5/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b208",
-"brand": "Her Vitality",
-"proven": 181,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b208/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/5664069533818195/6b088037d309144ebc07b208/8f2fcd75-ee30-4e50-8f2f-e68c6564cd8e.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b208/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b235",
-"brand": "Her Vitality",
-"proven": 181,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b235/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3366237953764360/6b088037d309144ebc07b235/b076b3f9-d2bb-48f2-9e9a-0b8c543cb9f0.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b235/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b23c",
-"brand": "Her Vitality",
-"proven": 181,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b23c/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2019582382050478/6b088037d309144ebc07b23c/76cee3b2-02f1-42d1-8ced-2a1f6164b1be.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b23c/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b244",
-"brand": "Her Vitality",
-"proven": 181,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b244/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1777676879982260/6b088037d309144ebc07b244/2c3e3915-4377-4488-a4d6-c37647cb03a8.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b244/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b24f",
-"brand": "Her Vitality",
-"proven": 181,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b24f/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2077684302889820/6b088037d309144ebc07b24f/6357c97c-26c4-42a4-a180-460f1a90de6d.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b24f/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b266",
-"brand": "Her Vitality",
-"proven": 181,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b266/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2408204796606389/6b088037d309144ebc07b266/ca15a93d-8fd8-49c1-afca-ace12d7496db.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b266/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b26d",
-"brand": "Her Vitality",
-"proven": 181,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b26d/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1642211134042323/6b088037d309144ebc07b26d/7efcfe06-44f5-4b93-8d68-01f751acf6f5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b26d/poster.jpg?v=20261207"
 },
 {
 "id": "6a57808969c9b90984aaca20",
@@ -4657,16 +4147,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/happy-mammoth/679884219cca50e75f39630b/poster.jpg?v=20261207"
 },
 {
-"id": "6b04c4c0d309144ebc06f178",
-"brand": "O Positiv",
-"proven": 174,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f178/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/28921460347556398/6b04c4c0d309144ebc06f178/6e98608b-13dc-4394-8ee7-612b31bcb67e.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f178/poster.jpg?v=20261207"
-},
-{
 "id": "6acd72e15c0724606c2bc09d",
 "brand": "Love Wellness",
 "proven": 174,
@@ -4685,26 +4165,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/900764378881979/677dcd20ecb7a24a3230bda9/2c130582-b25e-4b84-8363-31e07bae0957.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/happy-mammoth/677dcd20ecb7a24a3230bda9/poster.jpg?v=20261207"
-},
-{
-"id": "6b0c57d5d309144ebcecaab8",
-"brand": "O Positiv",
-"proven": 169,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab8/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2624688474705893/6b0c57d5d309144ebcecaab8/72aa01b8-58af-4058-b944-b94d41f9fd6f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab8/poster.jpg?v=20261207"
-},
-{
-"id": "6b0c57d5d309144ebcecaab9",
-"brand": "O Positiv",
-"proven": 168,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab9/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1683071773328430/6b0c57d5d309144ebcecaab9/178b37ba-4a9f-4c1d-9162-025ffd3da899.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab9/poster.jpg?v=20261207"
 },
 {
 "id": "6aa64077fce96c9e255a7e54",
@@ -4757,24 +4217,14 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6ad440534e30927d14c72caf/poster.jpg?v=20261207"
 },
 {
-"id": "6a6b10e106b8be0b08c00618",
+"id": "6b04c4c0d309144ebc06f178",
 "brand": "O Positiv",
-"proven": 161,
+"proven": 160,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a6b10e106b8be0b08c00618/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1015043011368495/6a6b10e106b8be0b08c00618/5059e282-b555-4b3e-abbd-18f107626999.mp4"
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f178/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/28921460347556398/6b04c4c0d309144ebc06f178/6e98608b-13dc-4394-8ee7-612b31bcb67e.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a6b10e106b8be0b08c00618/poster.jpg?v=20261207"
-},
-{
-"id": "6a6b10e106b8be0b08c0061d",
-"brand": "O Positiv",
-"proven": 161,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a6b10e106b8be0b08c0061d/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1340988551068759/6a6b10e106b8be0b08c0061d/cc6e4b06-5cd9-4353-9c03-6c289ed77691.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a6b10e106b8be0b08c0061d/poster.jpg?v=20261207"
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f178/poster.jpg?v=20261207"
 },
 {
 "id": "6a57cd8469c9b90984aea999",
@@ -4795,16 +4245,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1930737654221338/69ee8232bdb47646c49cbe88/d90d8ee8-c24b-4ae3-b53b-c5ec458df266.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/happy-mammoth/69ee8232bdb47646c49cbe88/poster.jpg?v=20261207"
-},
-{
-"id": "6b04c4c0d309144ebc06f181",
-"brand": "O Positiv",
-"proven": 158,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f181/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/30184475237823112/6b04c4c0d309144ebc06f181/7a1bfb4a-47c4-4d51-a970-1a347713708f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f181/poster.jpg?v=20261207"
 },
 {
 "id": "6a3f25043d28426734745792",
@@ -4845,6 +4285,26 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1131289659324697/6ac525d967369d32cc022e71/95816265-17fd-4767-bbaa-aae236355f3a.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6ac525d967369d32cc022e71/poster.jpg?v=20261207"
+},
+{
+"id": "6b0c57d5d309144ebcecaab8",
+"brand": "O Positiv",
+"proven": 155,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab8/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2624688474705893/6b0c57d5d309144ebcecaab8/72aa01b8-58af-4058-b944-b94d41f9fd6f.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab8/poster.jpg?v=20261207"
+},
+{
+"id": "6b0c57d5d309144ebcecaab9",
+"brand": "O Positiv",
+"proven": 154,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab9/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1683071773328430/6b0c57d5d309144ebcecaab9/178b37ba-4a9f-4c1d-9162-025ffd3da899.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b0c57d5d309144ebcecaab9/poster.jpg?v=20261207"
 },
 {
 "id": "6a0a1e8308c1a6eaf945d9f8",
@@ -4987,6 +4447,24 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6ae275525c56b3cd6fb06727/poster.jpg?v=20261207"
 },
 {
+"id": "6ae275525c56b3cd6fb0672a",
+"brand": "Love Wellness",
+"proven": 150,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1060797677003604/6ae275525c56b3cd6fb0672a/6c84dc8c-1db2-4bcb-b3f5-44fe46ba129e.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1060797677003604/6ae275525c56b3cd6fb0672a/53a6f3a3-d9f5-4b86-aa7f-9f3d7636524e.jpg"
+},
+{
+"id": "6ae275525c56b3cd6fb0672b",
+"brand": "Love Wellness",
+"proven": 150,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1628461265435207/6ae275525c56b3cd6fb0672b/124a8de3-0935-4deb-b573-4b33204748c7.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1628461265435207/6ae275525c56b3cd6fb0672b/5c6f9db1-ac75-4090-ba10-ed9b35e989e1.jpg"
+},
+{
 "id": "6a93bacc0973d675993419e9",
 "brand": "Vida Glow",
 "proven": 145,
@@ -5025,6 +4503,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/932965185914430/6a93bacc0973d675993419a9/d2fbd6bd-119e-48c6-8e5e-657cf6c9e1b9.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/vida-glow/6a93bacc0973d675993419a9/poster.jpg?v=20261207"
+},
+{
+"id": "6b04c4c0d309144ebc06f181",
+"brand": "O Positiv",
+"proven": 144,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f181/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/30184475237823112/6b04c4c0d309144ebc06f181/7a1bfb4a-47c4-4d51-a970-1a347713708f.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c0d309144ebc06f181/poster.jpg?v=20261207"
 },
 {
 "id": "6a9f9d1ba059f830c26b9ab0",
@@ -5445,6 +4933,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2233819404046196/6a80c560bd1fb9616681f0bf/b4c90492-c9bb-4687-905e-b29c537929f5.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/semaine-health/6a80c560bd1fb9616681f0bf/poster.jpg?v=20261207"
+},
+{
+"id": "6a8506dabd1fb961669be466",
+"brand": "Bonafide",
+"proven": 138,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a8506dabd1fb961669be466/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1558153889130784/6a8506dabd1fb961669be466/ad9b855c-cc0d-4ac8-b5e8-5086a829c6b2.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a8506dabd1fb961669be466/poster.jpg?v=20261207"
 },
 {
 "id": "6a0566fb08c1a6eaf92d878d",
@@ -5977,14 +5475,41 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/6ada69fed2f8042b08029bc7/poster.jpg?v=20261207"
 },
 {
-"id": "6a37a81e3d2842673417d7b3",
-"brand": "Womaness",
+"id": "6a8506dabd1fb961669be471",
+"brand": "Bonafide",
 "proven": 130,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a37a81e3d2842673417d7b3/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1558390525918206/6a37a81e3d2842673417d7b3/022a9ef6-3ee3-4359-a2c7-def93ac19939.mp4"
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a8506dabd1fb961669be471/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27055500354125963/6a8506dabd1fb961669be471/8f621ef2-1e4d-4d22-bcec-81bd9503cb02.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a37a81e3d2842673417d7b3/poster.jpg?v=20261207"
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a8506dabd1fb961669be471/poster.jpg?v=20261207"
+},
+{
+"id": "6a8506dabd1fb961669be472",
+"brand": "Bonafide",
+"proven": 130,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1067389712422260/6a8506dabd1fb961669be472/8f604a44-3819-4b29-a915-1b5b5ca6a236.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1067389712422260/6a8506dabd1fb961669be472/e8b6300f-84db-4297-b7f9-1a28b05f3bd4.jpg"
+},
+{
+"id": "6a8506dabd1fb961669be473",
+"brand": "Bonafide",
+"proven": 130,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1601503601686764/6a8506dabd1fb961669be473/c780ebae-3ca4-44c3-9a02-06deeb7e3da9.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1601503601686764/6a8506dabd1fb961669be473/1c03d1a1-8582-4da1-93c0-ba645fe34d9a.jpg"
+},
+{
+"id": "6a8506dabd1fb961669be474",
+"brand": "Bonafide",
+"proven": 130,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2123748864876111/6a8506dabd1fb961669be474/e754fbde-ebb4-4bc2-8c56-fad770627d55.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2123748864876111/6a8506dabd1fb961669be474/f77caca1-ccc0-467b-8091-98fd9f6807c4.jpg"
 },
 {
 "id": "6a05669e08c1a6eaf92d856d",
@@ -6467,26 +5992,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/6ac0eee067369d32cce4e39b/poster.jpg?v=20261207"
 },
 {
-"id": "6aadcfaffce96c9e258b39b0",
-"brand": "Ritual",
-"proven": 121,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aadcfaffce96c9e258b39b0/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2321856855016896/6aadcfaffce96c9e258b39b0/6267c06c-c6d3-4c25-901f-f77bba28fc43.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aadcfaffce96c9e258b39b0/poster.jpg?v=20261207"
-},
-{
-"id": "6aadcfaffce96c9e258b39b1",
-"brand": "Ritual",
-"proven": 121,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aadcfaffce96c9e258b39b1/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2171297170399625/6aadcfaffce96c9e258b39b1/2b256b07-cbb4-4149-9809-2878d7299572.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aadcfaffce96c9e258b39b1/poster.jpg?v=20261207"
-},
-{
 "id": "69bc655e3ea1439320139fd1",
 "brand": "Oriel Magnesium",
 "proven": 121,
@@ -6665,6 +6170,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1008031447506836/67f557fbd3d08aca2cb79980/8177621c-3967-4115-aa4d-37716d59c87e.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/wild-nutrition/67f557fbd3d08aca2cb79980/poster.jpg?v=20261207"
+},
+{
+"id": "6aadcfaffce96c9e258b39b0",
+"brand": "Ritual",
+"proven": 118,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aadcfaffce96c9e258b39b0/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2321856855016896/6aadcfaffce96c9e258b39b0/6267c06c-c6d3-4c25-901f-f77bba28fc43.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aadcfaffce96c9e258b39b0/poster.jpg?v=20261207"
 },
 {
 "id": "6a99e6dc0973d675995bdbf9",
@@ -7057,16 +6572,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/health-and-her/6a03cb6008c1a6eaf9242bdf/poster.jpg?v=20261207"
 },
 {
-"id": "6b04c4bfd309144ebc06ea7a",
-"brand": "O Positiv",
-"proven": 113,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4bfd309144ebc06ea7a/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1873063754108859/6b04c4bfd309144ebc06ea7a/b3bc6bb6-e106-41ab-9101-f36db04f49ad.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4bfd309144ebc06ea7a/poster.jpg?v=20261207"
-},
-{
 "id": "6a98a7420973d6759952f0fe",
 "brand": "Bonafide",
 "proven": 113,
@@ -7447,16 +6952,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/free-soul/6a0df38624084c7ace00f6ba/poster.jpg?v=20261207"
 },
 {
-"id": "6a5af75d3df6cffa88c92298",
-"brand": "Womaness",
-"proven": 110,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a5af75d3df6cffa88c92298/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2494342371031813/6a5af75d3df6cffa88c92298/f23d6a42-5517-4e91-ac2a-1f95bb926140.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a5af75d3df6cffa88c92298/poster.jpg?v=20261207"
-},
-{
 "id": "6a98a84b0973d6759952f86e",
 "brand": "Semaine Health",
 "proven": 110,
@@ -7485,16 +6980,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1807854117259736/6a6783dd7b417cc1573ae1da/96675cfe-6284-4379-a7f9-00d717e21795.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/drink-magna/6a6783dd7b417cc1573ae1da/poster.jpg?v=20261207"
-},
-{
-"id": "6a9325670973d6759930b4a5",
-"brand": "Her Vitality",
-"proven": 109,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b4a5/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26219235671107886/6a9325670973d6759930b4a5/a53b4395-e755-4f9c-b4f0-700fbbf0c112.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6a9325670973d6759930b4a5/poster.jpg?v=20261207"
 },
 {
 "id": "6a7e89acbd1fb96166719079",
@@ -7537,14 +7022,24 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/happy-mammoth/6739595d7850d1eb29efafcf/poster.jpg?v=20261207"
 },
 {
-"id": "6aa5b06dfce96c9e2556d76c",
-"brand": "Her Vitality",
+"id": "6acd23585c0724606c29d653",
+"brand": "FabU",
 "proven": 108,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6aa5b06dfce96c9e2556d76c/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1072838899059854/6aa5b06dfce96c9e2556d76c/2e1b53f7-bd20-400d-b573-2c90bfa2cd4c.mp4"
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/6acd23585c0724606c29d653/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1784148743756452/6acd23585c0724606c29d653/67eb8372-944f-4740-8b12-649c61758d2f.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6aa5b06dfce96c9e2556d76c/poster.jpg?v=20261207"
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/6acd23585c0724606c29d653/poster.jpg?v=20261207"
+},
+{
+"id": "6acd23585c0724606c29d655",
+"brand": "FabU",
+"proven": 108,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/6acd23585c0724606c29d655/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1133340302497368/6acd23585c0724606c29d655/d108f3a5-6268-4d67-ba95-5efa42426a2f.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/6acd23585c0724606c29d655/poster.jpg?v=20261207"
 },
 {
 "id": "67cbaebef78c95d563ca72f0",
@@ -8027,6 +7522,46 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/arrae/6a6697217b417cc157366800/poster.jpg?v=20261207"
 },
 {
+"id": "6a7d40bbbd1fb9616667c054",
+"brand": "Bonafide",
+"proven": 103,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c054/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2143163862898924/6a7d40bbbd1fb9616667c054/e41e74ac-db92-40a1-a5e7-9d442f903b65.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c054/poster.jpg?v=20261207"
+},
+{
+"id": "6a7d40bbbd1fb9616667c057",
+"brand": "Bonafide",
+"proven": 103,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c057/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2177319452842217/6a7d40bbbd1fb9616667c057/329b1d68-5275-4a56-9c3c-4b7469241717.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c057/poster.jpg?v=20261207"
+},
+{
+"id": "6a7d40bbbd1fb9616667c059",
+"brand": "Bonafide",
+"proven": 103,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c059/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1404146248324489/6a7d40bbbd1fb9616667c059/55c65e62-9fd0-473e-8182-9e0ed1b75806.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c059/poster.jpg?v=20261207"
+},
+{
+"id": "6a7d40bbbd1fb9616667c05a",
+"brand": "Bonafide",
+"proven": 103,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c05a/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1068718552227413/6a7d40bbbd1fb9616667c05a/0531fc52-b253-4fd4-b0af-c8fda1a357a1.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a7d40bbbd1fb9616667c05a/poster.jpg?v=20261207"
+},
+{
 "id": "6b0c40e8d309144ebca594c3",
 "brand": "Elix",
 "proven": 103,
@@ -8497,26 +8032,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a810fe3bd1fb9616683a273/poster.jpg?v=20261207"
 },
 {
-"id": "6a891e37bd1fb96166b87e23",
-"brand": "Bonafide",
-"proven": 100,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a891e37bd1fb96166b87e23/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1096542589695245/6a891e37bd1fb96166b87e23/34ae71e8-190c-4c34-8742-b821f5c8808e.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a891e37bd1fb96166b87e23/poster.jpg?v=20261207"
-},
-{
-"id": "6a891e37bd1fb96166b87e25",
-"brand": "Bonafide",
-"proven": 100,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a891e37bd1fb96166b87e25/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/930186256156093/6a891e37bd1fb96166b87e25/6ff841fd-da10-470e-b86b-bc56e54f5605.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a891e37bd1fb96166b87e25/poster.jpg?v=20261207"
-},
-{
 "id": "6acd72e15c0724606c2bc091",
 "brand": "Love Wellness",
 "proven": 100,
@@ -8635,6 +8150,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2363252381168635/6aa78412fce96c9e256220ef/c6fb0ff3-1482-41bd-9735-c86ae4bb9184.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/arrae/6aa78412fce96c9e256220ef/poster.jpg?v=20261207"
+},
+{
+"id": "6b030c86d309144ebc355b07",
+"brand": "Bonafide",
+"proven": 99,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1816272172989306/6b030c86d309144ebc355b07/554c4c8a-d292-43c5-bee6-2d5d73800bc9.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1816272172989306/6b030c86d309144ebc355b07/2c01b9bc-cebc-4f05-a254-18de76d1eca1.jpg"
 },
 {
 "id": "6b0b28e7d309144ebc98297e",
@@ -8857,6 +8381,24 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/arrae/69af0df4627a9fffb742aa64/poster.jpg?v=20261207"
 },
 {
+"id": "6a891e37bd1fb96166b87e1c",
+"brand": "Bonafide",
+"proven": 97,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1694243018349168/6a891e37bd1fb96166b87e1c/664f0027-0b3f-4be8-a49b-c95bba233de8.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1694243018349168/6a891e37bd1fb96166b87e1c/b5ca757b-e308-4312-89fd-ee621dad0ec5.jpg"
+},
+{
+"id": "6a891e37bd1fb96166b87e1d",
+"brand": "Bonafide",
+"proven": 97,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1114347637954681/6a891e37bd1fb96166b87e1d/7302d980-e2e2-4618-860b-297c6de00b65.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1114347637954681/6a891e37bd1fb96166b87e1d/76dc21b1-5ac5-49ab-a4ad-ada6e699a366.jpg"
+},
+{
 "id": "6993e96cd7b54bd21a77c596",
 "brand": "Primal Queen",
 "proven": 97,
@@ -8975,16 +8517,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1145752837739145/6a16193ce8ca73cd4386ff89/12c7651d-1404-453b-9d70-2afcfe4ea4e1.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a16193ce8ca73cd4386ff89/poster.jpg?v=20261207"
-},
-{
-"id": "6a5be66c3df6cffa88d2f209",
-"brand": "O Positiv",
-"proven": 96,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a5be66c3df6cffa88d2f209/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1709781516934926/6a5be66c3df6cffa88d2f209/d0d3c4db-31f1-4b4e-abf7-f1daa65343b5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6a5be66c3df6cffa88d2f209/poster.jpg?v=20261207"
 },
 {
 "id": "684dfa0f882deff3c6cb385e",
@@ -9547,26 +9079,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/vitabiotics/6b0b518ed309144ebc310ff5/poster.jpg?v=20261207"
 },
 {
-"id": "6aca31105c0724606c16d4e3",
-"brand": "Ritual",
-"proven": 94,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e3/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1062573953452155/6aca31105c0724606c16d4e3/133fcc0e-d52b-4f84-9c91-ba39d79bbea5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e3/poster.jpg?v=20261207"
-},
-{
-"id": "6aca31105c0724606c16d4e7",
-"brand": "Ritual",
-"proven": 94,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e7/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2951028958594273/6aca31105c0724606c16d4e7/2b4f91f9-787e-4f1f-b2ff-d6b435a0cad5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e7/poster.jpg?v=20261207"
-},
-{
 "id": "6a9e69050973d67599790339",
 "brand": "Create Wellness",
 "proven": 94,
@@ -9857,36 +9369,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/elix/6b088e66d309144ebc5d7c00/poster.jpg?v=20261207"
 },
 {
-"id": "6a4115d73d28426734853999",
-"brand": "Womaness",
-"proven": 93,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a4115d73d28426734853999/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1295545159328649/6a4115d73d28426734853999/013ad790-6d29-4375-be62-cf473dc71b68.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a4115d73d28426734853999/poster.jpg?v=20261207"
-},
-{
-"id": "6a7ff0d0bd1fb961667c68d6",
-"brand": "Womaness",
-"proven": 93,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7ff0d0bd1fb961667c68d6/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1083419901009931/6a7ff0d0bd1fb961667c68d6/0dcadb87-10ec-42de-91a0-89858ff0c30b.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7ff0d0bd1fb961667c68d6/poster.jpg?v=20261207"
-},
-{
-"id": "6a99b8610973d675995a3599",
-"brand": "Womaness",
-"proven": 93,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3599/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3688776347938552/6a99b8610973d675995a3599/1c94dfdd-e6db-40f6-9aad-2a1774e8287f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3599/poster.jpg?v=20261207"
-},
-{
 "id": "6a5d17333df6cffa88db4d14",
 "brand": "Semaine Health",
 "proven": 93,
@@ -10085,6 +9567,26 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/841490105584446/6a6d330e06b8be0b08ceb689/87cd9098-21c9-4e01-ae79-1d869572fc85.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/vida-glow/6a6d330e06b8be0b08ceb689/poster.jpg?v=20261207"
+},
+{
+"id": "6aca31105c0724606c16d4e3",
+"brand": "Ritual",
+"proven": 92,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e3/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1062573953452155/6aca31105c0724606c16d4e3/133fcc0e-d52b-4f84-9c91-ba39d79bbea5.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e3/poster.jpg?v=20261207"
+},
+{
+"id": "6aca31105c0724606c16d4e7",
+"brand": "Ritual",
+"proven": 92,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e7/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2951028958594273/6aca31105c0724606c16d4e7/2b4f91f9-787e-4f1f-b2ff-d6b435a0cad5.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6aca31105c0724606c16d4e7/poster.jpg?v=20261207"
 },
 {
 "id": "6a9f9d1ba059f830c26b9ac7",
@@ -10977,6 +10479,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/6aa8f6bffce96c9e256ba79a/poster.jpg?v=20261207"
 },
 {
+"id": "6a8d7f1054d81c5891e7ab44",
+"brand": "Bonafide",
+"proven": 90,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1585750542945132/6a8d7f1054d81c5891e7ab44/9dad687f-2bde-400b-b16c-c8d6c197d84b.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1585750542945132/6a8d7f1054d81c5891e7ab44/f10129b9-7c77-42e5-bcf0-a51cc9a1bc09.jpg"
+},
+{
 "id": "69d259514dbfa8a40b4bfbb7",
 "brand": "Perelel",
 "proven": 90,
@@ -11657,16 +11168,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/needed/6a9844d90973d67599505308/poster.jpg?v=20261207"
 },
 {
-"id": "6aac120cfce96c9e257f6cd6",
-"brand": "Womaness",
-"proven": 89,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aac120cfce96c9e257f6cd6/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1608660694394474/6aac120cfce96c9e257f6cd6/abd49fa5-a16d-4742-b2e8-04dbb4489968.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aac120cfce96c9e257f6cd6/poster.jpg?v=20261207"
-},
-{
 "id": "6a5f84c447fd79dae389c2d3",
 "brand": "Semaine Health",
 "proven": 89,
@@ -11807,14 +11308,67 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/revive-active/6a93243d0973d6759930ad59/poster.jpg?v=20261207"
 },
 {
-"id": "6a98a7420973d6759952f102",
+"id": "6ad453271aa640195b76ca06",
 "brand": "Bonafide",
 "proven": 87,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a98a7420973d6759952f102/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2276241899894492/6a98a7420973d6759952f102/308b41ba-d42e-4d44-b1ba-453a42b71082.mp4"
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1089928600332044/6ad453271aa640195b76ca06/76d17c50-6f85-4e7b-a96a-6a511add68e3.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6a98a7420973d6759952f102/poster.jpg?v=20261207"
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1089928600332044/6ad453271aa640195b76ca06/70632633-db22-4104-a572-b4af6d08badf.jpg"
+},
+{
+"id": "6ad453271aa640195b76ca07",
+"brand": "Bonafide",
+"proven": 87,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1105753775194858/6ad453271aa640195b76ca07/eb97f244-6c3c-4b8d-8ab4-110bdb885c1f.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1105753775194858/6ad453271aa640195b76ca07/c9008c02-8919-4766-8396-375db234b5a9.jpg"
+},
+{
+"id": "6ad453271aa640195b76ca09",
+"brand": "Bonafide",
+"proven": 87,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2918048918578343/6ad453271aa640195b76ca09/8bc2a95d-d443-4810-92a7-1fb05d75e8c9.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2918048918578343/6ad453271aa640195b76ca09/ee2fdcd9-68b7-49f5-bdb9-57379ed65499.jpg"
+},
+{
+"id": "6ad453271aa640195b76ca0f",
+"brand": "Bonafide",
+"proven": 87,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1639553570872513/6ad453271aa640195b76ca0f/25f0d8b9-fadb-4a0e-97c5-b3021961bd30.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1639553570872513/6ad453271aa640195b76ca0f/9f7da7f1-9c10-499d-9ee7-2a85542276b3.jpg"
+},
+{
+"id": "6ad453271aa640195b76ca10",
+"brand": "Bonafide",
+"proven": 87,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1272777881690660/6ad453271aa640195b76ca10/9e4978df-3409-4ade-a6f3-5ff58e10a16a.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1272777881690660/6ad453271aa640195b76ca10/1b45be8e-20ad-4dba-badf-4e51ab20c641.jpg"
+},
+{
+"id": "6ad453271aa640195b76ca11",
+"brand": "Bonafide",
+"proven": 87,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1848185226181795/6ad453271aa640195b76ca11/5eec8014-317e-4603-984e-e964a4d95436.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1848185226181795/6ad453271aa640195b76ca11/7e19c021-2e71-4972-bd41-53e94faa3864.jpg"
+},
+{
+"id": "6ad453271aa640195b76ca0e",
+"brand": "Bonafide",
+"proven": 87,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/28426897983672387/6ad453271aa640195b76ca0e/a7cbf6c0-c686-4aab-80df-9b76ff027ea4.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/28426897983672387/6ad453271aa640195b76ca0e/a03fdfa1-a8a3-40f4-a529-3839c63bc5aa.jpg"
 },
 {
 "id": "6a84f644bd1fb961669b71e8",
@@ -12237,16 +11791,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/black-girl-vitamins/6b08792bd309144ebcd0544c/poster.jpg?v=20261207"
 },
 {
-"id": "6ac598155c0724606cf7501b",
-"brand": "Her Vitality",
-"proven": 83,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ac598155c0724606cf7501b/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/963087700180638/6ac598155c0724606cf7501b/b0371dd6-2fe9-4dc0-af10-1f38189c6af3.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6ac598155c0724606cf7501b/poster.jpg?v=20261207"
-},
-{
 "id": "6a8ac421bd1fb96166c369b0",
 "brand": "The Gut Co",
 "proven": 83,
@@ -12285,6 +11829,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1364871751856470/6a8543b1bd1fb961669dc756/5d112731-caa9-4c2d-8fbb-c786c1b30c5c.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/vida-glow/6a8543b1bd1fb961669dc756/poster.jpg?v=20261207"
+},
+{
+"id": "6afb5d6a4b1c7b963f0340da",
+"brand": "Bonafide",
+"proven": 82,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1539275461360957/6afb5d6a4b1c7b963f0340da/f30c2c3f-82ef-42ec-b313-e5c0c4a1b142.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1539275461360957/6afb5d6a4b1c7b963f0340da/d519c8d3-77c0-4aec-ba97-ff4230d478bc.jpg"
 },
 {
 "id": "6a892757bd1fb96166b8bb56",
@@ -12495,6 +12048,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1284799703512846/69b64e36c32a3e3756de0f1c/5188ca84-13fc-40a8-8690-60dba2a820a8.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bare-biology/69b64e36c32a3e3756de0f1c/poster.jpg?v=20261207"
+},
+{
+"id": "6afb5d6a4b1c7b963f034096",
+"brand": "Bonafide",
+"proven": 81,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1616214163157346/6afb5d6a4b1c7b963f034096/5e5f0eae-cd2d-4900-91a7-47dcd8e80c41.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1616214163157346/6afb5d6a4b1c7b963f034096/75be9700-6c74-4f26-ac0d-011a29665648.jpg"
 },
 {
 "id": "6aa34e3dfce96c9e25484a72",
@@ -13427,16 +12989,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/elix/6b088e66d309144ebc5d7bdf/poster.jpg?v=20261207"
 },
 {
-"id": "6aee599a939bffca48eb0cd4",
-"brand": "Womaness",
-"proven": 74,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aee599a939bffca48eb0cd4/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2157967771784355/6aee599a939bffca48eb0cd4/d1b18e1e-feeb-48eb-8af3-9b7c7bcc147b.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aee599a939bffca48eb0cd4/poster.jpg?v=20261207"
-},
-{
 "id": "6b08792bd309144ebcd05483",
 "brand": "Black Girl Vitamins",
 "proven": 74,
@@ -13497,26 +13049,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/sisterly/6aa08dd2a059f830c2711773/poster.jpg?v=20261207"
 },
 {
-"id": "6b04c4c1d309144ebc06fb54",
-"brand": "O Positiv",
-"proven": 73,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c1d309144ebc06fb54/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1600021472166044/6b04c4c1d309144ebc06fb54/898792b9-7964-4b80-ac1e-990cc42263c9.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/o-positiv/6b04c4c1d309144ebc06fb54/poster.jpg?v=20261207"
-},
-{
-"id": "6aa71aecfce96c9e255ff510",
-"brand": "Bonafide",
-"proven": 73,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6aa71aecfce96c9e255ff510/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1094358449791198/6aa71aecfce96c9e255ff510/f710a631-63a9-4f66-b34f-c088a252c1c7.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6aa71aecfce96c9e255ff510/poster.jpg?v=20261207"
-},
-{
 "id": "6b06c659d309144ebce0a69a",
 "brand": "Momentous",
 "proven": 73,
@@ -13545,26 +13077,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3411305055736855/6a7fccc6bd1fb961667b87ab/f2e5e255-c9b4-4b5c-ad7e-3d9583ce248e.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/elix/6a7fccc6bd1fb961667b87ab/poster.jpg?v=20261207"
-},
-{
-"id": "6a130c56d2cb00dd45c90fc9",
-"brand": "Womaness",
-"proven": 72,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a130c56d2cb00dd45c90fc9/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1191799663004243/6a130c56d2cb00dd45c90fc9/19057c78-ea10-49a4-99c0-79a63b303158.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a130c56d2cb00dd45c90fc9/poster.jpg?v=20261207"
-},
-{
-"id": "6a7c0c1abd1fb961665ff98f",
-"brand": "Womaness",
-"proven": 72,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7c0c1abd1fb961665ff98f/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1582333666963219/6a7c0c1abd1fb961665ff98f/beefaa23-139a-4557-bed3-4021553d678b.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7c0c1abd1fb961665ff98f/poster.jpg?v=20261207"
 },
 {
 "id": "6b08792bd309144ebcd0547b",
@@ -13845,16 +13357,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1113198567858748/6abdc7c467369d32ccd0b12f/61e24ab9-dbe8-4f88-90d1-df297e2be090.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/myvitamins/6abdc7c467369d32ccd0b12f/poster.jpg?v=20261207"
-},
-{
-"id": "6a130c56d2cb00dd45c90fca",
-"brand": "Womaness",
-"proven": 70,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a130c56d2cb00dd45c90fca/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1109222892276850/6a130c56d2cb00dd45c90fca/c81e6cb9-4b51-4d74-a2f9-a1e3884729af.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a130c56d2cb00dd45c90fca/poster.jpg?v=20261207"
 },
 {
 "id": "6ad373673a75f288b172c088",
@@ -14315,26 +13817,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/947272104698119/69e39c5fc58c09bbcee96a80/2003c9e2-a008-4c22-9645-7067781c0b29.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bio-kult/69e39c5fc58c09bbcee96a80/poster.jpg?v=20261207"
-},
-{
-"id": "6a1e3be7e8ca73cd43b1ef19",
-"brand": "Thorne",
-"proven": 65,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6a1e3be7e8ca73cd43b1ef19/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1288955559894135/6a1e3be7e8ca73cd43b1ef19/2af265ae-225b-4f85-ba4a-2140f45b0ab3.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6a1e3be7e8ca73cd43b1ef19/poster.jpg?v=20261207"
-},
-{
-"id": "6af95d5cad1622519f464437",
-"brand": "Womaness",
-"proven": 65,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6af95d5cad1622519f464437/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2257798911444523/6af95d5cad1622519f464437/ef3b509c-ae47-4d9b-afc9-e9b58b8d5d8f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6af95d5cad1622519f464437/poster.jpg?v=20261207"
 },
 {
 "id": "6ac501c867369d32cc016276",
@@ -15187,26 +14669,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/lumity/6aa757d0fce96c9e25612511/poster.jpg?v=20261207"
 },
 {
-"id": "6aff61edd309144ebc4a8f4b",
-"brand": "Womaness",
-"proven": 58,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aff61edd309144ebc4a8f4b/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1580688563826558/6aff61edd309144ebc4a8f4b/90a7f50e-e3bb-436f-929e-adf3b09c6794.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aff61edd309144ebc4a8f4b/poster.jpg?v=20261207"
-},
-{
-"id": "6b061f71d309144ebcf82fc7",
-"brand": "Womaness",
-"proven": 58,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6b061f71d309144ebcf82fc7/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1762587464832346/6b061f71d309144ebcf82fc7/27fdd5bd-8890-46ea-80a3-8ff229d8f3f3.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6b061f71d309144ebcf82fc7/poster.jpg?v=20261207"
-},
-{
 "id": "6b121520f07abe4b9a37acb8",
 "brand": "Rheal",
 "proven": 58,
@@ -15447,6 +14909,16 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6a3ee9e93d28426734714cad/poster.jpg?v=20261207"
 },
 {
+"id": "6a7ff0d0bd1fb961667c68d0",
+"brand": "Womaness",
+"proven": 56,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7ff0d0bd1fb961667c68d0/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/985297734533959/6a7ff0d0bd1fb961667c68d0/1baba803-924d-47ae-91c7-ec3364e90f8e.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7ff0d0bd1fb961667c68d0/poster.jpg?v=20261207"
+},
+{
 "id": "6b12e130f07abe4b9a53eb2c",
 "brand": "Drink Magna",
 "proven": 56,
@@ -15657,6 +15129,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6ac64beb5c0724606cfb93e7/poster.jpg?v=20261207"
 },
 {
+"id": "6962f2bc06f16fea23449250",
+"brand": "Womaness",
+"proven": 55,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1402515434588566/6962f2bc06f16fea23449250/e062ea57-bf70-4749-9de3-f8a4f7212f08.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1402515434588566/6962f2bc06f16fea23449250/b9009e07-9440-4089-b82f-88d72bc094c6.jpeg"
+},
+{
 "id": "6b12e130f07abe4b9a53ead0",
 "brand": "Drink Magna",
 "proven": 55,
@@ -15777,14 +15258,22 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/equi-london/6a9da29e0973d6759974a413/poster.jpg?v=20261207"
 },
 {
-"id": "6b061f71d309144ebcf82fa3",
+"id": "699eda65016540ba11eb6c9f",
 "brand": "Womaness",
 "proven": 54,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6b061f71d309144ebcf82fa3/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/991677750679687/6b061f71d309144ebcf82fa3/61a3d317-cf2e-44d2-a3d1-a9b291e050ec.mp4"
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1486598866235239/699eda65016540ba11eb6c9f/3e3bda51-a56a-4741-8b14-cfc09679cf84.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6b061f71d309144ebcf82fa3/poster.jpg?v=20261207"
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1486598866235239/699eda65016540ba11eb6c9f/48163806-d83b-4673-aa95-84a383683497.jpeg"
+},
+{
+"id": "699eda65016540ba11eb6ca0",
+"brand": "Womaness",
+"proven": 54,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/25772215032449816/699eda65016540ba11eb6ca0/5b2b7ef0-64c0-448d-aa96-aced854da2fa.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/25772215032449816/699eda65016540ba11eb6ca0/438a5ff3-dd9c-467b-87f6-97c4c644096c.jpeg"
 },
 {
 "id": "6ab0121efce96c9e25992055",
@@ -15845,6 +15334,24 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1768596137749583/6ad5d534e10a4b7151b39f6f/fa5ee8bf-1c41-4b70-8e61-75ed8e0ace34.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6ad5d534e10a4b7151b39f6f/poster.jpg?v=20261207"
+},
+{
+"id": "6962f2bc06f16fea2344924d",
+"brand": "Womaness",
+"proven": 53,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/870410142364182/6962f2bc06f16fea2344924d/de97024f-699b-44ad-8012-71d99e8d4657.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/870410142364182/6962f2bc06f16fea2344924d/9da310a7-8a15-435d-a3e2-d142274f9f29.jpeg"
+},
+{
+"id": "6a653f7ee279571c53b81fe5",
+"brand": "Womaness",
+"proven": 53,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27737809672505084/6a653f7ee279571c53b81fe5/de2b11ee-7501-492b-bba6-2a5312c872f0.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27737809672505084/6a653f7ee279571c53b81fe5/bbfd87a6-bada-4d15-aced-26f5d646fb0e.jpg"
 },
 {
 "id": "6b0f4da8d309144ebce8268e",
@@ -15925,6 +15432,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1648444883677119/6ac64beb5c0724606cfb93e6/26eca5ed-f9a0-418b-85f9-a4e8eed6fa9f.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6ac64beb5c0724606cfb93e6/poster.jpg?v=20261207"
+},
+{
+"id": "6a653f7ee279571c53b81fea",
+"brand": "Womaness",
+"proven": 52,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/37920513717539565/6a653f7ee279571c53b81fea/b79a0d18-7ff9-4dc3-9280-2f77685b5394.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/37920513717539565/6a653f7ee279571c53b81fea/3a681216-2831-4b82-9d7f-fc52d2ee0405.jpg"
 },
 {
 "id": "6b0f4da8d309144ebce82699",
@@ -16185,6 +15701,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1591173219307912/6a7678c96cce05623638e8e0/241b3d54-901a-492a-b56d-77055b5895d7.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6a7678c96cce05623638e8e0/poster.jpg?v=20261207"
+},
+{
+"id": "6a6ff40006b8be0b08df3203",
+"brand": "Womaness",
+"proven": 50,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/917238511430875/6a6ff40006b8be0b08df3203/7fc1db24-906d-4d46-a6cc-8bb9bc990405.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/917238511430875/6a6ff40006b8be0b08df3203/dccc6886-b1d6-4945-84ff-14cdbb11afed.jpg"
 },
 {
 "id": "6a9396390973d6759932fde6",
@@ -16547,6 +16072,25 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6a2119da1e4a1b7b5745b248/poster.jpg?v=20261207"
 },
 {
+"id": "6aa517d9fce96c9e25540758",
+"brand": "Womaness",
+"proven": 48,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aa517d9fce96c9e25540758/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1979490259397160/6aa517d9fce96c9e25540758/27cf47ca-4ee0-422d-be70-576b5cce6739.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aa517d9fce96c9e25540758/poster.jpg?v=20261207"
+},
+{
+"id": "6a2229411e4a1b7b574d8eff",
+"brand": "Womaness",
+"proven": 48,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1674843317307533/6a2229411e4a1b7b574d8eff/37435c78-2601-4cb2-b2e1-45a7e9fa5fd1.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1674843317307533/6a2229411e4a1b7b574d8eff/35d14c18-e4fa-4f1d-b640-61ae80f879c3.jpg"
+},
+{
 "id": "6b0b5ae3d309144ebc4ff412",
 "brand": "The Collagen Co.",
 "proven": 48,
@@ -16715,6 +16259,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/4845948948970441/6ab56dc4fce96c9e25bc07a8/b48e3867-39dd-4c5d-b9c2-8ef6e97123f5.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6ab56dc4fce96c9e25bc07a8/poster.jpg?v=20261207"
+},
+{
+"id": "6a2229411e4a1b7b574d8efc",
+"brand": "Womaness",
+"proven": 47,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/882434297447828/6a2229411e4a1b7b574d8efc/5d14530a-9b3d-4da3-859d-f055e0835aca.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/882434297447828/6a2229411e4a1b7b574d8efc/2e8fd613-0278-4805-b86e-95274792daff.jpg"
 },
 {
 "id": "6ad440534e30927d14c72ca4",
@@ -17017,16 +16570,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6a88c635bd1fb96166b5e089/poster.jpg?v=20261207"
 },
 {
-"id": "6a8f671b54d81c5891f50a26",
-"brand": "Womaness",
-"proven": 45,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a8f671b54d81c5891f50a26/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1415651103778817/6a8f671b54d81c5891f50a26/d7358050-03cb-48da-bc4f-1381b38637a8.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a8f671b54d81c5891f50a26/poster.jpg?v=20261207"
-},
-{
 "id": "6aee6ca0246fdd0f416222c8",
 "brand": "Burst Creatine",
 "proven": 45,
@@ -17145,26 +16688,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1877229306946568/6b10cd36d309144ebc85be56/32bef897-71d1-4f4f-8f9f-ce6eb25d0ad1.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/arrae/6b10cd36d309144ebc85be56/poster.jpg?v=20261207"
-},
-{
-"id": "6a8606b6bd1fb96166a2d910",
-"brand": "Love Wellness",
-"proven": 44,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6a8606b6bd1fb96166a2d910/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1593827772446094/6a8606b6bd1fb96166a2d910/1995cf3e-29ca-4644-b0c9-34b7e99609c0.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6a8606b6bd1fb96166a2d910/poster.jpg?v=20261207"
-},
-{
-"id": "6a88c635bd1fb96166b5e082",
-"brand": "Love Wellness",
-"proven": 44,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6a88c635bd1fb96166b5e082/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/821482827659194/6a88c635bd1fb96166b5e082/ba1c596a-4a86-4c7e-8ce2-f297b1953bae.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6a88c635bd1fb96166b5e082/poster.jpg?v=20261207"
 },
 {
 "id": "6addf31db455028e76aae8d2",
@@ -17365,26 +16888,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1639825441183969/6a892757bd1fb96166b8bb6f/7b927042-abd7-4163-9bef-fe78cc9ef868.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6a892757bd1fb96166b8bb6f/poster.jpg?v=20261207"
-},
-{
-"id": "6aee599a939bffca48eb0cd1",
-"brand": "Womaness",
-"proven": 43,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aee599a939bffca48eb0cd1/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1645102630407466/6aee599a939bffca48eb0cd1/bd308a08-16a4-4172-98b9-ffce5982a4c8.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6aee599a939bffca48eb0cd1/poster.jpg?v=20261207"
-},
-{
-"id": "6a6ff40006b8be0b08df320d",
-"brand": "Womaness",
-"proven": 43,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a6ff40006b8be0b08df320d/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/908598065020602/6a6ff40006b8be0b08df320d/c755b0ef-7b0c-4216-a9a5-00fede905aa5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a6ff40006b8be0b08df320d/poster.jpg?v=20261207"
 },
 {
 "id": "6b0085bdd309144ebcba6595",
@@ -17777,16 +17280,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6a5a8dbc3df6cffa88c46c36/poster.jpg?v=20261207"
 },
 {
-"id": "6acc7e895c0724606c2592a0",
-"brand": "Womaness",
-"proven": 41,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6acc7e895c0724606c2592a0/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1750077516289783/6acc7e895c0724606c2592a0/7f640bc4-2c92-4e2b-8880-bae7881dcfc3.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6acc7e895c0724606c2592a0/poster.jpg?v=20261207"
-},
-{
 "id": "6b030a28d309144ebc2bef21",
 "brand": "Semaine Health",
 "proven": 41,
@@ -18015,26 +17508,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2124108985165092/6a92102c0973d675992abfbf/c59583d1-b901-46d9-adaf-35878be2c707.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/love-wellness/6a92102c0973d675992abfbf/poster.jpg?v=20261207"
-},
-{
-"id": "6ac76d1c5c0724606c02b5aa",
-"brand": "Womaness",
-"proven": 40,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ac76d1c5c0724606c02b5aa/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1074254661894999/6ac76d1c5c0724606c02b5aa/5a7517f1-9a95-4a6d-ad4f-0f0c2e44f9c7.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ac76d1c5c0724606c02b5aa/poster.jpg?v=20261207"
-},
-{
-"id": "6a616147e279571c539df893",
-"brand": "Womaness",
-"proven": 40,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a616147e279571c539df893/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1768820830970358/6a616147e279571c539df893/c0054670-bff8-4871-b5ee-e214cc94c556.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a616147e279571c539df893/poster.jpg?v=20261207"
 },
 {
 "id": "6aedfd04bc3d88c7d38d3104",
@@ -18377,14 +17850,13 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6a1e3be7e8ca73cd43b1ef06/poster.jpg?v=20261207"
 },
 {
-"id": "6a6c2cf606b8be0b08c7f8bb",
-"brand": "Womaness",
+"id": "6b030c86d309144ebc355aa3",
+"brand": "Bonafide",
 "proven": 38,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a6c2cf606b8be0b08c7f8bb/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1793552478340685/6a6c2cf606b8be0b08c7f8bb/14a3c466-c3b6-4e24-a2ad-b595712d08fb.mp4"
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1172129891906479/6b030c86d309144ebc355aa3/ad1e1ce8-972c-41e2-b1c1-835f3a08dc7d.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a6c2cf606b8be0b08c7f8bb/poster.jpg?v=20261207"
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1172129891906479/6b030c86d309144ebc355aa3/ab03251c-c9eb-4899-bdd8-e7b80ec4b7eb.jpg"
 },
 {
 "id": "6ac4c8eb67369d32ccff4159",
@@ -18607,6 +18079,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6ac5d2255c0724606cf8c8ac/poster.jpg?v=20261207"
 },
 {
+"id": "6ac5d2255c0724606cf8c8b4",
+"brand": "Thorne",
+"proven": 37,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/28390025804012020/6ac5d2255c0724606cf8c8b4/11060c56-719d-4bb3-a3ba-4dbdce7675a6.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/28390025804012020/6ac5d2255c0724606cf8c8b4/25a1dcab-43e3-4779-8259-d0afcb20b1e3.jpg"
+},
+{
 "id": "6af66d5fad1622519f7746ec",
 "brand": "HUM Nutrition",
 "proven": 37,
@@ -18627,6 +18108,24 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/6af66d5fad1622519f7746ed/poster.jpg?v=20261207"
 },
 {
+"id": "6af81778ad1622519f8c046e",
+"brand": "Bonafide",
+"proven": 37,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1609049617103336/6af81778ad1622519f8c046e/62cdb18e-288f-4fe1-b588-c5665f0fab76.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1609049617103336/6af81778ad1622519f8c046e/9ca85f6c-f88e-42d2-86d7-6af6b18114e1.jpg"
+},
+{
+"id": "6afb5d6a4b1c7b963f034129",
+"brand": "Bonafide",
+"proven": 37,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1082461438154164/6afb5d6a4b1c7b963f034129/32fe0bf3-28f3-4019-be09-a188ce311561.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1082461438154164/6afb5d6a4b1c7b963f034129/ba314588-3529-4d12-a781-6bdc9278804d.jpg"
+},
+{
 "id": "6982f84709c0e6d8afae4069",
 "brand": "Womaness",
 "proven": 37,
@@ -18635,6 +18134,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1422259749310681/6982f84709c0e6d8afae4069/6740186e-efbc-406a-9652-6fbd036fb68f.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6982f84709c0e6d8afae4069/poster.jpg?v=20261207"
+},
+{
+"id": "6a95172a0973d675993bf000",
+"brand": "Womaness",
+"proven": 37,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a95172a0973d675993bf000/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2479825812536763/6a95172a0973d675993bf000/695fd8e7-7c25-44e1-9f25-b06e805bd29d.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a95172a0973d675993bf000/poster.jpg?v=20261207"
 },
 {
 "id": "6b1102bed309144ebc48e82d",
@@ -18875,26 +18384,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1624138202696702/6acdce205c0724606c2de77c/48032d58-a2f6-4f84-8f89-8511e5858a0f.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6acdce205c0724606c2de77c/poster.jpg?v=20261207"
-},
-{
-"id": "69c4622b3ea14393207b6311",
-"brand": "Womaness",
-"proven": 36,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/69c4622b3ea14393207b6311/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1454781729484566/69c4622b3ea14393207b6311/edd9d531-0269-4b2e-a203-6aee9e8a0ec6.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/69c4622b3ea14393207b6311/poster.jpg?v=20261207"
-},
-{
-"id": "6a37a81e3d2842673417d7af",
-"brand": "Womaness",
-"proven": 36,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a37a81e3d2842673417d7af/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1006767858640373/6a37a81e3d2842673417d7af/75f0553b-3048-4a9d-8f46-8c95b4882e0f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a37a81e3d2842673417d7af/poster.jpg?v=20261207"
 },
 {
 "id": "6b0f7f75d309144ebcf83222",
@@ -19207,6 +18696,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/6af66d5fad1622519f7746eb/poster.jpg?v=20261207"
 },
 {
+"id": "6afb5d6a4b1c7b963f034111",
+"brand": "Bonafide",
+"proven": 35,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1462970235926285/6afb5d6a4b1c7b963f034111/ba8f5a48-5879-4657-82a6-079134da9a2c.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1462970235926285/6afb5d6a4b1c7b963f034111/0f4b830e-8829-4003-8a0e-2925627408fd.jpg"
+},
+{
 "id": "6b030c85d309144ebc355a42",
 "brand": "Bonafide",
 "proven": 35,
@@ -19225,6 +18723,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/5675179722706996/6b030c86d309144ebc355a52/18819d10-ff99-4e8e-8a34-d1c750ea3778.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b030c86d309144ebc355a52/poster.jpg?v=20261207"
+},
+{
+"id": "6a99b8610973d675995a3598",
+"brand": "Womaness",
+"proven": 35,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3598/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2209817149644586/6a99b8610973d675995a3598/d6f3c49c-70d7-4c50-95c0-90d9167124b1.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3598/poster.jpg?v=20261207"
 },
 {
 "id": "6af2d002ad1622519fbd99c4",
@@ -19487,16 +18995,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/myvitamins/6aee7de8e610a504ad2be8b2/poster.jpg?v=20261207"
 },
 {
-"id": "6b0ef30cd309144ebc853b3c",
-"brand": "Ritual",
-"proven": 34,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6b0ef30cd309144ebc853b3c/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1173047351781591/6b0ef30cd309144ebc853b3c/c4dfa3d6-d59f-4d45-8e6c-1310f86600a6.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6b0ef30cd309144ebc853b3c/poster.jpg?v=20261207"
-},
-{
 "id": "6953ea3f06f16fea2304e197",
 "brand": "Womaness",
 "proven": 34,
@@ -19505,26 +19003,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/849158731224694/6953ea3f06f16fea2304e197/036b339b-311c-4c5e-9bce-73a814139d4e.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6953ea3f06f16fea2304e197/poster.jpg?v=20261207"
-},
-{
-"id": "6953ea3f06f16fea2304e199",
-"brand": "Womaness",
-"proven": 34,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6953ea3f06f16fea2304e199/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1954612355270301/6953ea3f06f16fea2304e199/04be405c-7dea-4527-a211-26f13ad10be6.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6953ea3f06f16fea2304e199/poster.jpg?v=20261207"
-},
-{
-"id": "6a3a997a3d28426734312c24",
-"brand": "Womaness",
-"proven": 34,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a3a997a3d28426734312c24/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1312817854379044/6a3a997a3d28426734312c24/bed34498-da05-4a75-8300-edf2deb814c5.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a3a997a3d28426734312c24/poster.jpg?v=20261207"
 },
 {
 "id": "6a3c9ced3d284267344c9df5",
@@ -19955,16 +19433,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/936111796246842/6ade62b5266c67057d88c4bb/2f120b79-f133-4319-a96d-b3ca3fbef806.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ade62b5266c67057d88c4bb/poster.jpg?v=20261207"
-},
-{
-"id": "69fa08a146012bac5d833b98",
-"brand": "Kindra",
-"proven": 33,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/69fa08a146012bac5d833b98/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1223043306574662/69fa08a146012bac5d833b98/3d128ea7-0c4f-4b30-b1f4-3bb958cbea4c.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/69fa08a146012bac5d833b98/poster.jpg?v=20261207"
 },
 {
 "id": "6a810ea6bd1fb96166839bc5",
@@ -20707,6 +20175,42 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/69b642ffc32a3e3756d125ac/poster.jpg?v=20261207"
 },
 {
+"id": "6af4e377ad1622519f928628",
+"brand": "Bonafide",
+"proven": 30,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1149855204082838/6af4e377ad1622519f928628/dab07d3d-2031-48e8-a3ef-a9ef32d32445.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1149855204082838/6af4e377ad1622519f928628/2a9d312f-f272-4359-8c2c-19614a6aadef.jpg"
+},
+{
+"id": "6af4e377ad1622519f92862d",
+"brand": "Bonafide",
+"proven": 30,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2188714115324726/6af4e377ad1622519f92862d/3774b16b-6c1b-4218-a08f-ef9295fb8578.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2188714115324726/6af4e377ad1622519f92862d/431567c3-2398-43bc-9b09-b00786b0282a.jpg"
+},
+{
+"id": "6af4e377ad1622519f928613",
+"brand": "Bonafide",
+"proven": 30,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1144477741633486/6af4e377ad1622519f928613/a244e22c-2e8f-4eb9-bb62-f3fe16c8706a.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1144477741633486/6af4e377ad1622519f928613/e9562a41-7a9b-438e-9e46-9ebf7e3f6add.jpg"
+},
+{
+"id": "6af4e377ad1622519f928624",
+"brand": "Bonafide",
+"proven": 30,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1194305986841746/6af4e377ad1622519f928624/f4222a3e-861f-4223-86cc-7b229ec45df2.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1194305986841746/6af4e377ad1622519f928624/5629f12f-ffc4-4c50-a1ce-334fbe5ab085.jpg"
+},
+{
 "id": "6a6e9cdb06b8be0b08d7ca8e",
 "brand": "Momentous",
 "proven": 30,
@@ -20715,16 +20219,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1453985519830893/6a6e9cdb06b8be0b08d7ca8e/805f5883-cfc3-4ed8-98b2-57410c5a9f32.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6a6e9cdb06b8be0b08d7ca8e/poster.jpg?v=20261207"
-},
-{
-"id": "6a7c0c1abd1fb961665ff990",
-"brand": "Womaness",
-"proven": 30,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7c0c1abd1fb961665ff990/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1337638975194298/6a7c0c1abd1fb961665ff990/96cb1493-a2f9-46e5-9233-31ba354056e2.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a7c0c1abd1fb961665ff990/poster.jpg?v=20261207"
 },
 {
 "id": "69d851554dbfa8a40b8a0231",
@@ -20745,16 +20239,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1955608285041967/69d851554dbfa8a40b8a024a/95059d70-4ac8-42be-b662-2b5e983308b1.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/69d851554dbfa8a40b8a024a/poster.jpg?v=20261207"
-},
-{
-"id": "6a4d8ccd69c9b9098474e1db",
-"brand": "Womaness",
-"proven": 30,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a4d8ccd69c9b9098474e1db/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2474473286370178/6a4d8ccd69c9b9098474e1db/0be0057c-3df3-486c-a708-dfbc052f4325.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a4d8ccd69c9b9098474e1db/poster.jpg?v=20261207"
 },
 {
 "id": "6b030a29d309144ebc2befeb",
@@ -20885,16 +20369,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2926060411099580/6af978efad1622519f7184a3/d3f67b29-c71e-46dd-95ea-9b583b13b7e5.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/oriel-magnesium/6af978efad1622519f7184a3/poster.jpg?v=20261207"
-},
-{
-"id": "698fc6068d2d4d38e6083f91",
-"brand": "FabU",
-"proven": 29,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/698fc6068d2d4d38e6083f91/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2118209605674314/698fc6068d2d4d38e6083f91/dd7b0450-eade-4f28-bb89-e4402b30be17.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/698fc6068d2d4d38e6083f91/poster.jpg?v=20261207"
 },
 {
 "id": "68eaa148da749d26b0bba0df",
@@ -21037,16 +20511,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/69ea9ea9bdb47646c48bf9d3/poster.jpg?v=20261207"
 },
 {
-"id": "6ac191fd67369d32cce9028d",
-"brand": "Womaness",
-"proven": 29,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ac191fd67369d32cce9028d/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1657351385812309/6ac191fd67369d32cce9028d/e564e88b-da6e-4005-a916-997efe87145c.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ac191fd67369d32cce9028d/poster.jpg?v=20261207"
-},
-{
 "id": "6982f84709c0e6d8afae4061",
 "brand": "Womaness",
 "proven": 29,
@@ -21055,6 +20519,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/4054319134703418/6982f84709c0e6d8afae4061/da158058-09d0-4d57-b3c9-b914a9c40727.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6982f84709c0e6d8afae4061/poster.jpg?v=20261207"
+},
+{
+"id": "6ac191fd67369d32cce9028d",
+"brand": "Womaness",
+"proven": 29,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ac191fd67369d32cce9028d/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1657351385812309/6ac191fd67369d32cce9028d/e564e88b-da6e-4005-a916-997efe87145c.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ac191fd67369d32cce9028d/poster.jpg?v=20261207"
 },
 {
 "id": "6b030a29d309144ebc2bef89",
@@ -21157,6 +20631,16 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6af85e4aad1622519f270df4/poster.jpg?v=20261207"
 },
 {
+"id": "6ae134a956ed2689ffae6ddc",
+"brand": "Novomins Nutrition",
+"proven": 28,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/novomins-nutrition/6ae134a956ed2689ffae6ddc/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2214648406130917/6ae134a956ed2689ffae6ddc/8a56581d-1ea7-4d5e-8c6d-be9d68f416b4.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/novomins-nutrition/6ae134a956ed2689ffae6ddc/poster.jpg?v=20261207"
+},
+{
 "id": "6a9da29e0973d6759974a40e",
 "brand": "Equi London",
 "proven": 28,
@@ -21165,6 +20649,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1386854119594868/6a9da29e0973d6759974a40e/612c79b2-1520-438b-8771-b730fac9d3fe.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/equi-london/6a9da29e0973d6759974a40e/poster.jpg?v=20261207"
+},
+{
+"id": "6a8f671b54d81c5891f50a23",
+"brand": "Womaness",
+"proven": 28,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a8f671b54d81c5891f50a23/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1036237669170532/6a8f671b54d81c5891f50a23/1bedc678-58db-4618-b87d-c20c491084b8.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a8f671b54d81c5891f50a23/poster.jpg?v=20261207"
 },
 {
 "id": "6a975b4e0973d675994a52d9",
@@ -21267,16 +20761,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/6a070c0108c1a6eaf936e2de/poster.jpg?v=20261207"
 },
 {
-"id": "698fc6068d2d4d38e6083fa1",
-"brand": "FabU",
-"proven": 27,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/698fc6068d2d4d38e6083fa1/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1924242998973708/698fc6068d2d4d38e6083fa1/f1b581d5-2933-4e18-97de-75513f230eed.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/fabu/698fc6068d2d4d38e6083fa1/poster.jpg?v=20261207"
-},
-{
 "id": "68eaa148da749d26b0bba0dc",
 "brand": "Revive Active",
 "proven": 27,
@@ -21325,16 +20809,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1692525888835954/696a9cc2a09686cb266f404e/8b72e8ae-8f9c-4d41-9230-2e2d9acafee2.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/lumity/696a9cc2a09686cb266f404e/poster.jpg?v=20261207"
-},
-{
-"id": "69d16d834dbfa8a40b1856da",
-"brand": "HUM Nutrition",
-"proven": 27,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/69d16d834dbfa8a40b1856da/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2923323131332003/69d16d834dbfa8a40b1856da/4eae6fa1-a90d-4970-b1f9-a433f4c99872.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/69d16d834dbfa8a40b1856da/poster.jpg?v=20261207"
 },
 {
 "id": "6b106a93d309144ebc44db43",
@@ -21457,6 +20931,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/gold-collagen/6af7bc89ad1622519f7c3320/poster.jpg?v=20261207"
 },
 {
+"id": "6ae134a956ed2689ffae6dc7",
+"brand": "Novomins Nutrition",
+"proven": 26,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1092774813537657/6ae134a956ed2689ffae6dc7/794a7e99-6768-46d6-bbde-0deb82a36cdd.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1092774813537657/6ae134a956ed2689ffae6dc7/179db127-4666-4e46-be75-00ae71834fbd.jpg"
+},
+{
 "id": "6b0dc969d309144ebce412e3",
 "brand": "Ancient + Brave",
 "proven": 26,
@@ -21557,14 +21040,13 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/6afcd111d0e66a5901c701fc/poster.jpg?v=20261207"
 },
 {
-"id": "69d16d834dbfa8a40b1856c6",
-"brand": "HUM Nutrition",
+"id": "6afb5d6a4b1c7b963f0341db",
+"brand": "Bonafide",
 "proven": 26,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/69d16d834dbfa8a40b1856c6/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1253768603632596/69d16d834dbfa8a40b1856c6/d18ce98c-d454-4d61-8185-909c9435c5a6.mp4"
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3251235985072205/6afb5d6a4b1c7b963f0341db/86910370-ecfb-4a9c-badc-2160be566750.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/69d16d834dbfa8a40b1856c6/poster.jpg?v=20261207"
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3251235985072205/6afb5d6a4b1c7b963f0341db/7b456156-6413-425e-8f87-df62f1f62e53.jpg"
 },
 {
 "id": "6b06c659d309144ebce0a695",
@@ -21795,6 +21277,24 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/4513420802265201/6afd9441d0e66a5901357c19/b9a671a3-0379-4c57-98b5-ad2e96eaa876.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6afd9441d0e66a5901357c19/poster.jpg?v=20261207"
+},
+{
+"id": "6afb5d6a4b1c7b963f03418e",
+"brand": "Bonafide",
+"proven": 25,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1600033341435639/6afb5d6a4b1c7b963f03418e/b80e3569-e6f9-476e-8de3-e454b072a21d.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1600033341435639/6afb5d6a4b1c7b963f03418e/51fd3c89-0db7-4b52-93db-2c46af3bb98d.jpg"
+},
+{
+"id": "6af4e377ad1622519f928667",
+"brand": "Bonafide",
+"proven": 25,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1296634375962553/6af4e377ad1622519f928667/ea397b0c-4662-4a45-a307-558d9d2e2101.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1296634375962553/6af4e377ad1622519f928667/cb7ab507-ca8f-4229-a69e-1b611f98b2ff.jpg"
 },
 {
 "id": "6aff5d60d309144ebc19a176",
@@ -22537,6 +22037,33 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/equi-london/69fe80d608c1a6eaf9093f3a/poster.jpg?v=20261207"
 },
 {
+"id": "6b04c4bfd309144ebc06ecce",
+"brand": "O Positiv",
+"proven": 22,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1130847526603818/6b04c4bfd309144ebc06ecce/06a70364-1271-467a-85a4-9ecc1e8150db.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1130847526603818/6b04c4bfd309144ebc06ecce/f89747da-0cc7-47ff-b87d-4c4da860ad37.jpg"
+},
+{
+"id": "6b04c4bfd309144ebc06ed03",
+"brand": "O Positiv",
+"proven": 22,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1877941033334862/6b04c4bfd309144ebc06ed03/a2a6720a-bf86-4f9e-9ea8-41548584ff21.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1877941033334862/6b04c4bfd309144ebc06ed03/370c54ba-3c8e-40b1-9792-678c1b65e40d.jpg"
+},
+{
+"id": "6b04c4bfd309144ebc06ece5",
+"brand": "O Positiv",
+"proven": 22,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1098350743266088/6b04c4bfd309144ebc06ece5/76bff519-b70b-4edd-a99b-168316cce06b.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1098350743266088/6b04c4bfd309144ebc06ece5/3f569652-f76b-4dbe-b899-a545c4c4b33d.jpg"
+},
+{
 "id": "6b03c79ed309144ebc4cba20",
 "brand": "Thorne",
 "proven": 22,
@@ -22545,6 +22072,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2764823473965275/6b03c79ed309144ebc4cba20/443d0a3b-a546-40ac-935c-67450d606efb.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/thorne/6b03c79ed309144ebc4cba20/poster.jpg?v=20261207"
+},
+{
+"id": "6afb5d6a4b1c7b963f0341a1",
+"brand": "Bonafide",
+"proven": 22,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1151631550583465/6afb5d6a4b1c7b963f0341a1/692d4815-2c4b-4dc5-8f86-bdf36ef18be6.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1151631550583465/6afb5d6a4b1c7b963f0341a1/c616351a-e195-4b6a-903f-fd4f0a16dd9b.jpg"
 },
 {
 "id": "6b05feaed309144ebc210006",
@@ -22557,6 +22093,16 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/needed/6b05feaed309144ebc210006/poster.jpg?v=20261207"
 },
 {
+"id": "6a8f671b54d81c5891f50a24",
+"brand": "Womaness",
+"proven": 22,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a8f671b54d81c5891f50a24/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1096446299484643/6a8f671b54d81c5891f50a24/0ca4023c-960d-4e5d-a4b5-5b6389883842.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a8f671b54d81c5891f50a24/poster.jpg?v=20261207"
+},
+{
 "id": "6982f84709c0e6d8afae4066",
 "brand": "Womaness",
 "proven": 22,
@@ -22567,6 +22113,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6982f84709c0e6d8afae4066/poster.jpg?v=20261207"
 },
 {
+"id": "69f43994280f6afea16c21c3",
+"brand": "Womaness",
+"proven": 22,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1283464909979811/69f43994280f6afea16c21c3/d6257d78-ef80-4432-8767-d43f22efe21e.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1283464909979811/69f43994280f6afea16c21c3/69e00c43-6a4f-45f1-9478-959b61d4a9fa.jpg"
+},
+{
 "id": "6b030a29d309144ebc2bf0ed",
 "brand": "Semaine Health",
 "proven": 22,
@@ -22575,16 +22130,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2641290426306915/6b030a29d309144ebc2bf0ed/ef9f1c78-d5c2-4c03-81f7-1d425767608a.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/semaine-health/6b030a29d309144ebc2bf0ed/poster.jpg?v=20261207"
-},
-{
-"id": "6a187594e8ca73cd439349ea",
-"brand": "Kindra",
-"proven": 22,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/6a187594e8ca73cd439349ea/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1026438303151575/6a187594e8ca73cd439349ea/3c636fe6-b21f-47ea-93ed-03ff9ad84f0f.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/6a187594e8ca73cd439349ea/poster.jpg?v=20261207"
 },
 {
 "id": "6b014ee4d309144ebcd89e2c",
@@ -22845,6 +22390,24 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/28118441277849246/6a9da29e0973d6759974a414/072dde7f-9d7b-490c-9049-aba5829e4e46.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/equi-london/6a9da29e0973d6759974a414/poster.jpg?v=20261207"
+},
+{
+"id": "6b04c4bfd309144ebc06ecf5",
+"brand": "O Positiv",
+"proven": 21,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1404054068217065/6b04c4bfd309144ebc06ecf5/b461e7ec-a4ec-4e9d-a95b-792110a75447.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1404054068217065/6b04c4bfd309144ebc06ecf5/dc43c037-97a0-4a21-b0c2-5acfb89e848d.jpg"
+},
+{
+"id": "6b0085b2d309144ebcb9c822",
+"brand": "Bonafide",
+"proven": 21,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2189309451684310/6b0085b2d309144ebcb9c822/4607b1ad-8c4f-47cd-85e5-bc802a50b339.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2189309451684310/6b0085b2d309144ebcb9c822/97ff53af-a58d-4661-ab57-ad43ab374d48.jpg"
 },
 {
 "id": "6ac191fd67369d32cce90288",
@@ -23165,6 +22728,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27521105380899392/6acc7e895c0724606c2592a4/33f0b045-81d9-4e7a-a217-d117f2f496d9.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6acc7e895c0724606c2592a4/poster.jpg?v=20261207"
+},
+{
+"id": "6a130c56d2cb00dd45c90fc1",
+"brand": "Womaness",
+"proven": 20,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/976673185362428/6a130c56d2cb00dd45c90fc1/48686845-9566-477a-be5b-a6a981b90ceb.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/976673185362428/6a130c56d2cb00dd45c90fc1/fadfd632-a77a-4e99-9c56-0b1c8874f3be.jpg"
 },
 {
 "id": "6b030a29d309144ebc2bef7e",
@@ -23827,16 +23399,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/arrae/6b06b0bbd309144ebc937b67/poster.jpg?v=20261207"
 },
 {
-"id": "6b0889fbd309144ebc310c43",
-"brand": "Bonafide",
-"proven": 18,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310c43/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1130875269850690/6b0889fbd309144ebc310c43/ca7fec5a-9665-4496-85d4-1d784b36a056.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0889fbd309144ebc310c43/poster.jpg?v=20261207"
-},
-{
 "id": "6b06c659d309144ebce0a68f",
 "brand": "Momentous",
 "proven": 18,
@@ -24257,6 +23819,25 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/6ab55d06fce96c9e25bb5c84/poster.jpg?v=20261207"
 },
 {
+"id": "6a99b8610973d675995a3592",
+"brand": "Womaness",
+"proven": 17,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3592/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2259514674844320/6a99b8610973d675995a3592/2d85a322-4e48-4565-a5b1-8287b46a85a8.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3592/poster.jpg?v=20261207"
+},
+{
+"id": "69ba9aedc32a3e37561e2707",
+"brand": "Womaness",
+"proven": 17,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/979846021370546/69ba9aedc32a3e37561e2707/8b3cbc0e-9161-4292-9c0f-c563debe07a8.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/979846021370546/69ba9aedc32a3e37561e2707/5171da6f-7f71-4785-9df2-6e6b1dcf57f6.jpg"
+},
+{
 "id": "6b11228fd309144ebcaa827f",
 "brand": "Semaine Health",
 "proven": 17,
@@ -24435,16 +24016,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1788830055561084/6b0b9f3ed309144ebc192728/2854e02a-8615-4649-874d-235690a117c5.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6b0b9f3ed309144ebc192728/poster.jpg?v=20261207"
-},
-{
-"id": "6b05383ad309144ebc1e52ac",
-"brand": "Metagenics ANZ",
-"proven": 17,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6b05383ad309144ebc1e52ac/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1188658143486070/6b05383ad309144ebc1e52ac/c96d71b5-c7ef-4a68-8b5f-17cb45d2ca64.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6b05383ad309144ebc1e52ac/poster.jpg?v=20261207"
 },
 {
 "id": "6b07f1dcd309144ebc4e5d6d",
@@ -24637,14 +24208,14 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6b0ef30cd309144ebc853b41/poster.jpg?v=20261207"
 },
 {
-"id": "6b0af3fbd309144ebcd4539d",
-"brand": "Bonafide",
+"id": "6ab7c673fce96c9e25cb09cf",
+"brand": "Womaness",
 "proven": 16,
 "cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0af3fbd309144ebcd4539d/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1644493377477299/6b0af3fbd309144ebcd4539d/eb3ec30b-79c6-420e-b4dc-3a755422648f.mp4"
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ab7c673fce96c9e25cb09cf/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1090355030176733/6ab7c673fce96c9e25cb09cf/d369ba66-7bcc-4c02-85c6-6a1f7709d38a.mp4"
 ],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/bonafide/6b0af3fbd309144ebcd4539d/poster.jpg?v=20261207"
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ab7c673fce96c9e25cb09cf/poster.jpg?v=20261207"
 },
 {
 "id": "6aff1338d0e66a5901375a60",
@@ -24937,6 +24508,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/equi-london/6a6b5ddf06b8be0b08c2301d/poster.jpg?v=20261207"
 },
 {
+"id": "6b0085b2d309144ebcb9c836",
+"brand": "Bonafide",
+"proven": 15,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1118154694356368/6b0085b2d309144ebcb9c836/c098efcf-0cd3-4edc-a585-f4eb268f5e81.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1118154694356368/6b0085b2d309144ebcb9c836/b8b8deca-72ed-4cbc-aff7-7f1f1bffceb1.jpg"
+},
+{
 "id": "6b06c659d309144ebce0a697",
 "brand": "Momentous",
 "proven": 15,
@@ -24945,16 +24525,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1856718788555839/6b06c659d309144ebce0a697/1cf30bba-26bf-4797-a1a3-7c8d658a75de.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6b06c659d309144ebce0a697/poster.jpg?v=20261207"
-},
-{
-"id": "69fda1199f9320f2b1aa50c6",
-"brand": "Kindra",
-"proven": 15,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/69fda1199f9320f2b1aa50c6/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/999199752680012/69fda1199f9320f2b1aa50c6/36f348e9-d5e5-433e-b7fe-9219a6c78f08.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/69fda1199f9320f2b1aa50c6/poster.jpg?v=20261207"
 },
 {
 "id": "6acaffb75c0724606c1c75bb",
@@ -25847,6 +25417,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6b10c561d309144ebc52bb56/poster.jpg?v=20261207"
 },
 {
+"id": "6b0085b2d309144ebcb9c840",
+"brand": "Bonafide",
+"proven": 13,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1658065676016794/6b0085b2d309144ebcb9c840/5e250b9a-1506-4a98-8532-28b740935445.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1658065676016794/6b0085b2d309144ebcb9c840/195a3f9e-ad80-4938-84bf-9bf2668eb696.jpg"
+},
+{
 "id": "6b06c659d309144ebce0a683",
 "brand": "Momentous",
 "proven": 13,
@@ -25875,6 +25454,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1486657230270074/6b06c659d309144ebce0a673/c549733a-ef29-4948-b8cb-dc0027496613.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6b06c659d309144ebce0a673/poster.jpg?v=20261207"
+},
+{
+"id": "6a99b8610973d675995a3591",
+"brand": "Womaness",
+"proven": 13,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3591/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1714664749587951/6a99b8610973d675995a3591/d8345fae-d785-4a89-846c-769ea65a639c.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6a99b8610973d675995a3591/poster.jpg?v=20261207"
 },
 {
 "id": "6aefc0ee9267c76d5f373f84",
@@ -26507,6 +26096,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/pendulum-life/6b0f00f2d309144ebce36c16/poster.jpg?v=20261207"
 },
 {
+"id": "6b03ade1d309144ebc0e8308",
+"brand": "Novomins Nutrition",
+"proven": 11,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1629705822534590/6b03ade1d309144ebc0e8308/0c6632f6-796f-4cfb-98ad-54bb573bd13f.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1629705822534590/6b03ade1d309144ebc0e8308/ab8122fb-6475-4e33-b8f3-953958c79610.jpg"
+},
+{
 "id": "6b0b4704d309144ebc02373f",
 "brand": "Sisterly",
 "proven": 11,
@@ -26695,16 +26293,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/967237862864764/6b05feaed309144ebc210005/72579c21-172f-4dc8-b1fc-d2f4f0207084.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/needed/6b05feaed309144ebc210005/poster.jpg?v=20261207"
-},
-{
-"id": "69fda1199f9320f2b1aa50c9",
-"brand": "Kindra",
-"proven": 11,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/69fda1199f9320f2b1aa50c9/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1678915633445176/69fda1199f9320f2b1aa50c9/0ec22683-3161-4d56-80ba-b305659ccf45.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/kindra/69fda1199f9320f2b1aa50c9/poster.jpg?v=20261207"
 },
 {
 "id": "6aed91d4e17b7b530012026f",
@@ -27097,16 +26685,6 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6aebacf3500e84bdc7d75048/poster.jpg?v=20261207"
 },
 {
-"id": "6aebacf3500e84bdc7d75061",
-"brand": "Metagenics ANZ",
-"proven": 11,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6aebacf3500e84bdc7d75061/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1814334459895275/6aebacf3500e84bdc7d75061/5e3a2df9-de4f-4248-aa49-f64e09ca0ba7.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6aebacf3500e84bdc7d75061/poster.jpg?v=20261207"
-},
-{
 "id": "6aebacf3500e84bdc7d75069",
 "brand": "Metagenics ANZ",
 "proven": 11,
@@ -27335,6 +26913,15 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1589713505800039/6ad2b8b9d8a94411bdcd1bfc/91ca5911-aec5-4adc-a47e-59bc8333c175.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/6ad2b8b9d8a94411bdcd1bfc/poster.jpg?v=20261207"
+},
+{
+"id": "69d16d834dbfa8a40b1856d2",
+"brand": "HUM Nutrition",
+"proven": 10,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2013669439579320/69d16d834dbfa8a40b1856d2/8e283769-9ebb-4058-9faf-e1c5bfede557.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2013669439579320/69d16d834dbfa8a40b1856d2/297348cc-b23d-45b0-8492-ffe7ccbe0335.jpg"
 },
 {
 "id": "6b0889fbd309144ebc310ce0",
@@ -27875,6 +27462,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2697344720714629/6aff5d60d309144ebc19a101/80cdf293-db71-450a-b27e-8851a72cd3ea.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/needed/6aff5d60d309144ebc19a101/poster.jpg?v=20261207"
+},
+{
+"id": "6ab7c673fce96c9e25cb09ce",
+"brand": "Womaness",
+"proven": 9,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ab7c673fce96c9e25cb09ce/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1142495754771051/6ab7c673fce96c9e25cb09ce/bc6ccd15-84bf-4de7-9051-9a1f7c68537d.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ab7c673fce96c9e25cb09ce/poster.jpg?v=20261207"
 },
 {
 "id": "6b1178fcd309144ebcdd639d",
@@ -28567,6 +28164,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/hum-nutrition/6aa39366fce96c9e254a7221/poster.jpg?v=20261207"
 },
 {
+"id": "6b0085b2d309144ebcb9c7f2",
+"brand": "Bonafide",
+"proven": 8,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1473835001369801/6b0085b2d309144ebcb9c7f2/714bd66a-fe79-4131-ba71-1117101452ca.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1473835001369801/6b0085b2d309144ebcb9c7f2/f865043a-0be8-42ad-8ca8-8001230d15ff.jpg"
+},
+{
 "id": "6b0ca244d309144ebce61b65",
 "brand": "Needed",
 "proven": 8,
@@ -28975,16 +28581,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2210626019879032/6b0fa5c3d309144ebc9cfd06/275788b2-f08c-4840-ac93-05921e00c1ec.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/novomins-nutrition/6b0fa5c3d309144ebc9cfd06/poster.jpg?v=20261207"
-},
-{
-"id": "6b088dd3d309144ebc566c33",
-"brand": "Novomins Nutrition",
-"proven": 7,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/novomins-nutrition/6b088dd3d309144ebc566c33/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2372899003461233/6b088dd3d309144ebc566c33/95495e9c-e123-4890-bd84-bd48399f1779.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/novomins-nutrition/6b088dd3d309144ebc566c33/poster.jpg?v=20261207"
 },
 {
 "id": "6b0fa5c3d309144ebc9d015e",
@@ -29857,6 +29453,15 @@
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/ritual/6b10c561d309144ebc52bb27/poster.jpg?v=20261207"
 },
 {
+"id": "6b0085b2d309144ebcb9c7e4",
+"brand": "Bonafide",
+"proven": 6,
+"cands": [
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1676500310544471/6b0085b2d309144ebcb9c7e4/18eac155-0148-411c-ae6e-408076ec06b5.mp4"
+],
+"poster": "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1676500310544471/6b0085b2d309144ebcb9c7e4/568393d5-4e40-480d-a9e8-69351daf16df.jpg"
+},
+{
 "id": "6b06c659d309144ebce0a67e",
 "brand": "Momentous",
 "proven": 6,
@@ -29885,6 +29490,16 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1185212074191144/6b06c659d309144ebce0a66f/c37edd86-0e9c-4c18-828e-507384f13920.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/momentous/6b06c659d309144ebce0a66f/poster.jpg?v=20261207"
+},
+{
+"id": "6ab7c673fce96c9e25cb09cd",
+"brand": "Womaness",
+"proven": 6,
+"cands": [
+"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ab7c673fce96c9e25cb09cd/video.mp4?v=20261207",
+"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1067807495865507/6ab7c673fce96c9e25cb09cd/c2b7f0dc-e5ce-469d-a57b-bb8e4b0db583.mp4"
+],
+"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/womaness/6ab7c673fce96c9e25cb09cd/poster.jpg?v=20261207"
 },
 {
 "id": "6a761d656cce0562363550da",
@@ -30005,36 +29620,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1030712579890068/6a6b8f1106b8be0b08c39223/e184c29e-7aca-4e8f-8d5e-dbb9055bb0ac.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/marine-vitality/6a6b8f1106b8be0b08c39223/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b279",
-"brand": "Her Vitality",
-"proven": 6,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b279/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1094559870286163/6b088037d309144ebc07b279/16104823-650e-4231-90b8-7412181a7069.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b279/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b294",
-"brand": "Her Vitality",
-"proven": 6,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b294/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2829029914159001/6b088037d309144ebc07b294/1228bfcc-e5dc-41c8-b986-257d7cabdcd9.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b294/poster.jpg?v=20261207"
-},
-{
-"id": "6b088037d309144ebc07b29e",
-"brand": "Her Vitality",
-"proven": 6,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b29e/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1530212329212712/6b088037d309144ebc07b29e/e79c5b07-631d-4d83-9695-7b3bbe0c618e.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/her-vitality/6b088037d309144ebc07b29e/poster.jpg?v=20261207"
 },
 {
 "id": "6aee44f531b38702a413185d",
@@ -30235,16 +29820,6 @@
 "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1616696286663858/6acd96515c0724606c2cbee4/af56aaf6-54b0-4b92-ab1c-70ec685210b5.mp4"
 ],
 "poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/mighti/6acd96515c0724606c2cbee4/poster.jpg?v=20261207"
-},
-{
-"id": "6b129d21f07abe4b9a22d91e",
-"brand": "Metagenics ANZ",
-"proven": 6,
-"cands": [
-"https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6b129d21f07abe4b9a22d91e/video.mp4?v=20261207",
-"https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1825397905390083/6b129d21f07abe4b9a22d91e/877a2ba1-7887-4cd4-9525-d11eab42ea0d.mp4"
-],
-"poster": "https://pub-70583d87d1ae49d78024fb434a4421a2.r2.dev/discovery/metagenics-anz/6b129d21f07abe4b9a22d91e/poster.jpg?v=20261207"
 },
 {
 "id": "6b129d21f07abe4b9a22d918",

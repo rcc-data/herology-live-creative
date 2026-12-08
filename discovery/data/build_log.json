@@ -18,19 +18,19 @@
    "market": "IE"
   },
   "Novomins Nutrition": {
-   "raw": 1473,
-   "english": 1276,
-   "scoped": 315,
+   "raw": 1395,
+   "english": 1198,
+   "scoped": 276,
    "kept": 100,
    "drops": {
     "kids": 285,
-    "not in range": 416,
-    "no overlap": 128,
+    "not in range": 389,
+    "no overlap": 116,
     "weight-loss": 28,
     "gut-only": 98,
     "not English": 197,
     "men-only": 6,
-    "over cap": 215
+    "over cap": 176
    },
    "market": "IE"
   },
@@ -48,9 +48,9 @@
    "market": "IE"
   },
   "FabU": {
-   "raw": 605,
-   "english": 585,
-   "scoped": 316,
+   "raw": 601,
+   "english": 581,
+   "scoped": 312,
    "kept": 100,
    "drops": {
     "no overlap": 120,
@@ -59,7 +59,7 @@
     "not English": 20,
     "gut-only": 7,
     "advertorial": 5,
-    "over cap": 216
+    "over cap": 212
    },
    "market": "IE"
   },
@@ -281,22 +281,22 @@
    "market": "NA"
   },
   "O Positiv": {
-   "raw": 1369,
-   "english": 1361,
-   "scoped": 508,
+   "raw": 1202,
+   "english": 1194,
+   "scoped": 341,
    "kept": 100,
    "drops": {
     "weight-loss": 129,
     "no overlap": 724,
     "not English": 8,
-    "over cap": 408
+    "over cap": 241
    },
    "market": "NA"
   },
   "Ritual": {
-   "raw": 1192,
-   "english": 1192,
-   "scoped": 673,
+   "raw": 1190,
+   "english": 1190,
+   "scoped": 671,
    "kept": 100,
    "drops": {
     "no overlap": 375,
@@ -304,7 +304,7 @@
     "gut-only": 73,
     "men-only": 20,
     "weight-loss": 37,
-    "over cap": 573
+    "over cap": 571
    },
    "market": "NA"
   },
@@ -322,25 +322,25 @@
    "market": "NA"
   },
   "Thorne": {
-   "raw": 1122,
-   "english": 1120,
-   "scoped": 490,
+   "raw": 1120,
+   "english": 1118,
+   "scoped": 489,
    "kept": 100,
    "drops": {
     "not in range": 65,
     "no overlap": 500,
     "weight-loss": 42,
-    "men-only": 11,
+    "men-only": 10,
     "gut-only": 12,
     "not English": 2,
-    "over cap": 390
+    "over cap": 389
    },
    "market": "NA"
   },
   "HUM Nutrition": {
-   "raw": 950,
-   "english": 946,
-   "scoped": 146,
+   "raw": 938,
+   "english": 934,
+   "scoped": 134,
    "kept": 100,
    "drops": {
     "weight-loss": 527,
@@ -348,20 +348,20 @@
     "gut-only": 2,
     "advertorial": 4,
     "not English": 4,
-    "over cap": 46
+    "over cap": 34
    },
    "market": "NA"
   },
   "Bonafide": {
-   "raw": 992,
-   "english": 978,
-   "scoped": 802,
+   "raw": 470,
+   "english": 466,
+   "scoped": 347,
    "kept": 100,
    "drops": {
-    "not English": 14,
-    "no overlap": 124,
-    "advertorial": 52,
-    "over cap": 702
+    "not English": 4,
+    "no overlap": 101,
+    "advertorial": 18,
+    "over cap": 247
    },
    "market": "NA"
   },
@@ -378,16 +378,16 @@
    "market": "NA"
   },
   "Love Wellness": {
-   "raw": 958,
-   "english": 958,
-   "scoped": 743,
+   "raw": 926,
+   "english": 926,
+   "scoped": 711,
    "kept": 100,
    "drops": {
     "no overlap": 197,
     "gut-only": 6,
     "weight-loss": 11,
     "not a supplement": 1,
-    "over cap": 643
+    "over cap": 611
    },
    "market": "NA"
   },
@@ -447,25 +447,25 @@
    "market": "NA"
   },
   "Womaness": {
-   "raw": 323,
-   "english": 323,
-   "scoped": 268,
+   "raw": 204,
+   "english": 204,
+   "scoped": 157,
    "kept": 100,
    "drops": {
-    "no overlap": 50,
+    "no overlap": 42,
     "advertorial": 3,
     "men-only": 2,
-    "over cap": 168
+    "over cap": 57
    },
    "market": "NA"
   },
   "Kindra": {
-   "raw": 272,
-   "english": 272,
-   "scoped": 5,
-   "kept": 5,
+   "raw": 127,
+   "english": 127,
+   "scoped": 1,
+   "kept": 1,
    "drops": {
-    "advertorial": 267
+    "advertorial": 126
    },
    "market": "NA"
   },
@@ -734,10 +734,10 @@
    "market": "NA"
   },
   "Women's Wellness By Inno": {
-   "raw": 141,
-   "english": 141,
-   "scoped": 79,
-   "kept": 79,
+   "raw": 138,
+   "english": 138,
+   "scoped": 76,
+   "kept": 76,
    "drops": {
     "weight-loss": 62
    },
@@ -776,19 +776,6 @@
    "drops": {
     "not English": 2,
     "no overlap": 69
-   },
-   "market": "NA"
-  },
-  "Her Vitality": {
-   "raw": 285,
-   "english": 285,
-   "scoped": 277,
-   "kept": 100,
-   "drops": {
-    "men-only": 1,
-    "no overlap": 3,
-    "kids": 4,
-    "over cap": 177
    },
    "market": "NA"
   },
@@ -936,10 +923,10 @@
    "market": "NA"
   },
   "Metagenics ANZ": {
-   "raw": 228,
-   "english": 228,
-   "scoped": 89,
-   "kept": 89,
+   "raw": 223,
+   "english": 223,
+   "scoped": 84,
+   "kept": 84,
    "drops": {
     "weight-loss": 31,
     "no overlap": 105,
@@ -1027,28 +1014,28 @@
    "cards": 1603
   },
   "NA": {
-   "brands": 49,
-   "ads": 4015,
-   "cards": 3785
+   "brands": 48,
+   "ads": 3908,
+   "cards": 3682
   },
   "AU": {
    "brands": 3,
-   "ads": 276,
-   "cards": 271
+   "ads": 271,
+   "cards": 267
   }
  },
  "card_fix": {
-  "copy_groups_before": 3932,
-  "cards_after": 6473,
-  "multi_size_cards": 293,
+  "copy_groups_before": 3871,
+  "cards_after": 6366,
+  "multi_size_cards": 288,
   "repeated_size_cards": 0,
   "largest_card": 3,
-  "same_copy_cards": 3458
+  "same_copy_cards": 3388
  },
- "cards": 6473,
- "ads": 6775,
- "media_jobs": 12486,
- "video_ads": 3230,
- "hooks_read": 1026,
+ "cards": 6366,
+ "ads": 6663,
+ "media_jobs": 12336,
+ "video_ads": 3193,
+ "hooks_read": 1013,
  "media_done": 19567
 }
