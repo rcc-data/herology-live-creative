@@ -1,0 +1,41 @@
+name: Creative Discovery hook OCR (Herology)
+# OCR tier for on-screen hooks: reads the contact sheets that cd-hook-sheets.yml pushed to
+# branches cd-hooks/run-<RUN>-p1..p4, OCRs each frame with tesseract and pushes
+# hooks_ocr_p<N>.json to branch cd-hooks/ocr-<RUN>. Merge into discovery/data/hooks.json afterwards.
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: "Run id of the cd-hook-sheets workflow whose sheets to read"
+        required: true
+permissions:
+  contents: write
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: sudo apt-get install -y -q tesseract-ocr >/dev/null && pip install -q pillow numpy
+      - name: Fetch sheets
+        run: |
+          mkdir -p sheets
+          for p in 1 2 3 4; do
+            git clone -q --depth 1 --branch "cd-hooks/run-${{ inputs.run }}-p$p" "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" s$p
+            cp s$p/*.jpg s$p/index_p$p.json sheets/
+          done
+      - name: OCR
+        env:
+          PART: ${{ matrix.part }}
+          PARTS: "8"
+        run: python3 -u discovery/tools/hook_ocr.py sheets hooks_ocr_p${{ matrix.part }}.json
+      - name: Push result
+        run: |
+          B="cd-hooks/ocr-${{ inputs.run }}-p${{ matrix.part }}"
+          mkdir out && cp hooks_ocr_p${{ matrix.part }}.json out/ && cd out && git init -q -b "$B" && git add -A \
+            && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Hook OCR $B" \
+            && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$B:$B"
