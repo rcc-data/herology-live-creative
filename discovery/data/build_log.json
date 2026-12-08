@@ -1,71 +1,78 @@
 {
  "brands": {
   "Happy Mammoth": {
-   "raw": 1124,
-   "english": 1124,
-   "scoped": 630,
+   "raw": 2207,
+   "english": 2206,
+   "scoped": 1356,
    "kept": 100,
    "drops": {
-    "men-only": 8,
-    "weight-loss": 461,
-    "gut-only": 1,
-    "kids": 3,
+    "men-only": 110,
+    "weight-loss": 704,
+    "gut-only": 11,
+    "kids": 4,
     "no overlap": 7,
     "not in range": 14,
-    "over cap": 530
+    "not English": 1,
+    "over cap": 1256
    },
    "market": "IE"
   },
   "Novomins Nutrition": {
-   "raw": 771,
-   "english": 673,
-   "scoped": 148,
+   "raw": 1473,
+   "english": 1276,
+   "scoped": 315,
    "kept": 100,
    "drops": {
-    "kids": 173,
-    "not in range": 244,
-    "no overlap": 22,
-    "weight-loss": 14,
-    "gut-only": 68,
-    "not English": 98,
-    "men-only": 4,
-    "over cap": 48
+    "kids": 285,
+    "not in range": 416,
+    "no overlap": 128,
+    "weight-loss": 28,
+    "gut-only": 98,
+    "not English": 197,
+    "men-only": 6,
+    "over cap": 215
    },
    "market": "IE"
   },
   "Sisterly": {
-   "raw": 162,
-   "english": 162,
-   "scoped": 160,
+   "raw": 422,
+   "english": 422,
+   "scoped": 394,
    "kept": 100,
    "drops": {
-    "no overlap": 2,
-    "over cap": 60
+    "no overlap": 16,
+    "advertorial": 8,
+    "men-only": 4,
+    "over cap": 294
    },
    "market": "IE"
   },
   "FabU": {
-   "raw": 182,
-   "english": 182,
-   "scoped": 123,
+   "raw": 605,
+   "english": 585,
+   "scoped": 316,
    "kept": 100,
    "drops": {
-    "no overlap": 4,
-    "men-only": 23,
-    "not in range": 32,
-    "over cap": 23
+    "no overlap": 120,
+    "men-only": 74,
+    "not in range": 63,
+    "not English": 20,
+    "gut-only": 7,
+    "advertorial": 5,
+    "over cap": 216
    },
    "market": "IE"
   },
   "Revive Active": {
-   "raw": 66,
-   "english": 66,
-   "scoped": 54,
-   "kept": 54,
+   "raw": 232,
+   "english": 232,
+   "scoped": 155,
+   "kept": 100,
    "drops": {
     "kids": 6,
-    "not in range": 5,
-    "no overlap": 1
+    "not in range": 15,
+    "no overlap": 56,
+    "over cap": 55
    },
    "market": "IE"
   },
@@ -80,843 +87,930 @@
    "market": "IE"
   },
   "Vitabiotics": {
-   "raw": 239,
-   "english": 195,
-   "scoped": 67,
-   "kept": 67,
+   "raw": 1386,
+   "english": 1333,
+   "scoped": 234,
+   "kept": 100,
    "drops": {
-    "no overlap": 94,
-    "not English": 44,
+    "no overlap": 937,
+    "not English": 53,
     "men-only": 10,
-    "not in range": 24
+    "not in range": 136,
+    "kids": 16,
+    "over cap": 134
    },
    "market": "UK"
   },
   "Ancient + Brave": {
-   "raw": 808,
-   "english": 668,
-   "scoped": 604,
+   "raw": 1785,
+   "english": 1477,
+   "scoped": 1319,
    "kept": 100,
    "drops": {
-    "no overlap": 51,
-    "advertorial": 2,
-    "not English": 140,
-    "gut-only": 1,
-    "weight-loss": 10,
-    "over cap": 504
+    "no overlap": 121,
+    "advertorial": 13,
+    "not English": 308,
+    "gut-only": 2,
+    "weight-loss": 18,
+    "not in range": 3,
+    "men-only": 1,
+    "over cap": 1219
    },
    "market": "UK"
   },
   "Wild Nutrition": {
-   "raw": 716,
-   "english": 716,
-   "scoped": 468,
+   "raw": 1789,
+   "english": 1788,
+   "scoped": 1210,
    "kept": 100,
    "drops": {
-    "no overlap": 130,
-    "weight-loss": 95,
-    "advertorial": 16,
-    "men-only": 1,
-    "not in range": 5,
-    "kids": 1,
-    "over cap": 368
+    "no overlap": 282,
+    "weight-loss": 253,
+    "advertorial": 21,
+    "men-only": 2,
+    "not in range": 18,
+    "kids": 2,
+    "not English": 1,
+    "over cap": 1110
    },
    "market": "UK"
   },
   "Feel": {
-   "raw": 494,
-   "english": 444,
-   "scoped": 267,
+   "raw": 1420,
+   "english": 1149,
+   "scoped": 700,
    "kept": 100,
    "drops": {
-    "weight-loss": 87,
-    "no overlap": 87,
-    "not English": 50,
+    "weight-loss": 198,
+    "no overlap": 246,
+    "not English": 271,
     "kids": 2,
-    "gut-only": 1,
-    "over cap": 167
+    "gut-only": 3,
+    "over cap": 600
    },
    "market": "UK"
   },
   "Vida Glow": {
-   "raw": 280,
-   "english": 280,
-   "scoped": 219,
+   "raw": 968,
+   "english": 968,
+   "scoped": 761,
    "kept": 100,
    "drops": {
-    "weight-loss": 9,
-    "no overlap": 52,
-    "over cap": 119
+    "weight-loss": 34,
+    "no overlap": 173,
+    "over cap": 661
    },
    "market": "UK"
   },
   "Bare Biology": {
-   "raw": 165,
-   "english": 165,
-   "scoped": 70,
-   "kept": 70,
+   "raw": 425,
+   "english": 424,
+   "scoped": 187,
+   "kept": 100,
    "drops": {
-    "kids": 10,
-    "not in range": 44,
-    "no overlap": 41
+    "kids": 11,
+    "not in range": 82,
+    "no overlap": 144,
+    "not English": 1,
+    "over cap": 87
    },
    "market": "UK"
   },
   "Bio-Kult": {
-   "raw": 117,
-   "english": 117,
-   "scoped": 3,
-   "kept": 3,
+   "raw": 367,
+   "english": 367,
+   "scoped": 48,
+   "kept": 48,
    "drops": {
-    "no overlap": 96,
-    "gut-only": 17,
-    "weight-loss": 1
+    "no overlap": 261,
+    "gut-only": 55,
+    "weight-loss": 2,
+    "kids": 1
    },
    "market": "UK"
   },
   "Lumity": {
-   "raw": 143,
-   "english": 143,
-   "scoped": 117,
+   "raw": 286,
+   "english": 286,
+   "scoped": 225,
    "kept": 100,
    "drops": {
-    "no overlap": 16,
-    "men-only": 10,
-    "over cap": 17
+    "no overlap": 43,
+    "men-only": 16,
+    "advertorial": 2,
+    "over cap": 125
    },
    "market": "UK"
   },
   "Kollo Health": {
-   "raw": 120,
-   "english": 120,
-   "scoped": 107,
+   "raw": 396,
+   "english": 391,
+   "scoped": 336,
    "kept": 100,
    "drops": {
-    "not in range": 12,
-    "no overlap": 1,
-    "over cap": 7
+    "not in range": 46,
+    "no overlap": 9,
+    "not English": 5,
+    "over cap": 236
    },
    "market": "UK"
   },
   "Health and Her": {
-   "raw": 107,
-   "english": 106,
-   "scoped": 75,
-   "kept": 75,
+   "raw": 323,
+   "english": 322,
+   "scoped": 235,
+   "kept": 100,
    "drops": {
-    "men-only": 26,
+    "men-only": 81,
     "not English": 1,
-    "no overlap": 5
+    "no overlap": 6,
+    "over cap": 135
    },
    "market": "UK"
   },
   "Myvitamins": {
-   "raw": 63,
-   "english": 63,
-   "scoped": 26,
-   "kept": 26,
+   "raw": 265,
+   "english": 262,
+   "scoped": 104,
+   "kept": 100,
    "drops": {
-    "no overlap": 37
+    "no overlap": 157,
+    "weight-loss": 1,
+    "not English": 3,
+    "over cap": 4
    },
    "market": "UK"
   },
   "Equi London": {
-   "raw": 56,
-   "english": 56,
-   "scoped": 48,
-   "kept": 48,
+   "raw": 236,
+   "english": 235,
+   "scoped": 195,
+   "kept": 100,
    "drops": {
-    "no overlap": 8
+    "no overlap": 39,
+    "not English": 1,
+    "advertorial": 1,
+    "over cap": 95
    },
    "market": "UK"
   },
   "Myprotein": {
-   "raw": 68,
-   "english": 19,
+   "raw": 250,
+   "english": 33,
    "scoped": 0,
    "kept": 0,
    "drops": {
-    "not English": 49,
-    "no overlap": 19
+    "not English": 217,
+    "no overlap": 33
    },
    "market": "UK"
   },
   "Arrae": {
-   "raw": 1685,
-   "english": 1685,
-   "scoped": 489,
+   "raw": 2864,
+   "english": 2863,
+   "scoped": 750,
    "kept": 100,
    "drops": {
-    "weight-loss": 378,
-    "no overlap": 604,
-    "advertorial": 19,
-    "gut-only": 195,
-    "over cap": 389
+    "weight-loss": 694,
+    "no overlap": 1038,
+    "advertorial": 47,
+    "gut-only": 334,
+    "not English": 1,
+    "over cap": 650
    },
    "market": "NA"
   },
   "O Positiv": {
-   "raw": 623,
-   "english": 619,
-   "scoped": 225,
+   "raw": 1369,
+   "english": 1361,
+   "scoped": 508,
    "kept": 100,
    "drops": {
-    "weight-loss": 100,
-    "no overlap": 294,
-    "not English": 4,
-    "over cap": 125
+    "weight-loss": 129,
+    "no overlap": 724,
+    "not English": 8,
+    "over cap": 408
    },
    "market": "NA"
   },
   "Ritual": {
-   "raw": 633,
-   "english": 633,
-   "scoped": 365,
+   "raw": 1192,
+   "english": 1192,
+   "scoped": 673,
    "kept": 100,
    "drops": {
-    "no overlap": 190,
+    "no overlap": 375,
     "advertorial": 14,
-    "gut-only": 35,
-    "men-only": 12,
-    "weight-loss": 17,
-    "over cap": 265
+    "gut-only": 73,
+    "men-only": 20,
+    "weight-loss": 37,
+    "over cap": 573
    },
    "market": "NA"
   },
   "Create Wellness": {
-   "raw": 1004,
-   "english": 1004,
-   "scoped": 771,
+   "raw": 1637,
+   "english": 1637,
+   "scoped": 1298,
    "kept": 100,
    "drops": {
-    "advertorial": 37,
-    "no overlap": 70,
-    "weight-loss": 126,
-    "over cap": 671
+    "advertorial": 39,
+    "no overlap": 141,
+    "weight-loss": 159,
+    "over cap": 1198
    },
    "market": "NA"
   },
   "Thorne": {
-   "raw": 500,
-   "english": 500,
-   "scoped": 191,
+   "raw": 1122,
+   "english": 1120,
+   "scoped": 490,
    "kept": 100,
    "drops": {
-    "not in range": 32,
-    "no overlap": 243,
-    "weight-loss": 22,
-    "men-only": 6,
-    "gut-only": 6,
-    "over cap": 91
+    "not in range": 65,
+    "no overlap": 500,
+    "weight-loss": 42,
+    "men-only": 11,
+    "gut-only": 12,
+    "not English": 2,
+    "over cap": 390
    },
    "market": "NA"
   },
   "HUM Nutrition": {
-   "raw": 336,
-   "english": 336,
-   "scoped": 54,
-   "kept": 54,
+   "raw": 950,
+   "english": 946,
+   "scoped": 146,
+   "kept": 100,
    "drops": {
-    "weight-loss": 221,
-    "no overlap": 61
+    "weight-loss": 527,
+    "no overlap": 267,
+    "gut-only": 2,
+    "advertorial": 4,
+    "not English": 4,
+    "over cap": 46
    },
    "market": "NA"
   },
   "Bonafide": {
-   "raw": 431,
-   "english": 424,
-   "scoped": 324,
+   "raw": 992,
+   "english": 978,
+   "scoped": 802,
    "kept": 100,
    "drops": {
-    "not English": 7,
-    "no overlap": 67,
-    "advertorial": 33,
-    "over cap": 224
+    "not English": 14,
+    "no overlap": 124,
+    "advertorial": 52,
+    "over cap": 702
    },
    "market": "NA"
   },
   "Perelel": {
-   "raw": 459,
-   "english": 459,
-   "scoped": 387,
+   "raw": 1014,
+   "english": 1014,
+   "scoped": 798,
    "kept": 100,
    "drops": {
-    "no overlap": 42,
-    "advertorial": 30,
-    "over cap": 287
+    "no overlap": 95,
+    "advertorial": 121,
+    "over cap": 698
    },
    "market": "NA"
   },
   "Love Wellness": {
-   "raw": 364,
-   "english": 364,
-   "scoped": 282,
+   "raw": 958,
+   "english": 958,
+   "scoped": 743,
    "kept": 100,
    "drops": {
-    "no overlap": 70,
-    "gut-only": 5,
-    "weight-loss": 7,
-    "over cap": 182
+    "no overlap": 197,
+    "gut-only": 6,
+    "weight-loss": 11,
+    "not a supplement": 1,
+    "over cap": 643
    },
    "market": "NA"
   },
   "Momentous": {
-   "raw": 301,
-   "english": 301,
-   "scoped": 127,
+   "raw": 939,
+   "english": 939,
+   "scoped": 422,
    "kept": 100,
    "drops": {
-    "no overlap": 144,
-    "gut-only": 9,
-    "not in range": 8,
-    "weight-loss": 2,
-    "advertorial": 11,
-    "over cap": 27
+    "no overlap": 450,
+    "gut-only": 14,
+    "not in range": 14,
+    "weight-loss": 12,
+    "advertorial": 26,
+    "men-only": 1,
+    "over cap": 322
    },
    "market": "NA"
   },
   "Semaine Health": {
-   "raw": 507,
-   "english": 507,
-   "scoped": 196,
+   "raw": 1045,
+   "english": 1045,
+   "scoped": 432,
    "kept": 100,
    "drops": {
-    "no overlap": 101,
-    "advertorial": 203,
-    "weight-loss": 7,
-    "over cap": 96
+    "no overlap": 279,
+    "advertorial": 291,
+    "weight-loss": 27,
+    "men-only": 6,
+    "gut-only": 10,
+    "over cap": 332
    },
    "market": "NA"
   },
   "Needed": {
-   "raw": 411,
-   "english": 411,
-   "scoped": 402,
+   "raw": 1056,
+   "english": 1056,
+   "scoped": 959,
    "kept": 100,
    "drops": {
-    "no overlap": 9,
-    "over cap": 302
+    "no overlap": 94,
+    "not in range": 3,
+    "over cap": 859
    },
    "market": "NA"
   },
   "Elix": {
-   "raw": 253,
-   "english": 253,
-   "scoped": 243,
+   "raw": 836,
+   "english": 836,
+   "scoped": 794,
    "kept": 100,
    "drops": {
-    "weight-loss": 3,
-    "no overlap": 7,
-    "over cap": 143
+    "weight-loss": 22,
+    "no overlap": 20,
+    "over cap": 694
    },
    "market": "NA"
   },
   "Womaness": {
-   "raw": 107,
-   "english": 107,
-   "scoped": 77,
-   "kept": 77,
+   "raw": 323,
+   "english": 323,
+   "scoped": 268,
+   "kept": 100,
    "drops": {
-    "no overlap": 28,
-    "advertorial": 1,
-    "men-only": 1
+    "no overlap": 50,
+    "advertorial": 3,
+    "men-only": 2,
+    "over cap": 168
    },
    "market": "NA"
   },
   "Kindra": {
-   "raw": 114,
-   "english": 114,
-   "scoped": 0,
-   "kept": 0,
+   "raw": 272,
+   "english": 272,
+   "scoped": 5,
+   "kept": 5,
    "drops": {
-    "advertorial": 114
+    "advertorial": 267
    },
    "market": "NA"
   },
   "Your Heights": {
-   "raw": 100,
-   "english": 100,
-   "scoped": 79,
-   "kept": 79,
+   "raw": 394,
+   "english": 394,
+   "scoped": 303,
+   "kept": 100,
    "drops": {
-    "no overlap": 17,
-    "weight-loss": 4
+    "no overlap": 87,
+    "weight-loss": 4,
+    "over cap": 203
    },
    "market": "UK"
   },
   "Rheal": {
-   "raw": 100,
-   "english": 100,
-   "scoped": 88,
-   "kept": 88,
+   "raw": 343,
+   "english": 343,
+   "scoped": 295,
+   "kept": 100,
    "drops": {
-    "gut-only": 3,
-    "advertorial": 8,
-    "no overlap": 1
+    "gut-only": 5,
+    "advertorial": 41,
+    "no overlap": 2,
+    "over cap": 195
    },
    "market": "NA"
   },
   "Primal Queen": {
-   "raw": 100,
-   "english": 100,
-   "scoped": 30,
-   "kept": 30,
+   "raw": 445,
+   "english": 445,
+   "scoped": 125,
+   "kept": 100,
    "drops": {
-    "no overlap": 70
-   },
-   "market": "NA"
-  },
-  "Bloom Nutrition": {
-   "raw": 32,
-   "english": 32,
-   "scoped": 17,
-   "kept": 17,
-   "drops": {
-    "no overlap": 11,
-    "weight-loss": 4
+    "no overlap": 319,
+    "weight-loss": 1,
+    "over cap": 25
    },
    "market": "NA"
   },
   "Lemme": {
-   "raw": 100,
-   "english": 100,
-   "scoped": 58,
-   "kept": 58,
+   "raw": 397,
+   "english": 397,
+   "scoped": 192,
+   "kept": 100,
    "drops": {
-    "no overlap": 15,
-    "gut-only": 22,
-    "weight-loss": 5
+    "no overlap": 67,
+    "gut-only": 29,
+    "weight-loss": 105,
+    "advertorial": 4,
+    "over cap": 92
    },
    "market": "NA"
   },
   "Black Girl Vitamins": {
-   "raw": 100,
-   "english": 99,
-   "scoped": 85,
-   "kept": 85,
+   "raw": 399,
+   "english": 397,
+   "scoped": 302,
+   "kept": 100,
    "drops": {
-    "no overlap": 14,
-    "not English": 1
+    "no overlap": 87,
+    "not English": 2,
+    "weight-loss": 8,
+    "over cap": 202
    },
    "market": "NA"
   },
   "ARMRA": {
-   "raw": 83,
-   "english": 83,
-   "scoped": 15,
-   "kept": 15,
+   "raw": 190,
+   "english": 190,
+   "scoped": 41,
+   "kept": 41,
    "drops": {
-    "advertorial": 28,
-    "weight-loss": 31,
-    "no overlap": 1,
-    "gut-only": 8
+    "advertorial": 29,
+    "weight-loss": 89,
+    "no overlap": 9,
+    "gut-only": 18,
+    "men-only": 4
    },
    "market": "NA"
   },
   "Spacegoods": {
-   "raw": 56,
-   "english": 56,
-   "scoped": 53,
-   "kept": 53,
+   "raw": 353,
+   "english": 345,
+   "scoped": 324,
+   "kept": 100,
    "drops": {
-    "no overlap": 3
+    "no overlap": 21,
+    "not English": 8,
+    "over cap": 224
    },
    "market": "UK"
   },
   "MaryRuth's": {
-   "raw": 60,
-   "english": 60,
-   "scoped": 22,
-   "kept": 22,
+   "raw": 192,
+   "english": 190,
+   "scoped": 42,
+   "kept": 42,
    "drops": {
-    "no overlap": 25,
-    "men-only": 13
+    "no overlap": 134,
+    "men-only": 13,
+    "weight-loss": 1,
+    "not English": 2
    },
    "market": "NA"
   },
   "Obvi Health": {
-   "raw": 70,
-   "english": 70,
-   "scoped": 0,
-   "kept": 0,
+   "raw": 134,
+   "english": 134,
+   "scoped": 12,
+   "kept": 12,
    "drops": {
-    "weight-loss": 69,
+    "weight-loss": 121,
     "advertorial": 1
    },
    "market": "NA"
   },
   "Free Soul": {
-   "raw": 99,
-   "english": 99,
-   "scoped": 87,
-   "kept": 87,
+   "raw": 453,
+   "english": 449,
+   "scoped": 394,
+   "kept": 100,
    "drops": {
     "not in range": 1,
-    "weight-loss": 3,
-    "no overlap": 8
+    "weight-loss": 4,
+    "no overlap": 17,
+    "advertorial": 33,
+    "not English": 4,
+    "over cap": 294
    },
    "market": "UK"
   },
   "MoonBrew": {
-   "raw": 71,
-   "english": 71,
-   "scoped": 62,
-   "kept": 62,
+   "raw": 230,
+   "english": 230,
+   "scoped": 208,
+   "kept": 100,
    "drops": {
-    "advertorial": 7,
-    "no overlap": 2
+    "advertorial": 12,
+    "no overlap": 8,
+    "weight-loss": 2,
+    "over cap": 108
    },
    "market": "NA"
   },
   "Cymbiotika": {
-   "raw": 30,
-   "english": 30,
-   "scoped": 14,
-   "kept": 14,
+   "raw": 235,
+   "english": 235,
+   "scoped": 107,
+   "kept": 30,
    "drops": {
-    "no overlap": 15,
-    "weight-loss": 1
+    "no overlap": 113,
+    "weight-loss": 10,
+    "men-only": 3,
+    "advertorial": 2,
+    "over cap": 77
    },
    "market": "NA"
   },
   "Sunna Supplements": {
-   "raw": 64,
-   "english": 64,
-   "scoped": 60,
-   "kept": 60,
+   "raw": 293,
+   "english": 293,
+   "scoped": 280,
+   "kept": 100,
    "drops": {
-    "advertorial": 4
+    "advertorial": 13,
+    "over cap": 180
    },
    "market": "NA"
   },
   "AG1": {
-   "raw": 30,
-   "english": 28,
-   "scoped": 18,
-   "kept": 18,
+   "raw": 110,
+   "english": 48,
+   "scoped": 23,
+   "kept": 23,
    "drops": {
-    "no overlap": 10,
-    "not English": 2
+    "no overlap": 25,
+    "not English": 62
    },
    "market": "NA"
   },
   "Seed": {
-   "raw": 30,
-   "english": 30,
-   "scoped": 0,
-   "kept": 0,
+   "raw": 193,
+   "english": 193,
+   "scoped": 8,
+   "kept": 8,
    "drops": {
-    "no overlap": 20,
-    "weight-loss": 10
+    "no overlap": 143,
+    "weight-loss": 42
    },
    "market": "NA"
   },
   "Drink Magna": {
-   "raw": 90,
-   "english": 90,
-   "scoped": 89,
-   "kept": 89,
+   "raw": 407,
+   "english": 407,
+   "scoped": 404,
+   "kept": 100,
    "drops": {
-    "no overlap": 1
+    "no overlap": 3,
+    "over cap": 304
    },
    "market": "NA"
   },
   "The Collagen Co.": {
-   "raw": 100,
-   "english": 100,
-   "scoped": 67,
-   "kept": 67,
+   "raw": 434,
+   "english": 434,
+   "scoped": 238,
+   "kept": 100,
    "drops": {
-    "gut-only": 4,
-    "weight-loss": 28,
-    "no overlap": 1
+    "gut-only": 39,
+    "weight-loss": 150,
+    "no overlap": 7,
+    "over cap": 138
    },
    "market": "NA"
   },
   "Creatine Gummy": {
-   "raw": 74,
-   "english": 74,
-   "scoped": 44,
-   "kept": 44,
+   "raw": 202,
+   "english": 202,
+   "scoped": 128,
+   "kept": 100,
    "drops": {
-    "men-only": 10,
-    "weight-loss": 18,
-    "no overlap": 2
+    "men-only": 19,
+    "weight-loss": 49,
+    "no overlap": 6,
+    "over cap": 28
    },
    "market": "NA"
   },
   "Ancestral Supplements": {
-   "raw": 87,
-   "english": 87,
-   "scoped": 36,
-   "kept": 36,
-   "drops": {
-    "no overlap": 24,
-    "weight-loss": 27
-   },
-   "market": "NA"
-  },
-  "IM8": {
-   "raw": 404,
-   "english": 404,
-   "scoped": 165,
+   "raw": 261,
+   "english": 261,
+   "scoped": 103,
    "kept": 100,
    "drops": {
-    "no overlap": 179,
-    "gut-only": 21,
-    "weight-loss": 27,
-    "kids": 1,
-    "not in range": 8,
-    "advertorial": 3,
-    "over cap": 65
-   },
-   "market": "NA"
-  },
-  "Gr\u00fcns": {
-   "raw": 293,
-   "english": 293,
-   "scoped": 89,
-   "kept": 89,
-   "drops": {
-    "no overlap": 78,
-    "gut-only": 38,
-    "advertorial": 45,
-    "weight-loss": 43
+    "no overlap": 97,
+    "weight-loss": 48,
+    "men-only": 13,
+    "over cap": 3
    },
    "market": "NA"
   },
   "Revive Collagen": {
-   "raw": 59,
-   "english": 57,
-   "scoped": 57,
-   "kept": 57,
+   "raw": 202,
+   "english": 200,
+   "scoped": 199,
+   "kept": 100,
    "drops": {
-    "not English": 2
+    "not English": 2,
+    "no overlap": 1,
+    "over cap": 99
    },
    "market": "UK"
   },
   "Pendulum Life": {
-   "raw": 91,
-   "english": 87,
-   "scoped": 24,
-   "kept": 24,
+   "raw": 384,
+   "english": 375,
+   "scoped": 68,
+   "kept": 68,
    "drops": {
-    "weight-loss": 26,
+    "weight-loss": 103,
     "gut-only": 1,
-    "no overlap": 36,
-    "not English": 4
+    "no overlap": 203,
+    "not English": 9
    },
    "market": "NA"
   },
   "Women's Wellness By Inno": {
-   "raw": 82,
-   "english": 82,
-   "scoped": 52,
-   "kept": 52,
+   "raw": 141,
+   "english": 141,
+   "scoped": 79,
+   "kept": 79,
    "drops": {
-    "weight-loss": 30
+    "weight-loss": 62
    },
    "market": "NA"
   },
   "Fairhaven Health": {
-   "raw": 2,
-   "english": 2,
-   "scoped": 2,
-   "kept": 2,
-   "drops": {},
+   "raw": 27,
+   "english": 27,
+   "scoped": 23,
+   "kept": 23,
+   "drops": {
+    "men-only": 1,
+    "no overlap": 3
+   },
    "market": "NA"
   },
   "Life with menopause": {
-   "raw": 64,
-   "english": 64,
-   "scoped": 58,
-   "kept": 58,
+   "raw": 199,
+   "english": 199,
+   "scoped": 160,
+   "kept": 100,
    "drops": {
     "advertorial": 3,
-    "weight-loss": 2,
-    "not in range": 1
+    "weight-loss": 17,
+    "not in range": 18,
+    "no overlap": 1,
+    "over cap": 60
    },
    "market": "NA"
   },
   "Marine Vitality": {
-   "raw": 49,
-   "english": 47,
-   "scoped": 21,
-   "kept": 21,
+   "raw": 128,
+   "english": 126,
+   "scoped": 57,
+   "kept": 57,
    "drops": {
     "not English": 2,
-    "no overlap": 26
+    "no overlap": 69
    },
    "market": "NA"
   },
   "Her Vitality": {
-   "raw": 92,
-   "english": 92,
-   "scoped": 92,
-   "kept": 92,
-   "drops": {},
+   "raw": 285,
+   "english": 285,
+   "scoped": 277,
+   "kept": 100,
+   "drops": {
+    "men-only": 1,
+    "no overlap": 3,
+    "kids": 4,
+    "over cap": 177
+   },
    "market": "NA"
   },
   "The Gut Co": {
-   "raw": 70,
-   "english": 70,
-   "scoped": 44,
-   "kept": 44,
+   "raw": 133,
+   "english": 133,
+   "scoped": 87,
+   "kept": 87,
    "drops": {
-    "gut-only": 4,
-    "weight-loss": 6,
-    "no overlap": 15,
+    "gut-only": 8,
+    "weight-loss": 13,
+    "no overlap": 24,
     "advertorial": 1
    },
    "market": "AU"
   },
   "Burst Creatine": {
-   "raw": 85,
-   "english": 85,
-   "scoped": 80,
-   "kept": 80,
+   "raw": 236,
+   "english": 236,
+   "scoped": 231,
+   "kept": 100,
    "drops": {
-    "no overlap": 5
+    "no overlap": 5,
+    "over cap": 131
    },
    "market": "NA"
   },
   "Womenli": {
-   "raw": 54,
-   "english": 54,
-   "scoped": 4,
-   "kept": 4,
+   "raw": 145,
+   "english": 145,
+   "scoped": 8,
+   "kept": 8,
    "drops": {
-    "no overlap": 50
+    "no overlap": 137
    },
    "market": "NA"
   },
   "Naternal": {
-   "raw": 64,
-   "english": 63,
-   "scoped": 47,
-   "kept": 47,
+   "raw": 184,
+   "english": 181,
+   "scoped": 129,
+   "kept": 100,
    "drops": {
-    "no overlap": 16,
-    "not English": 1
+    "no overlap": 52,
+    "not English": 3,
+    "over cap": 29
    },
    "market": "AU"
   },
   "BioEmblem": {
-   "raw": 53,
-   "english": 53,
-   "scoped": 38,
-   "kept": 38,
+   "raw": 139,
+   "english": 139,
+   "scoped": 117,
+   "kept": 100,
    "drops": {
-    "no overlap": 15
+    "no overlap": 22,
+    "over cap": 17
    },
    "market": "NA"
   },
   "MOM PWDR": {
-   "raw": 26,
+   "raw": 86,
    "english": 0,
    "scoped": 0,
    "kept": 0,
    "drops": {
-    "not English": 26
+    "not English": 86
    },
    "market": "NA"
   },
   "Gold Collagen": {
-   "raw": 79,
-   "english": 79,
-   "scoped": 63,
-   "kept": 63,
+   "raw": 161,
+   "english": 158,
+   "scoped": 133,
+   "kept": 100,
    "drops": {
-    "no overlap": 16
+    "no overlap": 25,
+    "not English": 3,
+    "over cap": 33
    },
    "market": "UK"
   },
   "Oriel Magnesium": {
-   "raw": 24,
-   "english": 23,
-   "scoped": 23,
-   "kept": 23,
+   "raw": 133,
+   "english": 132,
+   "scoped": 132,
+   "kept": 100,
    "drops": {
-    "not English": 1
+    "not English": 1,
+    "over cap": 32
    },
    "market": "IE"
   },
   "Conceive Plus": {
-   "raw": 51,
-   "english": 51,
-   "scoped": 33,
-   "kept": 33,
+   "raw": 157,
+   "english": 154,
+   "scoped": 108,
+   "kept": 100,
    "drops": {
-    "no overlap": 17,
-    "weight-loss": 1
+    "no overlap": 44,
+    "weight-loss": 2,
+    "not English": 3,
+    "over cap": 8
    },
    "market": "NA"
   },
   "Mighti": {
-   "raw": 80,
-   "english": 66,
-   "scoped": 66,
-   "kept": 66,
+   "raw": 170,
+   "english": 102,
+   "scoped": 102,
+   "kept": 100,
    "drops": {
-    "not English": 14
+    "not English": 68,
+    "over cap": 2
    },
    "market": "NA"
   },
   "Heart & Soil": {
-   "raw": 100,
-   "english": 100,
-   "scoped": 49,
-   "kept": 49,
+   "raw": 457,
+   "english": 457,
+   "scoped": 216,
+   "kept": 100,
    "drops": {
-    "no overlap": 34,
-    "men-only": 9,
+    "no overlap": 119,
+    "men-only": 53,
     "kids": 1,
-    "not in range": 3,
-    "advertorial": 4
+    "not in range": 8,
+    "advertorial": 4,
+    "gut-only": 4,
+    "weight-loss": 52,
+    "over cap": 116
    },
    "market": "NA"
   },
   "Gut Alive": {
-   "raw": 75,
-   "english": 75,
-   "scoped": 44,
-   "kept": 44,
+   "raw": 203,
+   "english": 203,
+   "scoped": 152,
+   "kept": 100,
    "drops": {
-    "weight-loss": 25,
-    "no overlap": 6
+    "weight-loss": 40,
+    "no overlap": 11,
+    "over cap": 52
    },
    "market": "NA"
   },
   "Metagenics ANZ": {
-   "raw": 85,
-   "english": 85,
-   "scoped": 32,
-   "kept": 32,
+   "raw": 228,
+   "english": 228,
+   "scoped": 89,
+   "kept": 89,
    "drops": {
-    "weight-loss": 14,
-    "no overlap": 38,
-    "not in range": 1
+    "weight-loss": 31,
+    "no overlap": 105,
+    "not in range": 2,
+    "gut-only": 1
    },
    "market": "AU"
   },
   "Her Bodhi": {
-   "raw": 97,
-   "english": 97,
-   "scoped": 72,
-   "kept": 72,
+   "raw": 205,
+   "english": 205,
+   "scoped": 89,
+   "kept": 89,
    "drops": {
-    "weight-loss": 25
+    "weight-loss": 116
    },
    "market": "NA"
   },
   "Winks Sleep": {
-   "raw": 21,
-   "english": 21,
-   "scoped": 12,
-   "kept": 12,
+   "raw": 103,
+   "english": 103,
+   "scoped": 33,
+   "kept": 30,
    "drops": {
     "no overlap": 1,
-    "advertorial": 8
+    "advertorial": 69,
+    "over cap": 3
+   },
+   "market": "NA"
+  },
+  "Gr\u00fcns": {
+   "raw": 668,
+   "english": 668,
+   "scoped": 208,
+   "kept": 100,
+   "drops": {
+    "no overlap": 234,
+    "weight-loss": 103,
+    "gut-only": 69,
+    "advertorial": 54,
+    "over cap": 108
+   },
+   "market": "NA"
+  },
+  "Bloom Nutrition": {
+   "raw": 223,
+   "english": 222,
+   "scoped": 126,
+   "kept": 100,
+   "drops": {
+    "no overlap": 85,
+    "weight-loss": 4,
+    "gut-only": 7,
+    "not English": 1,
+    "over cap": 26
+   },
+   "market": "NA"
+  },
+  "IM8": {
+   "raw": 801,
+   "english": 801,
+   "scoped": 294,
+   "kept": 100,
+   "drops": {
+    "no overlap": 413,
+    "gut-only": 27,
+    "not in range": 15,
+    "weight-loss": 48,
+    "advertorial": 3,
+    "kids": 1,
+    "over cap": 194
    },
    "market": "NA"
   }
@@ -924,37 +1018,37 @@
  "markets": {
   "IE": {
    "brands": 6,
-   "ads": 477,
-   "cards": 454
+   "ads": 600,
+   "cards": 578
   },
   "UK": {
    "brands": 17,
-   "ads": 1228,
-   "cards": 1184
+   "ads": 1648,
+   "cards": 1603
   },
   "NA": {
-   "brands": 46,
-   "ads": 2872,
-   "cards": 2710
+   "brands": 49,
+   "ads": 4015,
+   "cards": 3785
   },
   "AU": {
    "brands": 3,
-   "ads": 123,
-   "cards": 120
+   "ads": 276,
+   "cards": 271
   }
  },
  "card_fix": {
-  "copy_groups_before": 2835,
-  "cards_after": 4704,
-  "multi_size_cards": 228,
+  "copy_groups_before": 3932,
+  "cards_after": 6473,
+  "multi_size_cards": 293,
   "repeated_size_cards": 0,
   "largest_card": 3,
-  "same_copy_cards": 2532
+  "same_copy_cards": 3458
  },
- "cards": 4704,
- "ads": 4936,
- "media_jobs": 9183,
- "video_ads": 2423,
- "hooks_read": 2355,
+ "cards": 6473,
+ "ads": 6775,
+ "media_jobs": 12486,
+ "video_ads": 3230,
+ "hooks_read": 1026,
  "media_done": 10996
 }

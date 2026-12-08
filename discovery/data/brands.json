@@ -5,44 +5,49 @@
 "site": "drinkag1.com",
 "market": "NA",
 "tier": "heavy",
-"cards": 17,
-"ads": 18,
-"live": 16,
+"cards": 22,
+"ads": 23,
+"live": 0,
 "proven": 0,
-"new30": 16,
-"medianDays": 8,
+"new30": 8,
+"medianDays": 7,
 "formats": {
-"image": 12,
-"video": 5
+"image": 15,
+"video": 7
 },
 "benefits": {
-"gut": 12,
-"energy": 10,
-"performance": 7
+"energy": 14,
+"gut": 14,
+"performance": 7,
+"hormones/PMS": 4,
+"sleep/stress": 2,
+"skin/hair": 1
 },
 "proof": {
-"study": 13,
+"study": 15,
 "UGC testimonial": 6,
 "expert/GP": 1
 },
 "offers": {
-"subscription": 9,
-"gift": 5,
-"bundle": 4
+"subscription": 12,
+"bundle": 9,
+"gift": 5
 },
 "match": {
-"Balance": 10,
-"Creatine": 7
+"Balance": 13,
+"Creatine": 7,
+"Zen": 1,
+"Collagen": 1
 },
-"raw": 30,
-"english": 28,
-"scoped": 18,
-"kept": 18,
+"raw": 110,
+"english": 48,
+"scoped": 23,
+"kept": 23,
 "drops": {
-"no overlap": 10,
-"not English": 2
+"no overlap": 25,
+"not English": 62
 },
-"summary": "17 cards (16 live), mostly image (71%), led by gut (71%) and energy (59%). 0 have run 60+ days (median 8 days live) and 16 launched in the last 30 days; top proof is study (76%), top offer subscription (53%).",
+"summary": "22 cards (0 live), mostly image (68%), led by energy (64%) and gut (64%). 0 have run 60+ days (median 7 days live) and 8 launched in the last 30 days; top proof is study (68%), top offer subscription (55%).",
 "pending": false
 },
 {
@@ -51,50 +56,52 @@
 "site": "armra.com",
 "market": "NA",
 "tier": "wide",
-"cards": 12,
-"ads": 15,
-"live": 7,
+"cards": 32,
+"ads": 41,
+"live": 9,
 "proven": 2,
-"new30": 7,
-"medianDays": 10,
+"new30": 20,
+"medianDays": 4,
 "formats": {
-"image": 7,
-"video": 5
+"video": 6,
+"image": 26
 },
 "benefits": {
-"energy": 12,
-"skin/hair": 12,
-"gut": 11,
-"performance": 10,
-"sleep/stress": 2,
-"hormones/PMS": 2
+"energy": 32,
+"performance": 30,
+"skin/hair": 28,
+"gut": 27,
+"sleep/stress": 13,
+"hormones/PMS": 7
 },
 "proof": {
-"reviews": 12,
-"study": 10,
+"reviews": 32,
+"study": 30,
 "before-after": 7,
-"UGC testimonial": 4,
+"UGC testimonial": 5,
 "founder": 3,
 "expert/GP": 2
 },
 "offers": {
+"% off": 9,
 "bundle": 3
 },
 "match": {
-"Collagen": 10,
-"Balance": 2
+"Balance": 17,
+"Collagen": 15
 },
-"raw": 83,
-"english": 83,
-"scoped": 15,
-"kept": 15,
+"raw": 190,
+"english": 190,
+"scoped": 41,
+"kept": 41,
 "drops": {
-"advertorial": 28,
-"weight-loss": 31,
-"no overlap": 1,
-"gut-only": 8
+"advertorial": 29,
+"weight-loss": 89,
+"no overlap": 9,
+"gut-only": 18,
+"men-only": 4
 },
-"summary": "12 cards (7 live), mostly image (58%), led by energy (100%) and skin/hair (100%). 2 have run 60+ days (median 10 days live) and 7 launched in the last 30 days; top proof is reviews (100%), top offer bundle (25%).",
+"summary": "32 cards (9 live), mostly image (81%), led by energy (100%) and performance (94%). 2 have run 60+ days (median 4 days live) and 20 launched in the last 30 days; top proof is reviews (100%), top offer % off (28%).",
 "pending": false
 },
 {
@@ -103,50 +110,58 @@
 "site": "ancestralsupplements.com",
 "market": "NA",
 "tier": "wide",
-"cards": 35,
-"ads": 36,
+"cards": 97,
+"ads": 100,
 "live": 33,
-"proven": 1,
-"new30": 32,
-"medianDays": 13,
+"proven": 2,
+"new30": 64,
+"medianDays": 9,
 "formats": {
-"video": 26,
-"image": 9
+"video": 61,
+"image": 36
 },
 "benefits": {
-"energy": 30,
-"skin/hair": 15,
-"sleep/stress": 10,
-"hormones/PMS": 5,
-"gut": 2,
-"performance": 1,
-"postnatal": 1
+"energy": 57,
+"sleep/stress": 43,
+"hormones/PMS": 32,
+"skin/hair": 27,
+"gut": 12,
+"menopause": 7,
+"performance": 5,
+"postnatal": 2,
+"fertility/pregnancy": 1
 },
 "proof": {
-"reviews": 14,
-"expert/GP": 12,
-"UGC testimonial": 12,
-"study": 5
+"study": 64,
+"reviews": 35,
+"expert/GP": 31,
+"UGC testimonial": 28,
+"before-after": 3
 },
 "offers": {
-"% off": 10,
-"gift": 3,
-"bundle": 1
+"% off": 68,
+"gift": 55,
+"bundle": 17,
+"subscription": 8,
+"free shipping": 1
 },
 "match": {
-"Balance": 28,
-"Collagen": 6,
-"Zen": 1
+"Balance": 62,
+"Zen": 26,
+"Collagen": 8,
+"PPN": 1
 },
-"raw": 87,
-"english": 87,
-"scoped": 36,
-"kept": 36,
+"raw": 261,
+"english": 261,
+"scoped": 103,
+"kept": 100,
 "drops": {
-"no overlap": 24,
-"weight-loss": 27
+"no overlap": 97,
+"weight-loss": 48,
+"men-only": 13,
+"over cap": 3
 },
-"summary": "35 cards (33 live), mostly video (74%), led by energy (86%) and skin/hair (43%). 1 have run 60+ days (median 13 days live) and 32 launched in the last 30 days; top proof is reviews (40%), top offer % off (29%).",
+"summary": "97 cards (33 live), mostly video (63%), led by energy (59%) and sleep/stress (44%). 2 have run 60+ days (median 9 days live) and 64 launched in the last 30 days; top proof is study (66%), top offer % off (70%).",
 "pending": false
 },
 {
@@ -157,57 +172,58 @@
 "tier": null,
 "cards": 96,
 "ads": 100,
-"live": 62,
+"live": 79,
 "proven": 50,
-"new30": 12,
-"medianDays": 81,
+"new30": 40,
+"medianDays": 139,
 "formats": {
-"image": 36,
-"video": 60
+"video": 50,
+"image": 46
 },
 "benefits": {
-"skin/hair": 79,
-"energy": 25,
+"skin/hair": 80,
 "performance": 22,
-"hormones/PMS": 12,
-"sleep/stress": 8,
-"gut": 2,
-"postnatal": 2
+"energy": 20,
+"sleep/stress": 14,
+"hormones/PMS": 2,
+"postnatal": 2,
+"gut": 2
 },
 "proof": {
-"study": 68,
-"press": 12,
-"expert/GP": 11,
-"UGC testimonial": 9,
+"study": 58,
+"UGC testimonial": 18,
+"press": 5,
+"expert/GP": 3,
 "before-after": 1,
 "reviews": 1
 },
 "offers": {
-"% off": 78,
-"subscription": 55,
-"bundle": 16,
-"free shipping": 2,
-"gift": 1
+"% off": 53,
+"subscription": 37,
+"bundle": 9,
+"gift": 6
 },
 "match": {
-"Collagen": 76,
-"Creatine": 12,
-"Zen": 5,
-"Balance": 3
+"Collagen": 77,
+"Zen": 9,
+"Balance": 5,
+"Creatine": 5
 },
-"raw": 808,
-"english": 668,
-"scoped": 604,
+"raw": 1785,
+"english": 1477,
+"scoped": 1319,
 "kept": 100,
 "drops": {
-"no overlap": 51,
-"advertorial": 2,
-"not English": 140,
-"gut-only": 1,
-"weight-loss": 10,
-"over cap": 504
+"no overlap": 121,
+"advertorial": 13,
+"not English": 308,
+"gut-only": 2,
+"weight-loss": 18,
+"not in range": 3,
+"men-only": 1,
+"over cap": 1219
 },
-"summary": "96 cards (62 live), mostly video (62%), led by skin/hair (82%) and energy (26%). 50 have run 60+ days (median 81 days live) and 12 launched in the last 30 days; top proof is study (71%), top offer % off (81%).",
+"summary": "96 cards (79 live), mostly video (52%), led by skin/hair (83%) and performance (23%). 50 have run 60+ days (median 139 days live) and 40 launched in the last 30 days; top proof is study (60%), top offer % off (55%).",
 "pending": false
 },
 {
@@ -216,56 +232,59 @@
 "site": "arrae.com",
 "market": "NA",
 "tier": null,
-"cards": 97,
+"cards": 93,
 "ads": 100,
-"live": 73,
-"proven": 36,
-"new30": 37,
-"medianDays": 16,
+"live": 45,
+"proven": 43,
+"new30": 34,
+"medianDays": 24,
 "formats": {
-"video": 62,
-"image": 35
+"video": 63,
+"image": 30
 },
 "benefits": {
-"performance": 68,
-"skin/hair": 18,
-"gut": 15,
-"energy": 11,
-"hormones/PMS": 9,
-"PCOS": 6,
-"postnatal": 5,
-"sleep/stress": 4,
-"menopause": 4
+"performance": 48,
+"skin/hair": 33,
+"gut": 21,
+"hormones/PMS": 20,
+"energy": 16,
+"PCOS": 14,
+"sleep/stress": 7,
+"menopause": 6,
+"postnatal": 2
 },
 "proof": {
-"UGC testimonial": 16,
-"before-after": 8,
-"study": 8
+"UGC testimonial": 28,
+"study": 24,
+"before-after": 12,
+"founder": 3
 },
 "offers": {
-"% off": 2,
-"subscription": 1
+"% off": 23,
+"subscription": 5,
+"gift": 4
 },
 "match": {
-"Creatine": 66,
-"Balance": 14,
-"Collagen": 10,
-"PPN": 5,
-"Zen": 1,
+"Creatine": 48,
+"Balance": 21,
+"Collagen": 19,
+"PPN": 2,
+"Zen": 2,
 "Inositol": 1
 },
-"raw": 1685,
-"english": 1685,
-"scoped": 489,
+"raw": 2864,
+"english": 2863,
+"scoped": 750,
 "kept": 100,
 "drops": {
-"weight-loss": 378,
-"no overlap": 604,
-"advertorial": 19,
-"gut-only": 195,
-"over cap": 389
+"weight-loss": 694,
+"no overlap": 1038,
+"advertorial": 47,
+"gut-only": 334,
+"not English": 1,
+"over cap": 650
 },
-"summary": "97 cards (73 live), mostly video (64%), led by performance (70%) and skin/hair (19%). 36 have run 60+ days (median 16 days live) and 37 launched in the last 30 days; top proof is UGC testimonial (16%), top offer % off (2%).",
+"summary": "93 cards (45 live), mostly video (68%), led by performance (52%) and skin/hair (35%). 43 have run 60+ days (median 24 days live) and 34 launched in the last 30 days; top proof is UGC testimonial (30%), top offer % off (25%).",
 "pending": false
 },
 {
@@ -274,49 +293,54 @@
 "site": "barebiology.com",
 "market": "UK",
 "tier": null,
-"cards": 67,
-"ads": 70,
-"live": 14,
-"proven": 0,
-"new30": 14,
-"medianDays": 8,
+"cards": 97,
+"ads": 100,
+"live": 13,
+"proven": 17,
+"new30": 10,
+"medianDays": 22,
 "formats": {
 "image": 34,
-"video": 33
+"video": 63
 },
 "benefits": {
-"energy": 29,
-"performance": 23,
-"sleep/stress": 20,
-"skin/hair": 12,
-"fertility/pregnancy": 1,
-"gut": 1
+"skin/hair": 37,
+"performance": 31,
+"energy": 27,
+"sleep/stress": 17,
+"gut": 2,
+"menopause": 2,
+"fertility/pregnancy": 1
 },
 "proof": {
-"reviews": 13,
-"UGC testimonial": 7,
-"expert/GP": 3,
-"study": 1
+"reviews": 15,
+"UGC testimonial": 13,
+"expert/GP": 7,
+"study": 5,
+"founder": 2
 },
 "offers": {
-"gift": 1
+"% off": 1,
+"subscription": 1
 },
 "match": {
-"Zen": 32,
-"Creatine": 22,
-"Collagen": 12,
+"Collagen": 37,
+"Zen": 30,
+"Creatine": 29,
 "PPN": 1
 },
-"raw": 165,
-"english": 165,
-"scoped": 70,
-"kept": 70,
+"raw": 425,
+"english": 424,
+"scoped": 187,
+"kept": 100,
 "drops": {
-"kids": 10,
-"not in range": 44,
-"no overlap": 41
+"kids": 11,
+"not in range": 82,
+"no overlap": 144,
+"not English": 1,
+"over cap": 87
 },
-"summary": "67 cards (14 live), mostly image (51%), led by energy (43%) and performance (34%). 0 have run 60+ days (median 8 days live) and 14 launched in the last 30 days; top proof is reviews (19%), top offer gift (1%).",
+"summary": "97 cards (13 live), mostly video (65%), led by skin/hair (38%) and performance (32%). 17 have run 60+ days (median 22 days live) and 10 launched in the last 30 days; top proof is reviews (15%), top offer % off (1%).",
 "pending": false
 },
 {
@@ -325,43 +349,54 @@
 "site": "bio-kult.com",
 "market": "UK",
 "tier": null,
-"cards": 3,
-"ads": 3,
-"live": 1,
-"proven": 0,
-"new30": 1,
-"medianDays": 5,
+"cards": 47,
+"ads": 48,
+"live": 10,
+"proven": 2,
+"new30": 14,
+"medianDays": 4,
 "formats": {
-"image": 1,
-"carousel": 2
+"video": 27,
+"image": 15,
+"carousel": 5
 },
 "benefits": {
-"sleep/stress": 2,
-"energy": 1,
-"gut": 1
+"gut": 28,
+"energy": 26,
+"hormones/PMS": 15,
+"sleep/stress": 13,
+"skin/hair": 4,
+"performance": 3,
+"menopause": 1
 },
 "proof": {
-"study": 1,
-"expert/GP": 1
+"study": 12,
+"expert/GP": 5,
+"UGC testimonial": 4,
+"before-after": 1
 },
 "offers": {
-"% off": 1,
-"subscription": 1
+"% off": 8,
+"subscription": 3,
+"bundle": 1
 },
 "match": {
-"Zen": 2,
-"Balance": 1
+"Balance": 37,
+"Zen": 8,
+"Meno": 1,
+"Collagen": 1
 },
-"raw": 117,
-"english": 117,
-"scoped": 3,
-"kept": 3,
+"raw": 367,
+"english": 367,
+"scoped": 48,
+"kept": 48,
 "drops": {
-"no overlap": 96,
-"gut-only": 17,
-"weight-loss": 1
+"no overlap": 261,
+"gut-only": 55,
+"weight-loss": 2,
+"kids": 1
 },
-"summary": "3 cards (1 live), mostly carousel (67%), led by sleep/stress (67%) and energy (33%). 0 have run 60+ days (median 5 days live) and 1 launched in the last 30 days; top proof is study (33%), top offer % off (33%).",
+"summary": "47 cards (10 live), mostly video (57%), led by gut (60%) and energy (55%). 2 have run 60+ days (median 4 days live) and 14 launched in the last 30 days; top proof is study (26%), top offer % off (17%).",
 "pending": false
 },
 {
@@ -370,43 +405,47 @@
 "site": "bioemblem.com",
 "market": "NA",
 "tier": "wide",
-"cards": 28,
-"ads": 38,
-"live": 12,
+"cards": 84,
+"ads": 100,
+"live": 3,
 "proven": 0,
-"new30": 12,
-"medianDays": 8,
+"new30": 27,
+"medianDays": 9,
 "formats": {
-"image": 17,
-"video": 11
+"image": 50,
+"video": 34
 },
 "benefits": {
-"sleep/stress": 28,
-"energy": 4
+"sleep/stress": 78,
+"energy": 16,
+"hormones/PMS": 6,
+"performance": 5
 },
 "proof": {
-"study": 14,
-"expert/GP": 5,
-"reviews": 5
+"study": 32,
+"expert/GP": 11,
+"reviews": 9
 },
 "offers": {
-"% off": 28,
-"subscription": 26,
-"free shipping": 16,
-"bundle": 12
+"% off": 60,
+"subscription": 40,
+"free shipping": 24,
+"bundle": 24,
+"gift": 7
 },
 "match": {
-"Zen": 24,
-"Balance": 4
+"Zen": 75,
+"Balance": 9
 },
-"raw": 53,
-"english": 53,
-"scoped": 38,
-"kept": 38,
+"raw": 139,
+"english": 139,
+"scoped": 117,
+"kept": 100,
 "drops": {
-"no overlap": 15
+"no overlap": 22,
+"over cap": 17
 },
-"summary": "28 cards (12 live), mostly image (61%), led by sleep/stress (100%) and energy (14%). 0 have run 60+ days (median 8 days live) and 12 launched in the last 30 days; top proof is study (50%), top offer % off (100%).",
+"summary": "84 cards (3 live), mostly image (60%), led by sleep/stress (93%) and energy (19%). 0 have run 60+ days (median 9 days live) and 27 launched in the last 30 days; top proof is study (38%), top offer % off (71%).",
 "pending": false
 },
 {
@@ -415,52 +454,56 @@
 "site": "blackgirlvitamins.co",
 "market": "NA",
 "tier": "wide",
-"cards": 76,
-"ads": 85,
-"live": 73,
-"proven": 1,
-"new30": 70,
-"medianDays": 13,
+"cards": 93,
+"ads": 100,
+"live": 89,
+"proven": 55,
+"new30": 38,
+"medianDays": 69,
 "formats": {
-"video": 43,
-"image": 31,
-"carousel": 2
+"image": 24,
+"video": 69
 },
 "benefits": {
-"hormones/PMS": 36,
-"skin/hair": 30,
-"gut": 29,
-"menopause": 29,
-"energy": 28,
-"sleep/stress": 27,
-"PCOS": 23,
-"performance": 1
+"skin/hair": 58,
+"energy": 32,
+"hormones/PMS": 29,
+"sleep/stress": 25,
+"menopause": 23,
+"PCOS": 21,
+"performance": 13,
+"gut": 10,
+"postnatal": 2
 },
 "proof": {
-"UGC testimonial": 5,
-"expert/GP": 4,
-"press": 1,
-"before-after": 1
+"study": 12,
+"UGC testimonial": 10,
+"before-after": 3,
+"founder": 2,
+"expert/GP": 1
 },
 "offers": {
-"% off": 9
+"% off": 6,
+"bundle": 1
 },
 "match": {
-"Meno": 29,
-"Collagen": 22,
-"Balance": 14,
-"Inositol": 10,
-"Creatine": 1
+"Balance": 40,
+"Collagen": 35,
+"Meno": 12,
+"Zen": 4,
+"Inositol": 2
 },
-"raw": 100,
-"english": 99,
-"scoped": 85,
-"kept": 85,
+"raw": 399,
+"english": 397,
+"scoped": 302,
+"kept": 100,
 "drops": {
-"no overlap": 14,
-"not English": 1
+"no overlap": 87,
+"not English": 2,
+"weight-loss": 8,
+"over cap": 202
 },
-"summary": "76 cards (73 live), mostly video (57%), led by hormones/PMS (47%) and skin/hair (39%). 1 have run 60+ days (median 13 days live) and 70 launched in the last 30 days; top proof is UGC testimonial (7%), top offer % off (12%).",
+"summary": "93 cards (89 live), mostly video (74%), led by skin/hair (62%) and energy (34%). 55 have run 60+ days (median 69 days live) and 38 launched in the last 30 days; top proof is study (13%), top offer % off (6%).",
 "pending": false
 },
 {
@@ -469,46 +512,52 @@
 "site": "bloomnu.com",
 "market": "NA",
 "tier": "heavy",
-"cards": 17,
-"ads": 17,
-"live": 0,
-"proven": 1,
-"new30": 0,
-"medianDays": 26,
+"cards": 89,
+"ads": 100,
+"live": 2,
+"proven": 2,
+"new30": 3,
+"medianDays": 10,
 "formats": {
-"image": 11,
-"video": 6
+"carousel": 1,
+"image": 60,
+"video": 28
 },
 "benefits": {
-"energy": 9,
-"performance": 6,
-"skin/hair": 2,
+"skin/hair": 36,
+"performance": 34,
+"energy": 25,
 "hormones/PMS": 1,
 "sleep/stress": 1
 },
 "proof": {
-"UGC testimonial": 4,
-"study": 2,
+"study": 14,
+"UGC testimonial": 11,
 "expert/GP": 1,
 "before-after": 1
 },
 "offers": {
-"bundle": 1
+"% off": 18,
+"gift": 13,
+"bundle": 9
 },
 "match": {
-"Balance": 10,
-"Creatine": 5,
-"Collagen": 2
+"Collagen": 36,
+"Creatine": 27,
+"Balance": 26
 },
-"raw": 32,
-"english": 32,
-"scoped": 17,
-"kept": 17,
+"raw": 223,
+"english": 222,
+"scoped": 126,
+"kept": 100,
 "drops": {
-"no overlap": 11,
-"weight-loss": 4
+"no overlap": 85,
+"weight-loss": 4,
+"gut-only": 7,
+"not English": 1,
+"over cap": 26
 },
-"summary": "17 cards (0 live), mostly image (65%), led by energy (53%) and performance (35%). 1 have run 60+ days (median 26 days live) and 0 launched in the last 30 days; top proof is UGC testimonial (24%), top offer bundle (6%).",
+"summary": "89 cards (2 live), mostly image (67%), led by skin/hair (40%) and performance (38%). 2 have run 60+ days (median 10 days live) and 3 launched in the last 30 days; top proof is study (16%), top offer % off (20%).",
 "pending": false
 },
 {
@@ -517,46 +566,49 @@
 "site": "hellobonafide.com",
 "market": "NA",
 "tier": null,
-"cards": 93,
+"cards": 88,
 "ads": 100,
-"live": 2,
-"proven": 16,
-"new30": 2,
-"medianDays": 43,
+"live": 28,
+"proven": 35,
+"new30": 34,
+"medianDays": 53,
 "formats": {
-"image": 40,
-"video": 53
+"image": 48,
+"video": 40
 },
 "benefits": {
-"hormones/PMS": 77,
-"menopause": 33,
-"sleep/stress": 19
+"hormones/PMS": 74,
+"sleep/stress": 31,
+"menopause": 29,
+"skin/hair": 7
 },
 "proof": {
-"study": 37,
-"UGC testimonial": 22
+"study": 31,
+"UGC testimonial": 11,
+"before-after": 5,
+"expert/GP": 1
 },
 "offers": {
-"% off": 69,
-"subscription": 37,
-"gift": 12
+"% off": 71,
+"subscription": 30,
+"gift": 5
 },
 "match": {
-"Balance": 62,
-"Meno": 19,
-"Zen": 12
+"Balance": 59,
+"Meno": 25,
+"Zen": 4
 },
-"raw": 431,
-"english": 424,
-"scoped": 324,
+"raw": 992,
+"english": 978,
+"scoped": 802,
 "kept": 100,
 "drops": {
-"not English": 7,
-"no overlap": 67,
-"advertorial": 33,
-"over cap": 224
+"not English": 14,
+"no overlap": 124,
+"advertorial": 52,
+"over cap": 702
 },
-"summary": "93 cards (2 live), mostly video (57%), led by hormones/PMS (83%) and menopause (35%). 16 have run 60+ days (median 43 days live) and 2 launched in the last 30 days; top proof is study (40%), top offer % off (74%).",
+"summary": "88 cards (28 live), mostly image (55%), led by hormones/PMS (84%) and sleep/stress (35%). 35 have run 60+ days (median 53 days live) and 34 launched in the last 30 days; top proof is study (35%), top offer % off (81%).",
 "pending": false
 },
 {
@@ -565,35 +617,37 @@
 "site": "burstcreatine.com",
 "market": "NA",
 "tier": "wide",
-"cards": 76,
-"ads": 80,
-"live": 70,
+"cards": 95,
+"ads": 100,
+"live": 0,
 "proven": 0,
-"new30": 70,
-"medianDays": 7,
+"new30": 68,
+"medianDays": 3,
 "formats": {
-"video": 69,
-"carousel": 1,
-"image": 6
+"video": 90,
+"image": 5
 },
 "benefits": {
-"performance": 76
+"performance": 95
 },
-"proof": {},
+"proof": {
+"expert/GP": 1
+},
 "offers": {
 "% off": 1
 },
 "match": {
-"Creatine": 76
+"Creatine": 95
 },
-"raw": 85,
-"english": 85,
-"scoped": 80,
-"kept": 80,
+"raw": 236,
+"english": 236,
+"scoped": 231,
+"kept": 100,
 "drops": {
-"no overlap": 5
+"no overlap": 5,
+"over cap": 131
 },
-"summary": "76 cards (70 live), mostly video (91%), led by performance (100%). 0 have run 60+ days (median 7 days live) and 70 launched in the last 30 days, top offer % off (1%).",
+"summary": "95 cards (0 live), mostly video (95%), led by performance (100%). 0 have run 60+ days (median 3 days live) and 68 launched in the last 30 days; top proof is expert/GP (1%), top offer % off (1%).",
 "pending": false
 },
 {
@@ -602,44 +656,49 @@
 "site": "conceive-plus.com",
 "market": "NA",
 "tier": "wide",
-"cards": 33,
-"ads": 33,
-"live": 25,
+"cards": 100,
+"ads": 100,
+"live": 6,
 "proven": 1,
-"new30": 25,
-"medianDays": 13,
+"new30": 59,
+"medianDays": 5,
 "formats": {
-"image": 13,
-"video": 20
+"video": 80,
+"image": 20
 },
 "benefits": {
-"fertility/pregnancy": 33,
-"hormones/PMS": 10,
-"PCOS": 5,
-"energy": 4,
-"sleep/stress": 2
+"fertility/pregnancy": 100,
+"hormones/PMS": 21,
+"PCOS": 14,
+"sleep/stress": 8,
+"energy": 6,
+"postnatal": 2
 },
 "proof": {
-"expert/GP": 6,
-"study": 5,
-"reviews": 2
+"expert/GP": 26,
+"study": 10,
+"reviews": 4,
+"UGC testimonial": 3
 },
 "offers": {
-"bundle": 4
+"bundle": 10,
+"% off": 1
 },
 "match": {
-"PPN": 31,
-"Balance": 2
+"PPN": 96,
+"Balance": 4
 },
-"raw": 51,
-"english": 51,
-"scoped": 33,
-"kept": 33,
+"raw": 157,
+"english": 154,
+"scoped": 108,
+"kept": 100,
 "drops": {
-"no overlap": 17,
-"weight-loss": 1
+"no overlap": 44,
+"weight-loss": 2,
+"not English": 3,
+"over cap": 8
 },
-"summary": "33 cards (25 live), mostly video (61%), led by fertility/pregnancy (100%) and hormones/PMS (30%). 1 have run 60+ days (median 13 days live) and 25 launched in the last 30 days; top proof is expert/GP (18%), top offer bundle (12%).",
+"summary": "100 cards (6 live), mostly video (80%), led by fertility/pregnancy (100%) and hormones/PMS (21%). 1 have run 60+ days (median 5 days live) and 59 launched in the last 30 days; top proof is expert/GP (26%), top offer bundle (10%).",
 "pending": false
 },
 {
@@ -650,47 +709,49 @@
 "tier": null,
 "cards": 96,
 "ads": 100,
-"live": 60,
-"proven": 30,
-"new30": 32,
+"live": 32,
+"proven": 35,
+"new30": 36,
 "medianDays": 31,
 "formats": {
-"video": 60,
-"image": 36
+"image": 47,
+"video": 49
 },
 "benefits": {
 "performance": 96,
-"energy": 27,
-"menopause": 1
+"energy": 22,
+"menopause": 1,
+"gut": 1
 },
 "proof": {
-"study": 35,
-"UGC testimonial": 14,
+"study": 42,
+"UGC testimonial": 23,
 "before-after": 3,
-"expert/GP": 2,
-"reviews": 1
+"reviews": 2,
+"expert/GP": 1
 },
 "offers": {
 "% off": 85,
-"bundle": 17,
-"free shipping": 11,
-"subscription": 7
+"bundle": 19,
+"free shipping": 13,
+"subscription": 9,
+"gift": 1
 },
 "match": {
-"Creatine": 92,
-"Balance": 4
+"Creatine": 90,
+"Balance": 6
 },
-"raw": 1004,
-"english": 1004,
-"scoped": 771,
+"raw": 1637,
+"english": 1637,
+"scoped": 1298,
 "kept": 100,
 "drops": {
-"advertorial": 37,
-"no overlap": 70,
-"weight-loss": 126,
-"over cap": 671
+"advertorial": 39,
+"no overlap": 141,
+"weight-loss": 159,
+"over cap": 1198
 },
-"summary": "96 cards (60 live), mostly video (62%), led by performance (100%) and energy (28%). 30 have run 60+ days (median 31 days live) and 32 launched in the last 30 days; top proof is study (36%), top offer % off (89%).",
+"summary": "96 cards (32 live), mostly video (51%), led by performance (100%) and energy (23%). 35 have run 60+ days (median 31 days live) and 36 launched in the last 30 days; top proof is study (44%), top offer % off (89%).",
 "pending": false
 },
 {
@@ -699,95 +760,105 @@
 "site": "creatinegummies.com",
 "market": "NA",
 "tier": "wide",
-"cards": 43,
-"ads": 44,
-"live": 35,
-"proven": 1,
-"new30": 33,
-"medianDays": 7,
+"cards": 99,
+"ads": 100,
+"live": 4,
+"proven": 2,
+"new30": 69,
+"medianDays": 5,
 "formats": {
-"video": 31,
-"image": 12
+"video": 55,
+"image": 43,
+"carousel": 1
 },
 "benefits": {
-"performance": 43,
-"energy": 20,
-"sleep/stress": 19,
-"skin/hair": 3,
-"gut": 2,
+"performance": 99,
+"sleep/stress": 37,
+"energy": 33,
+"skin/hair": 11,
+"gut": 3,
 "hormones/PMS": 1
 },
 "proof": {
-"study": 14,
+"study": 24,
+"expert/GP": 20,
 "before-after": 3,
-"press": 1,
-"expert/GP": 1
+"UGC testimonial": 2,
+"press": 1
 },
 "offers": {
-"% off": 17,
-"bundle": 13
+"bundle": 27,
+"% off": 22
 },
 "match": {
-"Creatine": 37,
-"Balance": 3,
-"Zen": 3
+"Creatine": 90,
+"Zen": 5,
+"Balance": 4
 },
-"raw": 74,
-"english": 74,
-"scoped": 44,
-"kept": 44,
+"raw": 202,
+"english": 202,
+"scoped": 128,
+"kept": 100,
 "drops": {
-"men-only": 10,
-"weight-loss": 18,
-"no overlap": 2
+"men-only": 19,
+"weight-loss": 49,
+"no overlap": 6,
+"over cap": 28
 },
-"summary": "43 cards (35 live), mostly video (72%), led by performance (100%) and energy (47%). 1 have run 60+ days (median 7 days live) and 33 launched in the last 30 days; top proof is study (33%), top offer % off (40%).",
+"summary": "99 cards (4 live), mostly video (56%), led by performance (100%) and sleep/stress (37%). 2 have run 60+ days (median 5 days live) and 69 launched in the last 30 days; top proof is study (24%), top offer bundle (27%).",
 "pending": false
 },
 {
 "brand": "Cymbiotika",
 "slug": "cymbiotika",
-"site": "cymbiotika.com",
+"site": "cymbiotika.ca",
 "market": "NA",
 "tier": "heavy",
-"cards": 14,
-"ads": 14,
-"live": 14,
-"proven": 1,
-"new30": 13,
-"medianDays": 15,
+"cards": 29,
+"ads": 30,
+"live": 29,
+"proven": 17,
+"new30": 12,
+"medianDays": 298,
 "formats": {
-"image": 6,
-"video": 8
+"video": 11,
+"image": 18
 },
 "benefits": {
-"skin/hair": 10,
-"sleep/stress": 4,
-"gut": 2,
-"energy": 1
+"skin/hair": 13,
+"energy": 10,
+"sleep/stress": 8,
+"gut": 5,
+"performance": 3,
+"hormones/PMS": 3
 },
 "proof": {
-"study": 1,
-"UGC testimonial": 1
+"study": 3,
+"UGC testimonial": 2
 },
 "offers": {
 "% off": 1,
-"gift": 1
+"gift": 1,
+"subscription": 1
 },
 "match": {
-"Collagen": 10,
-"Zen": 3,
-"Balance": 1
+"Collagen": 12,
+"Balance": 8,
+"Zen": 7,
+"Creatine": 2
 },
-"raw": 30,
-"english": 30,
-"scoped": 14,
-"kept": 14,
+"raw": 235,
+"english": 235,
+"scoped": 107,
+"kept": 30,
 "drops": {
-"no overlap": 15,
-"weight-loss": 1
+"no overlap": 113,
+"weight-loss": 10,
+"men-only": 3,
+"advertorial": 2,
+"over cap": 77
 },
-"summary": "14 cards (14 live), mostly video (57%), led by skin/hair (71%) and sleep/stress (29%). 1 have run 60+ days (median 15 days live) and 13 launched in the last 30 days; top proof is study (7%), top offer % off (7%).",
+"summary": "29 cards (29 live), mostly image (62%), led by skin/hair (45%) and energy (34%). 17 have run 60+ days (median 298 days live) and 12 launched in the last 30 days; top proof is study (10%), top offer % off (3%).",
 "pending": false
 },
 {
@@ -796,45 +867,46 @@
 "site": "drinkmagna.com",
 "market": "NA",
 "tier": "wide",
-"cards": 88,
-"ads": 89,
-"live": 76,
-"proven": 5,
-"new30": 72,
-"medianDays": 7,
+"cards": 99,
+"ads": 100,
+"live": 90,
+"proven": 45,
+"new30": 41,
+"medianDays": 56,
 "formats": {
-"video": 24,
-"image": 63,
-"carousel": 1
+"image": 64,
+"video": 35
 },
 "benefits": {
-"energy": 88,
-"sleep/stress": 65,
-"hormones/PMS": 1
+"sleep/stress": 98,
+"energy": 84,
+"hormones/PMS": 5,
+"performance": 1
 },
 "proof": {
-"study": 17,
-"UGC testimonial": 16,
-"before-after": 1
+"UGC testimonial": 26,
+"study": 24
 },
 "offers": {
-"bundle": 73,
-"gift": 42,
-"% off": 17,
-"free shipping": 12
+"gift": 92,
+"bundle": 61,
+"free shipping": 13,
+"% off": 8
 },
 "match": {
-"Zen": 65,
-"Balance": 23
+"Zen": 95,
+"Balance": 3,
+"Creatine": 1
 },
-"raw": 90,
-"english": 90,
-"scoped": 89,
-"kept": 89,
+"raw": 407,
+"english": 407,
+"scoped": 404,
+"kept": 100,
 "drops": {
-"no overlap": 1
+"no overlap": 3,
+"over cap": 304
 },
-"summary": "88 cards (76 live), mostly image (72%), led by energy (100%) and sleep/stress (74%). 5 have run 60+ days (median 7 days live) and 72 launched in the last 30 days; top proof is study (19%), top offer bundle (83%).",
+"summary": "99 cards (90 live), mostly image (65%), led by sleep/stress (99%) and energy (85%). 45 have run 60+ days (median 56 days live) and 41 launched in the last 30 days; top proof is UGC testimonial (26%), top offer gift (93%).",
 "pending": false
 },
 {
@@ -843,57 +915,55 @@
 "site": "elixhealing.com",
 "market": "NA",
 "tier": null,
-"cards": 99,
+"cards": 92,
 "ads": 100,
-"live": 86,
-"proven": 18,
-"new30": 44,
-"medianDays": 35,
+"live": 57,
+"proven": 53,
+"new30": 39,
+"medianDays": 71,
 "formats": {
-"video": 66,
-"image": 26,
-"carousel": 7
+"image": 35,
+"video": 55,
+"carousel": 2
 },
 "benefits": {
-"hormones/PMS": 94,
-"sleep/stress": 58,
-"gut": 54,
+"hormones/PMS": 82,
+"sleep/stress": 49,
+"gut": 41,
 "energy": 33,
-"PCOS": 27,
-"skin/hair": 22,
-"fertility/pregnancy": 3,
-"menopause": 1,
-"performance": 1
+"PCOS": 19,
+"skin/hair": 11,
+"postnatal": 1
 },
 "proof": {
-"study": 77,
-"UGC testimonial": 11,
-"expert/GP": 8,
-"reviews": 8,
-"press": 1
+"study": 78,
+"reviews": 14,
+"UGC testimonial": 5,
+"expert/GP": 4,
+"before-after": 1,
+"press": 1,
+"founder": 1
 },
 "offers": {
-"% off": 30,
-"bundle": 13,
-"subscription": 1
+"% off": 40,
+"bundle": 11
 },
 "match": {
-"Balance": 90,
-"PPN": 3,
-"Zen": 3,
+"Balance": 78,
+"Zen": 11,
 "Inositol": 2,
-"Collagen": 1
+"PPN": 1
 },
-"raw": 253,
-"english": 253,
-"scoped": 243,
+"raw": 836,
+"english": 836,
+"scoped": 794,
 "kept": 100,
 "drops": {
-"weight-loss": 3,
-"no overlap": 7,
-"over cap": 143
+"weight-loss": 22,
+"no overlap": 20,
+"over cap": 694
 },
-"summary": "99 cards (86 live), mostly video (67%), led by hormones/PMS (95%) and sleep/stress (59%). 18 have run 60+ days (median 35 days live) and 44 launched in the last 30 days; top proof is study (78%), top offer % off (30%).",
+"summary": "92 cards (57 live), mostly video (60%), led by hormones/PMS (89%) and sleep/stress (53%). 53 have run 60+ days (median 71 days live) and 39 launched in the last 30 days; top proof is study (85%), top offer % off (43%).",
 "pending": false
 },
 {
@@ -902,50 +972,54 @@
 "site": "equilondon.com",
 "market": "UK",
 "tier": null,
-"cards": 45,
-"ads": 48,
-"live": 15,
-"proven": 2,
-"new30": 15,
-"medianDays": 19,
+"cards": 95,
+"ads": 100,
+"live": 26,
+"proven": 16,
+"new30": 27,
+"medianDays": 17,
 "formats": {
-"video": 24,
-"image": 21
+"image": 55,
+"video": 40
 },
 "benefits": {
-"skin/hair": 37,
-"hormones/PMS": 28,
-"energy": 17,
-"gut": 16,
-"sleep/stress": 8,
-"menopause": 8
+"skin/hair": 85,
+"hormones/PMS": 43,
+"gut": 32,
+"energy": 26,
+"sleep/stress": 13,
+"menopause": 5
 },
 "proof": {
-"expert/GP": 25,
-"press": 17,
-"study": 16,
-"founder": 7,
-"UGC testimonial": 3,
-"reviews": 2
+"expert/GP": 48,
+"study": 36,
+"press": 36,
+"founder": 11,
+"UGC testimonial": 2,
+"reviews": 1
 },
 "offers": {
-"% off": 13,
-"subscription": 11,
-"bundle": 2
+"% off": 35,
+"subscription": 24,
+"bundle": 8
 },
 "match": {
-"Collagen": 19,
-"Balance": 19,
-"Meno": 7
+"Collagen": 60,
+"Balance": 30,
+"Meno": 4,
+"Zen": 1
 },
-"raw": 56,
-"english": 56,
-"scoped": 48,
-"kept": 48,
+"raw": 236,
+"english": 235,
+"scoped": 195,
+"kept": 100,
 "drops": {
-"no overlap": 8
+"no overlap": 39,
+"not English": 1,
+"advertorial": 1,
+"over cap": 95
 },
-"summary": "45 cards (15 live), mostly video (53%), led by skin/hair (82%) and hormones/PMS (62%). 2 have run 60+ days (median 19 days live) and 15 launched in the last 30 days; top proof is expert/GP (56%), top offer % off (29%).",
+"summary": "95 cards (26 live), mostly image (58%), led by skin/hair (89%) and hormones/PMS (45%). 16 have run 60+ days (median 17 days live) and 27 launched in the last 30 days; top proof is expert/GP (51%), top offer % off (37%).",
 "pending": false
 },
 {
@@ -954,48 +1028,58 @@
 "site": "fabuwellness.com",
 "market": "IE",
 "tier": null,
-"cards": 95,
+"cards": 97,
 "ads": 100,
-"live": 37,
-"proven": 0,
-"new30": 29,
-"medianDays": 15,
+"live": 28,
+"proven": 9,
+"new30": 12,
+"medianDays": 35,
 "formats": {
-"video": 50,
-"image": 45
+"video": 53,
+"image": 43,
+"carousel": 1
 },
 "benefits": {
-"menopause": 87,
-"hormones/PMS": 58,
-"energy": 26,
-"skin/hair": 6,
-"sleep/stress": 4
+"menopause": 79,
+"hormones/PMS": 49,
+"energy": 32,
+"sleep/stress": 11,
+"skin/hair": 10,
+"performance": 1
 },
 "proof": {
-"expert/GP": 80,
-"reviews": 1,
-"press": 1
+"expert/GP": 63,
+"reviews": 5,
+"founder": 3,
+"press": 2,
+"study": 1,
+"UGC testimonial": 1
 },
 "offers": {
-"subscription": 3,
-"gift": 2
+"subscription": 4,
+"gift": 2,
+"% off": 1
 },
 "match": {
-"Meno": 87,
-"Collagen": 6,
-"Zen": 2
+"Meno": 79,
+"Collagen": 7,
+"Zen": 7,
+"Balance": 4
 },
-"raw": 182,
-"english": 182,
-"scoped": 123,
+"raw": 605,
+"english": 585,
+"scoped": 316,
 "kept": 100,
 "drops": {
-"no overlap": 4,
-"men-only": 23,
-"not in range": 32,
-"over cap": 23
+"no overlap": 120,
+"men-only": 74,
+"not in range": 63,
+"not English": 20,
+"gut-only": 7,
+"advertorial": 5,
+"over cap": 216
 },
-"summary": "95 cards (37 live), mostly video (53%), led by menopause (92%) and hormones/PMS (61%). 0 have run 60+ days (median 15 days live) and 29 launched in the last 30 days; top proof is expert/GP (84%), top offer subscription (3%).",
+"summary": "97 cards (28 live), mostly video (55%), led by menopause (81%) and hormones/PMS (51%). 9 have run 60+ days (median 35 days live) and 12 launched in the last 30 days; top proof is expert/GP (65%), top offer subscription (4%).",
 "pending": false
 },
 {
@@ -1004,33 +1088,48 @@
 "site": "fairhavenhealth.com",
 "market": "NA",
 "tier": "wide",
-"cards": 2,
-"ads": 2,
-"live": 2,
-"proven": 2,
+"cards": 22,
+"ads": 23,
+"live": 11,
+"proven": 15,
 "new30": 0,
-"medianDays": 90,
+"medianDays": 134,
 "formats": {
-"image": 2
+"image": 21,
+"video": 1
 },
 "benefits": {
-"PCOS": 1,
-"fertility/pregnancy": 1,
-"hormones/PMS": 1,
-"menopause": 1
+"hormones/PMS": 14,
+"fertility/pregnancy": 13,
+"PCOS": 8,
+"menopause": 3,
+"postnatal": 2,
+"energy": 1,
+"gut": 1,
+"sleep/stress": 1
 },
-"proof": {},
-"offers": {},
+"proof": {
+"study": 5
+},
+"offers": {
+"% off": 1,
+"bundle": 1,
+"subscription": 1
+},
 "match": {
-"Balance": 1,
-"Meno": 1
+"Balance": 12,
+"PPN": 7,
+"Meno": 3
 },
-"raw": 2,
-"english": 2,
-"scoped": 2,
-"kept": 2,
-"drops": {},
-"summary": "2 cards (2 live), mostly image (100%), led by PCOS (50%) and fertility/pregnancy (50%). 2 have run 60+ days (median 90 days live) and 0 launched in the last 30 days, with no offer in most ads.",
+"raw": 27,
+"english": 27,
+"scoped": 23,
+"kept": 23,
+"drops": {
+"men-only": 1,
+"no overlap": 3
+},
+"summary": "22 cards (11 live), mostly image (95%), led by hormones/PMS (64%) and fertility/pregnancy (59%). 15 have run 60+ days (median 134 days live) and 0 launched in the last 30 days; top proof is study (23%), top offer % off (5%).",
 "pending": false
 },
 {
@@ -1039,58 +1138,56 @@
 "site": "wearefeel.com",
 "market": "UK",
 "tier": null,
-"cards": 95,
+"cards": 98,
 "ads": 100,
-"live": 53,
-"proven": 53,
-"new30": 0,
-"medianDays": 78,
+"live": 95,
+"proven": 54,
+"new30": 41,
+"medianDays": 228,
 "formats": {
-"image": 46,
-"video": 49
+"video": 36,
+"image": 62
 },
 "benefits": {
-"skin/hair": 70,
-"hormones/PMS": 34,
+"skin/hair": 73,
+"hormones/PMS": 32,
 "energy": 20,
-"menopause": 16,
-"gut": 10,
-"sleep/stress": 3,
-"performance": 2
+"gut": 17,
+"menopause": 14,
+"sleep/stress": 2,
+"performance": 1
 },
 "proof": {
-"study": 92,
-"expert/GP": 21,
-"UGC testimonial": 10,
-"press": 7,
-"before-after": 5,
-"reviews": 2
+"study": 95,
+"expert/GP": 18,
+"UGC testimonial": 11,
+"before-after": 8,
+"reviews": 4,
+"press": 1
 },
 "offers": {
-"% off": 91,
-"subscription": 4,
-"bundle": 4,
+"% off": 96,
+"bundle": 5,
 "gift": 2
 },
 "match": {
-"Collagen": 61,
-"Balance": 18,
-"Meno": 14,
-"Creatine": 2
+"Collagen": 65,
+"Balance": 19,
+"Meno": 14
 },
-"raw": 494,
-"english": 444,
-"scoped": 267,
+"raw": 1420,
+"english": 1149,
+"scoped": 700,
 "kept": 100,
 "drops": {
-"weight-loss": 87,
-"no overlap": 87,
-"not English": 50,
+"weight-loss": 198,
+"no overlap": 246,
+"not English": 271,
 "kids": 2,
-"gut-only": 1,
-"over cap": 167
+"gut-only": 3,
+"over cap": 600
 },
-"summary": "95 cards (53 live), mostly video (52%), led by skin/hair (74%) and hormones/PMS (36%). 53 have run 60+ days (median 78 days live) and 0 launched in the last 30 days; top proof is study (97%), top offer % off (96%).",
+"summary": "98 cards (95 live), mostly image (63%), led by skin/hair (74%) and hormones/PMS (33%). 54 have run 60+ days (median 228 days live) and 41 launched in the last 30 days; top proof is study (97%), top offer % off (98%).",
 "pending": false
 },
 {
@@ -1099,50 +1196,54 @@
 "site": "freesoul.com",
 "market": "UK",
 "tier": "wide",
-"cards": 78,
-"ads": 87,
-"live": 73,
-"proven": 6,
-"new30": 65,
-"medianDays": 14,
+"cards": 100,
+"ads": 100,
+"live": 55,
+"proven": 55,
+"new30": 42,
+"medianDays": 167,
 "formats": {
-"image": 35,
-"video": 43
+"video": 47,
+"image": 53
 },
 "benefits": {
-"performance": 62,
-"skin/hair": 62,
-"energy": 58,
-"gut": 12,
-"hormones/PMS": 12,
-"sleep/stress": 4
+"performance": 41,
+"skin/hair": 41,
+"gut": 40,
+"energy": 38,
+"hormones/PMS": 38,
+"sleep/stress": 19
 },
 "proof": {
-"study": 62,
-"UGC testimonial": 6,
-"press": 3,
-"before-after": 2
+"study": 41,
+"press": 32,
+"before-after": 3,
+"UGC testimonial": 3
 },
 "offers": {
-"% off": 62,
-"gift": 57,
-"subscription": 57
+"% off": 41,
+"gift": 37,
+"subscription": 36
 },
 "match": {
-"Collagen": 61,
-"Balance": 13,
-"Zen": 4
+"Balance": 40,
+"Collagen": 37,
+"Zen": 19,
+"Creatine": 4
 },
-"raw": 99,
-"english": 99,
-"scoped": 87,
-"kept": 87,
+"raw": 453,
+"english": 449,
+"scoped": 394,
+"kept": 100,
 "drops": {
 "not in range": 1,
-"weight-loss": 3,
-"no overlap": 8
+"weight-loss": 4,
+"no overlap": 17,
+"advertorial": 33,
+"not English": 4,
+"over cap": 294
 },
-"summary": "78 cards (73 live), mostly video (55%), led by performance (79%) and skin/hair (79%). 6 have run 60+ days (median 14 days live) and 65 launched in the last 30 days; top proof is study (79%), top offer % off (79%).",
+"summary": "100 cards (55 live), mostly image (53%), led by performance (41%) and skin/hair (41%). 55 have run 60+ days (median 167 days live) and 42 launched in the last 30 days; top proof is study (41%), top offer % off (41%).",
 "pending": false
 },
 {
@@ -1151,46 +1252,48 @@
 "site": "gold-collagen.com",
 "market": "UK",
 "tier": "wide",
-"cards": 63,
-"ads": 63,
-"live": 35,
-"proven": 1,
-"new30": 31,
-"medianDays": 12,
+"cards": 99,
+"ads": 100,
+"live": 26,
+"proven": 3,
+"new30": 20,
+"medianDays": 16,
 "formats": {
-"image": 34,
-"video": 27,
-"carousel": 2
+"image": 46,
+"video": 50,
+"carousel": 3
 },
 "benefits": {
-"skin/hair": 63,
+"skin/hair": 99,
+"sleep/stress": 5,
+"energy": 4,
 "hormones/PMS": 3,
-"energy": 3,
-"sleep/stress": 2,
-"performance": 1
+"performance": 2
 },
 "proof": {
-"study": 17,
-"expert/GP": 1
+"study": 34,
+"expert/GP": 2
 },
 "offers": {
-"% off": 43,
-"subscription": 33,
-"bundle": 22,
-"gift": 15
+"% off": 58,
+"subscription": 37,
+"bundle": 29,
+"gift": 19
 },
 "match": {
-"Collagen": 57,
-"Balance": 6
+"Collagen": 94,
+"Balance": 5
 },
-"raw": 79,
-"english": 79,
-"scoped": 63,
-"kept": 63,
+"raw": 161,
+"english": 158,
+"scoped": 133,
+"kept": 100,
 "drops": {
-"no overlap": 16
+"no overlap": 25,
+"not English": 3,
+"over cap": 33
 },
-"summary": "63 cards (35 live), mostly image (54%), led by skin/hair (100%) and hormones/PMS (5%). 1 have run 60+ days (median 12 days live) and 31 launched in the last 30 days; top proof is study (27%), top offer % off (68%).",
+"summary": "99 cards (26 live), mostly video (51%), led by skin/hair (100%) and sleep/stress (5%). 3 have run 60+ days (median 16 days live) and 20 launched in the last 30 days; top proof is study (34%), top offer % off (59%).",
 "pending": false
 },
 {
@@ -1199,57 +1302,55 @@
 "site": "gruns.co",
 "market": "NA",
 "tier": "heavy",
-"cards": 86,
-"ads": 89,
-"live": 42,
-"proven": 25,
-"new30": 24,
-"medianDays": 29,
+"cards": 93,
+"ads": 100,
+"live": 46,
+"proven": 44,
+"new30": 36,
+"medianDays": 54,
 "formats": {
-"image": 37,
-"video": 49
+"image": 46,
+"video": 47
 },
 "benefits": {
-"gut": 70,
-"energy": 63,
-"sleep/stress": 15,
-"fertility/pregnancy": 9,
-"hormones/PMS": 8,
-"menopause": 6,
-"skin/hair": 5,
-"PCOS": 3
+"gut": 78,
+"energy": 76,
+"sleep/stress": 11,
+"menopause": 8,
+"hormones/PMS": 7,
+"fertility/pregnancy": 6,
+"performance": 5,
+"skin/hair": 3
 },
 "proof": {
-"study": 39,
-"UGC testimonial": 11,
-"before-after": 7,
-"expert/GP": 5,
-"reviews": 1
+"study": 28,
+"UGC testimonial": 18,
+"before-after": 9
 },
 "offers": {
-"gift": 48,
-"% off": 34,
-"subscription": 30,
-"free shipping": 12
+"subscription": 35,
+"gift": 26,
+"% off": 22
 },
 "match": {
-"Balance": 58,
-"Zen": 12,
-"PPN": 9,
-"Meno": 6,
-"Collagen": 1
+"Balance": 67,
+"Zen": 10,
+"Meno": 8,
+"PPN": 6,
+"Collagen": 2
 },
-"raw": 293,
-"english": 293,
-"scoped": 89,
-"kept": 89,
+"raw": 668,
+"english": 668,
+"scoped": 208,
+"kept": 100,
 "drops": {
-"no overlap": 78,
-"gut-only": 38,
-"advertorial": 45,
-"weight-loss": 43
+"no overlap": 234,
+"weight-loss": 103,
+"gut-only": 69,
+"advertorial": 54,
+"over cap": 108
 },
-"summary": "86 cards (42 live), mostly video (57%), led by gut (81%) and energy (73%). 25 have run 60+ days (median 29 days live) and 24 launched in the last 30 days; top proof is study (45%), top offer gift (56%).",
+"summary": "93 cards (46 live), mostly video (51%), led by gut (84%) and energy (82%). 44 have run 60+ days (median 54 days live) and 36 launched in the last 30 days; top proof is study (30%), top offer subscription (38%).",
 "pending": false
 },
 {
@@ -1258,51 +1359,52 @@
 "site": "dev.holistichealthlabs.com",
 "market": "NA",
 "tier": "wide",
-"cards": 44,
-"ads": 44,
-"live": 34,
-"proven": 0,
-"new30": 34,
+"cards": 100,
+"ads": 100,
+"live": 36,
+"proven": 4,
+"new30": 59,
 "medianDays": 7,
 "formats": {
-"image": 39,
+"image": 95,
 "video": 5
 },
 "benefits": {
-"gut": 44,
-"sleep/stress": 44,
-"hormones/PMS": 28,
-"energy": 5,
-"skin/hair": 5,
+"gut": 100,
+"sleep/stress": 99,
+"hormones/PMS": 69,
+"skin/hair": 46,
+"energy": 4,
 "performance": 1
 },
 "proof": {
-"expert/GP": 34,
-"study": 15,
-"UGC testimonial": 10,
-"reviews": 10,
-"before-after": 3
+"expert/GP": 77,
+"study": 61,
+"UGC testimonial": 52,
+"reviews": 12,
+"before-after": 2
 },
 "offers": {
-"bundle": 23,
-"subscription": 10,
-"% off": 6,
+"bundle": 27,
+"subscription": 22,
+"% off": 11,
 "free shipping": 1,
 "gift": 1
 },
 "match": {
-"Balance": 28,
-"Zen": 16
+"Zen": 73,
+"Balance": 27
 },
-"raw": 75,
-"english": 75,
-"scoped": 44,
-"kept": 44,
+"raw": 203,
+"english": 203,
+"scoped": 152,
+"kept": 100,
 "drops": {
-"weight-loss": 25,
-"no overlap": 6
+"weight-loss": 40,
+"no overlap": 11,
+"over cap": 52
 },
-"summary": "44 cards (34 live), mostly image (89%), led by gut (100%) and sleep/stress (100%). 0 have run 60+ days (median 7 days live) and 34 launched in the last 30 days; top proof is expert/GP (77%), top offer bundle (52%).",
+"summary": "100 cards (36 live), mostly image (95%), led by gut (100%) and sleep/stress (99%). 4 have run 60+ days (median 7 days live) and 59 launched in the last 30 days; top proof is expert/GP (77%), top offer bundle (27%).",
 "pending": false
 },
 {
@@ -1311,44 +1413,54 @@
 "site": "humnutrition.com",
 "market": "NA",
 "tier": null,
-"cards": 44,
-"ads": 54,
-"live": 16,
-"proven": 4,
-"new30": 8,
-"medianDays": 13,
+"cards": 88,
+"ads": 100,
+"live": 30,
+"proven": 10,
+"new30": 20,
+"medianDays": 18,
 "formats": {
-"image": 38,
-"video": 6
+"image": 58,
+"video": 30
 },
 "benefits": {
-"performance": 42,
-"energy": 5,
-"skin/hair": 2,
-"sleep/stress": 1
+"performance": 62,
+"energy": 17,
+"sleep/stress": 17,
+"hormones/PMS": 8,
+"menopause": 8,
+"skin/hair": 1
 },
 "proof": {
-"study": 30,
-"expert/GP": 30,
-"UGC testimonial": 3
+"study": 54,
+"expert/GP": 44,
+"UGC testimonial": 14
 },
 "offers": {
-"bundle": 42
+"bundle": 62,
+"% off": 15,
+"gift": 8,
+"subscription": 8
 },
 "match": {
-"Creatine": 42,
-"Balance": 1,
-"Zen": 1
+"Creatine": 62,
+"Zen": 17,
+"Meno": 8,
+"Balance": 1
 },
-"raw": 336,
-"english": 336,
-"scoped": 54,
-"kept": 54,
+"raw": 950,
+"english": 946,
+"scoped": 146,
+"kept": 100,
 "drops": {
-"weight-loss": 221,
-"no overlap": 61
+"weight-loss": 527,
+"no overlap": 267,
+"gut-only": 2,
+"advertorial": 4,
+"not English": 4,
+"over cap": 46
 },
-"summary": "44 cards (16 live), mostly image (86%), led by performance (95%) and energy (11%). 4 have run 60+ days (median 13 days live) and 8 launched in the last 30 days; top proof is study (68%), top offer bundle (95%).",
+"summary": "88 cards (30 live), mostly image (66%), led by performance (70%) and energy (19%). 10 have run 60+ days (median 18 days live) and 20 launched in the last 30 days; top proof is study (61%), top offer bundle (70%).",
 "pending": false
 },
 {
@@ -1359,54 +1471,56 @@
 "tier": null,
 "cards": 94,
 "ads": 100,
-"live": 87,
-"proven": 49,
-"new30": 38,
-"medianDays": 91,
+"live": 71,
+"proven": 57,
+"new30": 31,
+"medianDays": 155,
 "formats": {
-"video": 54,
-"image": 40
+"image": 57,
+"video": 37
 },
 "benefits": {
 "hormones/PMS": 94,
 "energy": 87,
-"sleep/stress": 82,
-"skin/hair": 16,
-"gut": 14,
-"menopause": 14,
-"performance": 6
+"sleep/stress": 79,
+"menopause": 31,
+"performance": 26,
+"gut": 13,
+"skin/hair": 8,
+"fertility/pregnancy": 2
 },
 "proof": {
-"expert/GP": 31,
-"UGC testimonial": 28,
-"study": 15,
-"reviews": 15,
-"before-after": 11,
-"press": 5
+"UGC testimonial": 41,
+"reviews": 36,
+"study": 30,
+"expert/GP": 19,
+"before-after": 7,
+"press": 1
 },
 "offers": {
-"bundle": 12,
-"% off": 6,
+"bundle": 6,
+"% off": 5,
 "subscription": 2
 },
 "match": {
-"Balance": 84,
-"Meno": 10
+"Balance": 85,
+"Meno": 9
 },
-"raw": 1124,
-"english": 1124,
-"scoped": 630,
+"raw": 2207,
+"english": 2206,
+"scoped": 1356,
 "kept": 100,
 "drops": {
-"men-only": 8,
-"weight-loss": 461,
-"gut-only": 1,
-"kids": 3,
+"men-only": 110,
+"weight-loss": 704,
+"gut-only": 11,
+"kids": 4,
 "no overlap": 7,
 "not in range": 14,
-"over cap": 530
+"not English": 1,
+"over cap": 1256
 },
-"summary": "94 cards (87 live), mostly video (57%), led by hormones/PMS (100%) and energy (93%). 49 have run 60+ days (median 91 days live) and 38 launched in the last 30 days; top proof is expert/GP (33%), top offer bundle (13%).",
+"summary": "94 cards (71 live), mostly image (61%), led by hormones/PMS (100%) and energy (93%). 57 have run 60+ days (median 155 days live) and 31 launched in the last 30 days; top proof is UGC testimonial (44%), top offer bundle (6%).",
 "pending": false
 },
 {
@@ -1415,56 +1529,58 @@
 "site": "healthandher.com",
 "market": "UK",
 "tier": null,
-"cards": 71,
-"ads": 75,
-"live": 31,
-"proven": 12,
-"new30": 14,
-"medianDays": 16,
+"cards": 96,
+"ads": 100,
+"live": 42,
+"proven": 24,
+"new30": 28,
+"medianDays": 27,
 "formats": {
-"image": 64,
-"video": 6,
+"video": 12,
+"image": 83,
 "carousel": 1
 },
 "benefits": {
-"menopause": 44,
-"hormones/PMS": 25,
-"performance": 22,
-"fertility/pregnancy": 20,
-"sleep/stress": 15,
-"PCOS": 14,
-"skin/hair": 12,
+"menopause": 65,
+"performance": 35,
+"hormones/PMS": 33,
+"fertility/pregnancy": 29,
+"sleep/stress": 27,
+"PCOS": 22,
+"skin/hair": 8,
+"postnatal": 7,
 "energy": 6,
-"postnatal": 5,
-"gut": 1
+"gut": 2
 },
 "proof": {
-"expert/GP": 62,
+"expert/GP": 75,
 "study": 37,
-"press": 26,
-"reviews": 19,
+"reviews": 34,
+"press": 27,
 "UGC testimonial": 1
 },
 "offers": {
-"% off": 29,
-"subscription": 21,
-"bundle": 1
+"% off": 26,
+"subscription": 24,
+"bundle": 5
 },
 "match": {
-"Meno": 43,
-"PPN": 17,
-"Balance": 11
+"Meno": 62,
+"PPN": 26,
+"Balance": 7,
+"Collagen": 1
 },
-"raw": 107,
-"english": 106,
-"scoped": 75,
-"kept": 75,
+"raw": 323,
+"english": 322,
+"scoped": 235,
+"kept": 100,
 "drops": {
-"men-only": 26,
+"men-only": 81,
 "not English": 1,
-"no overlap": 5
+"no overlap": 6,
+"over cap": 135
 },
-"summary": "71 cards (31 live), mostly image (90%), led by menopause (62%) and hormones/PMS (35%). 12 have run 60+ days (median 16 days live) and 14 launched in the last 30 days; top proof is expert/GP (87%), top offer % off (41%).",
+"summary": "96 cards (42 live), mostly image (86%), led by menopause (68%) and performance (36%). 24 have run 60+ days (median 27 days live) and 28 launched in the last 30 days; top proof is expert/GP (78%), top offer % off (27%).",
 "pending": false
 },
 {
@@ -1473,57 +1589,62 @@
 "site": "heartandsoil.co",
 "market": "NA",
 "tier": "wide",
-"cards": 47,
-"ads": 49,
-"live": 47,
-"proven": 1,
-"new30": 44,
-"medianDays": 13,
+"cards": 93,
+"ads": 100,
+"live": 62,
+"proven": 52,
+"new30": 31,
+"medianDays": 118,
 "formats": {
-"image": 22,
-"video": 25
+"video": 63,
+"image": 30
 },
 "benefits": {
-"hormones/PMS": 36,
-"energy": 33,
-"fertility/pregnancy": 21,
-"sleep/stress": 7,
-"skin/hair": 5,
-"performance": 4,
-"postnatal": 2,
+"energy": 80,
+"hormones/PMS": 44,
+"fertility/pregnancy": 25,
+"performance": 14,
+"skin/hair": 12,
+"sleep/stress": 10,
+"gut": 2,
 "menopause": 2,
-"PCOS": 1,
-"gut": 1
+"postnatal": 1
 },
 "proof": {
-"expert/GP": 15,
-"reviews": 14,
-"UGC testimonial": 3,
-"study": 3
+"study": 39,
+"reviews": 17,
+"expert/GP": 13,
+"UGC testimonial": 9,
+"before-after": 3,
+"founder": 1
 },
 "offers": {
-"% off": 19,
-"free shipping": 14,
-"bundle": 3,
-"subscription": 2
+"% off": 47,
+"free shipping": 24,
+"subscription": 20,
+"bundle": 13
 },
 "match": {
-"Balance": 28,
-"PPN": 17,
-"Collagen": 2
+"Balance": 81,
+"PPN": 10,
+"Meno": 1,
+"Collagen": 1
 },
-"raw": 100,
-"english": 100,
-"scoped": 49,
-"kept": 49,
+"raw": 457,
+"english": 457,
+"scoped": 216,
+"kept": 100,
 "drops": {
-"no overlap": 34,
-"men-only": 9,
+"no overlap": 119,
+"men-only": 53,
 "kids": 1,
-"not in range": 3,
-"advertorial": 4
+"not in range": 8,
+"advertorial": 4,
+"gut-only": 4,
+"weight-loss": 52,
+"over cap": 116
 },
-"summary": "47 cards (47 live), mostly video (53%), led by hormones/PMS (77%) and energy (70%). 1 have run 60+ days (median 13 days live) and 44 launched in the last 30 days; top proof is expert/GP (32%), top offer % off (40%).",
+"summary": "93 cards (62 live), mostly video (68%), led by energy (86%) and hormones/PMS (47%). 52 have run 60+ days (median 118 days live) and 31 launched in the last 30 days; top proof is study (42%), top offer % off (51%).",
 "pending": false
 },
 {
@@ -1532,46 +1653,46 @@
 "site": "herbodhi.com",
 "market": "NA",
 "tier": "wide",
-"cards": 72,
-"ads": 72,
-"live": 70,
-"proven": 2,
-"new30": 67,
-"medianDays": 8,
+"cards": 89,
+"ads": 89,
+"live": 0,
+"proven": 0,
+"new30": 17,
+"medianDays": 4,
 "formats": {
-"video": 18,
-"image": 54
+"video": 25,
+"image": 64
 },
 "benefits": {
-"energy": 72,
-"sleep/stress": 51,
-"menopause": 45,
-"hormones/PMS": 29,
-"performance": 13,
-"gut": 8
+"energy": 89,
+"sleep/stress": 65,
+"menopause": 49,
+"hormones/PMS": 36,
+"gut": 18,
+"performance": 13
 },
 "proof": {
-"study": 62,
+"study": 79,
 "UGC testimonial": 12
 },
 "offers": {
-"% off": 61,
-"free shipping": 47,
-"gift": 39
+"% off": 78,
+"free shipping": 61,
+"gift": 43
 },
 "match": {
-"Meno": 44,
-"Balance": 21,
-"Zen": 7
+"Meno": 48,
+"Balance": 26,
+"Zen": 15
 },
-"raw": 97,
-"english": 97,
-"scoped": 72,
-"kept": 72,
+"raw": 205,
+"english": 205,
+"scoped": 89,
+"kept": 89,
 "drops": {
-"weight-loss": 25
+"weight-loss": 116
 },
-"summary": "72 cards (70 live), mostly image (75%), led by energy (100%) and sleep/stress (71%). 2 have run 60+ days (median 8 days live) and 67 launched in the last 30 days; top proof is study (86%), top offer % off (85%).",
+"summary": "89 cards (0 live), mostly image (72%), led by energy (100%) and sleep/stress (73%). 0 have run 60+ days (median 4 days live) and 17 launched in the last 30 days; top proof is study (89%), top offer % off (88%).",
 "pending": false
 },
 {
@@ -1580,44 +1701,50 @@
 "site": "hervitality.co",
 "market": "NA",
 "tier": "wide",
-"cards": 89,
-"ads": 92,
-"live": 89,
-"proven": 2,
-"new30": 84,
-"medianDays": 9,
+"cards": 93,
+"ads": 100,
+"live": 77,
+"proven": 19,
+"new30": 40,
+"medianDays": 49,
 "formats": {
-"image": 40,
-"video": 49
+"image": 57,
+"video": 36
 },
 "benefits": {
-"hormones/PMS": 89,
-"skin/hair": 75,
-"menopause": 71,
-"sleep/stress": 66,
-"performance": 7,
-"energy": 4
+"hormones/PMS": 90,
+"skin/hair": 78,
+"menopause": 67,
+"sleep/stress": 65,
+"energy": 9,
+"performance": 6
 },
 "proof": {
-"study": 83,
-"expert/GP": 77,
-"reviews": 20,
-"UGC testimonial": 4
+"study": 72,
+"expert/GP": 69,
+"reviews": 28,
+"UGC testimonial": 22
 },
 "offers": {
-"% off": 62,
-"subscription": 55
+"% off": 63,
+"subscription": 49
 },
 "match": {
-"Meno": 57,
-"Balance": 32
+"Meno": 52,
+"Balance": 34,
+"Zen": 7
 },
-"raw": 92,
-"english": 92,
-"scoped": 92,
-"kept": 92,
-"drops": {},
-"summary": "89 cards (89 live), mostly video (55%), led by hormones/PMS (100%) and skin/hair (84%). 2 have run 60+ days (median 9 days live) and 84 launched in the last 30 days; top proof is study (93%), top offer % off (70%).",
+"raw": 285,
+"english": 285,
+"scoped": 277,
+"kept": 100,
+"drops": {
+"men-only": 1,
+"no overlap": 3,
+"kids": 4,
+"over cap": 177
+},
+"summary": "93 cards (77 live), mostly image (61%), led by hormones/PMS (97%) and skin/hair (84%). 19 have run 60+ days (median 49 days live) and 40 launched in the last 30 days; top proof is study (77%), top offer % off (68%).",
 "pending": false
 },
 {
@@ -1628,10 +1755,10 @@
 "tier": null,
 "cards": 236,
 "ads": 236,
-"live": 91,
-"proven": 107,
-"new30": 18,
-"medianDays": 56,
+"live": 84,
+"proven": 130,
+"new30": 1,
+"medianDays": 71,
 "formats": {
 "video": 165,
 "image": 71
@@ -1678,7 +1805,7 @@
 "drops": {
 "never ran": 60
 },
-"summary": "236 cards (91 live), mostly video (70%), led by hormones/PMS (38%) and postnatal (26%). 107 have run 60+ days (median 56 days live) and 18 launched in the last 30 days; top proof is UGC testimonial (59%), top offer subscription (3%).",
+"summary": "236 cards (84 live), mostly video (70%), led by hormones/PMS (38%) and postnatal (26%). 130 have run 60+ days (median 71 days live) and 1 launched in the last 30 days; top proof is UGC testimonial (59%), top offer subscription (3%).",
 "pending": false
 },
 {
@@ -1687,59 +1814,99 @@
 "site": "im8health.com",
 "market": "NA",
 "tier": "heavy",
-"cards": 98,
+"cards": 99,
 "ads": 100,
-"live": 94,
-"proven": 13,
-"new30": 75,
-"medianDays": 16,
+"live": 95,
+"proven": 56,
+"new30": 39,
+"medianDays": 145,
 "formats": {
-"image": 29,
-"video": 69
+"image": 61,
+"video": 38
 },
 "benefits": {
-"energy": 80,
-"gut": 52,
-"skin/hair": 31,
-"sleep/stress": 22,
-"fertility/pregnancy": 11,
-"menopause": 7,
-"performance": 6,
-"hormones/PMS": 4
+"energy": 69,
+"gut": 63,
+"sleep/stress": 39,
+"skin/hair": 28,
+"performance": 18,
+"menopause": 8,
+"hormones/PMS": 7,
+"fertility/pregnancy": 2
 },
 "proof": {
-"study": 60,
-"UGC testimonial": 19,
-"before-after": 15,
-"expert/GP": 9,
+"study": 73,
+"expert/GP": 44,
+"before-after": 10,
+"UGC testimonial": 5,
+"reviews": 3
+},
+"offers": {
+"bundle": 73,
+"subscription": 62,
+"% off": 30
+},
+"match": {
+"Balance": 58,
+"Zen": 30,
+"Meno": 8,
+"Men's Prenatal": 2,
+"Collagen": 1
+},
+"raw": 801,
+"english": 801,
+"scoped": 294,
+"kept": 100,
+"drops": {
+"no overlap": 413,
+"gut-only": 27,
+"not in range": 15,
+"weight-loss": 48,
+"advertorial": 3,
+"kids": 1,
+"over cap": 194
+},
+"summary": "99 cards (95 live), mostly image (62%), led by energy (70%) and gut (64%). 56 have run 60+ days (median 145 days live) and 39 launched in the last 30 days; top proof is study (74%), top offer bundle (74%).",
+"pending": false
+},
+{
+"brand": "Kindra",
+"slug": "kindra",
+"site": "ourkindra.com",
+"market": "NA",
+"tier": null,
+"cards": 5,
+"ads": 5,
+"live": 0,
+"proven": 0,
+"new30": 0,
+"medianDays": 10,
+"formats": {
+"video": 5
+},
+"benefits": {
+"skin/hair": 5
+},
+"proof": {
+"study": 5,
+"UGC testimonial": 3,
 "reviews": 1
 },
 "offers": {
-"bundle": 55,
-"% off": 34,
-"subscription": 20
+"bundle": 5,
+"% off": 1
 },
 "match": {
-"Balance": 66,
-"Zen": 14,
-"Meno": 7,
-"Men's Prenatal": 6,
 "Collagen": 5
 },
-"raw": 404,
-"english": 404,
-"scoped": 165,
-"kept": 100,
+"raw": 272,
+"english": 272,
+"scoped": 5,
+"kept": 5,
 "drops": {
-"no overlap": 179,
-"gut-only": 21,
-"weight-loss": 27,
-"kids": 1,
-"not in range": 8,
-"advertorial": 3,
-"over cap": 65
+"advertorial": 267
 },
-"summary": "98 cards (94 live), mostly video (70%), led by energy (82%) and gut (53%). 13 have run 60+ days (median 16 days live) and 75 launched in the last 30 days; top proof is study (61%), top offer bundle (56%).",
+"summary": "5 cards (0 live), mostly video (100%), led by skin/hair (100%). 0 have run 60+ days (median 10 days live) and 0 launched in the last 30 days; top proof is study (100%), top offer bundle (100%).",
 "pending": false
 },
 {
@@ -1748,46 +1915,53 @@
 "site": "kollohealth.com",
 "market": "UK",
 "tier": null,
-"cards": 92,
+"cards": 95,
 "ads": 100,
-"live": 22,
+"live": 7,
 "proven": 0,
-"new30": 22,
-"medianDays": 6,
+"new30": 41,
+"medianDays": 9,
 "formats": {
-"video": 60,
-"image": 32
+"video": 53,
+"image": 42
 },
 "benefits": {
-"skin/hair": 87,
-"performance": 9,
-"energy": 5
+"skin/hair": 86,
+"energy": 32,
+"hormones/PMS": 6,
+"menopause": 6,
+"performance": 5,
+"fertility/pregnancy": 2,
+"sleep/stress": 1
 },
 "proof": {
-"study": 57,
-"press": 51,
-"reviews": 5,
-"founder": 1
+"study": 78,
+"press": 61,
+"reviews": 30,
+"expert/GP": 3
 },
 "offers": {
-"% off": 74,
-"gift": 36,
-"subscription": 36
+"% off": 87,
+"subscription": 49,
+"gift": 48,
+"bundle": 1
 },
 "match": {
-"Collagen": 87,
-"Creatine": 5
+"Collagen": 85,
+"Meno": 6,
+"Creatine": 4
 },
-"raw": 120,
-"english": 120,
-"scoped": 107,
+"raw": 396,
+"english": 391,
+"scoped": 336,
 "kept": 100,
 "drops": {
-"not in range": 12,
-"no overlap": 1,
-"over cap": 7
+"not in range": 46,
+"no overlap": 9,
+"not English": 5,
+"over cap": 236
 },
-"summary": "92 cards (22 live), mostly video (65%), led by skin/hair (95%) and performance (10%). 0 have run 60+ days (median 6 days live) and 22 launched in the last 30 days; top proof is study (62%), top offer % off (80%).",
+"summary": "95 cards (7 live), mostly video (56%), led by skin/hair (91%) and energy (34%). 0 have run 60+ days (median 9 days live) and 41 launched in the last 30 days; top proof is study (82%), top offer % off (92%).",
 "pending": false
 },
 {
@@ -1796,46 +1970,47 @@
 "site": "lemmelive.com",
 "market": "NA",
 "tier": "wide",
-"cards": 58,
-"ads": 58,
-"live": 54,
+"cards": 98,
+"ads": 100,
+"live": 96,
 "proven": 0,
-"new30": 54,
-"medianDays": 5,
+"new30": 42,
+"medianDays": 40,
 "formats": {
-"image": 48,
-"video": 10
+"image": 83,
+"video": 15
 },
 "benefits": {
-"skin/hair": 49,
-"hormones/PMS": 24,
-"fertility/pregnancy": 7,
-"performance": 5,
-"sleep/stress": 4
+"skin/hair": 61,
+"sleep/stress": 27,
+"performance": 10,
+"hormones/PMS": 7,
+"fertility/pregnancy": 3
 },
 "proof": {
-"study": 20,
-"expert/GP": 17,
-"UGC testimonial": 5,
-"before-after": 1
+"study": 66,
+"expert/GP": 60,
+"UGC testimonial": 4
 },
 "offers": {},
 "match": {
-"Collagen": 25,
-"Balance": 24,
-"Creatine": 5,
-"Zen": 4
+"Collagen": 54,
+"Zen": 27,
+"Creatine": 10,
+"Balance": 7
 },
-"raw": 100,
-"english": 100,
-"scoped": 58,
-"kept": 58,
+"raw": 397,
+"english": 397,
+"scoped": 192,
+"kept": 100,
 "drops": {
-"no overlap": 15,
-"gut-only": 22,
-"weight-loss": 5
+"no overlap": 67,
+"gut-only": 29,
+"weight-loss": 105,
+"advertorial": 4,
+"over cap": 92
 },
-"summary": "58 cards (54 live), mostly image (83%), led by skin/hair (84%) and hormones/PMS (41%). 0 have run 60+ days (median 5 days live) and 54 launched in the last 30 days; top proof is study (34%), with no offer in most ads.",
+"summary": "98 cards (96 live), mostly image (85%), led by skin/hair (62%) and sleep/stress (28%). 0 have run 60+ days (median 40 days live) and 42 launched in the last 30 days; top proof is study (67%), with no offer in most ads.",
 "pending": false
 },
 {
@@ -1844,49 +2019,53 @@
 "site": "hernovabottle.com",
 "market": "NA",
 "tier": "wide",
-"cards": 58,
-"ads": 58,
-"live": 41,
+"cards": 91,
+"ads": 100,
+"live": 0,
 "proven": 11,
-"new30": 40,
-"medianDays": 24,
+"new30": 51,
+"medianDays": 16,
 "formats": {
-"video": 45,
-"image": 13
+"image": 45,
+"video": 46
 },
 "benefits": {
-"skin/hair": 45,
-"sleep/stress": 24,
-"menopause": 20,
-"gut": 17,
-"hormones/PMS": 13,
-"performance": 1
+"skin/hair": 81,
+"menopause": 62,
+"sleep/stress": 49,
+"hormones/PMS": 18,
+"gut": 13,
+"performance": 5
 },
 "proof": {
+"expert/GP": 24,
 "study": 18,
-"reviews": 15,
-"UGC testimonial": 7,
-"expert/GP": 4
+"reviews": 9,
+"UGC testimonial": 6
 },
 "offers": {
-"% off": 1
+"% off": 5,
+"bundle": 4,
+"subscription": 2
 },
 "match": {
-"Collagen": 31,
-"Meno": 18,
-"Balance": 5,
-"Zen": 4
+"Meno": 60,
+"Collagen": 24,
+"Balance": 4,
+"Zen": 3
 },
-"raw": 64,
-"english": 64,
-"scoped": 58,
-"kept": 58,
+"raw": 199,
+"english": 199,
+"scoped": 160,
+"kept": 100,
 "drops": {
 "advertorial": 3,
-"weight-loss": 2,
-"not in range": 1
+"weight-loss": 17,
+"not in range": 18,
+"no overlap": 1,
+"over cap": 60
 },
-"summary": "58 cards (41 live), mostly video (78%), led by skin/hair (78%) and sleep/stress (41%). 11 have run 60+ days (median 24 days live) and 40 launched in the last 30 days; top proof is study (31%), top offer % off (2%).",
+"summary": "91 cards (0 live), mostly video (51%), led by skin/hair (89%) and menopause (68%). 11 have run 60+ days (median 16 days live) and 51 launched in the last 30 days; top proof is expert/GP (26%), top offer % off (5%).",
 "pending": false
 },
 {
@@ -1895,51 +2074,54 @@
 "site": "lovewellness.com",
 "market": "NA",
 "tier": null,
-"cards": 100,
+"cards": 99,
 "ads": 100,
-"live": 81,
-"proven": 0,
-"new30": 72,
-"medianDays": 26,
+"live": 16,
+"proven": 1,
+"new30": 46,
+"medianDays": 36,
 "formats": {
 "video": 89,
-"image": 11
+"image": 10
 },
 "benefits": {
-"hormones/PMS": 60,
-"gut": 57,
-"skin/hair": 38,
-"sleep/stress": 24,
-"energy": 12,
-"performance": 12,
-"postnatal": 7,
-"menopause": 2,
-"PCOS": 1
+"skin/hair": 60,
+"hormones/PMS": 37,
+"sleep/stress": 32,
+"performance": 21,
+"energy": 19,
+"gut": 19,
+"postnatal": 5,
+"PCOS": 1,
+"menopause": 1
 },
 "proof": {
-"study": 71,
-"UGC testimonial": 36,
-"expert/GP": 12,
-"reviews": 5
+"UGC testimonial": 53,
+"study": 43,
+"reviews": 2,
+"founder": 1,
+"expert/GP": 1
 },
-"offers": {},
+"offers": {
+"% off": 1
+},
 "match": {
-"Balance": 58,
-"Collagen": 35,
-"PPN": 6,
-"Meno": 1
+"Collagen": 59,
+"Balance": 37,
+"PPN": 3
 },
-"raw": 364,
-"english": 364,
-"scoped": 282,
+"raw": 958,
+"english": 958,
+"scoped": 743,
 "kept": 100,
 "drops": {
-"no overlap": 70,
-"gut-only": 5,
-"weight-loss": 7,
-"over cap": 182
+"no overlap": 197,
+"gut-only": 6,
+"weight-loss": 11,
+"not a supplement": 1,
+"over cap": 643
 },
-"summary": "100 cards (81 live), mostly video (89%), led by hormones/PMS (60%) and gut (57%). 0 have run 60+ days (median 26 days live) and 72 launched in the last 30 days; top proof is study (71%), with no offer in most ads.",
+"summary": "99 cards (16 live), mostly video (90%), led by skin/hair (61%) and hormones/PMS (37%). 1 have run 60+ days (median 36 days live) and 46 launched in the last 30 days; top proof is UGC testimonial (54%), top offer % off (1%).",
 "pending": false
 },
 {
@@ -1948,56 +2130,55 @@
 "site": "lumitylife.co.uk",
 "market": "UK",
 "tier": null,
-"cards": 98,
+"cards": 96,
 "ads": 100,
-"live": 34,
-"proven": 6,
-"new30": 17,
-"medianDays": 12,
+"live": 11,
+"proven": 7,
+"new30": 23,
+"medianDays": 16,
 "formats": {
-"video": 44,
-"image": 52,
+"video": 48,
+"image": 46,
 "carousel": 2
 },
 "benefits": {
-"skin/hair": 73,
-"sleep/stress": 69,
-"energy": 64,
-"hormones/PMS": 27,
-"menopause": 15,
-"performance": 4
+"energy": 66,
+"sleep/stress": 64,
+"skin/hair": 62,
+"hormones/PMS": 24,
+"menopause": 15
 },
 "proof": {
-"study": 70,
-"expert/GP": 31,
-"reviews": 13,
-"before-after": 9,
-"UGC testimonial": 7,
-"press": 7
+"study": 71,
+"expert/GP": 24,
+"reviews": 14,
+"UGC testimonial": 13,
+"press": 13,
+"before-after": 8
 },
 "offers": {
-"% off": 30,
+"% off": 39,
 "subscription": 17,
-"bundle": 13,
-"gift": 8,
-"free shipping": 2
+"bundle": 10,
+"gift": 6
 },
 "match": {
-"Balance": 44,
+"Balance": 36,
 "Collagen": 28,
-"Zen": 18,
+"Zen": 24,
 "Meno": 8
 },
-"raw": 143,
-"english": 143,
-"scoped": 117,
+"raw": 286,
+"english": 286,
+"scoped": 225,
 "kept": 100,
 "drops": {
-"no overlap": 16,
-"men-only": 10,
-"over cap": 17
+"no overlap": 43,
+"men-only": 16,
+"advertorial": 2,
+"over cap": 125
 },
-"summary": "98 cards (34 live), mostly image (53%), led by skin/hair (74%) and sleep/stress (70%). 6 have run 60+ days (median 12 days live) and 17 launched in the last 30 days; top proof is study (71%), top offer % off (31%).",
+"summary": "96 cards (11 live), mostly video (50%), led by energy (69%) and sleep/stress (67%). 7 have run 60+ days (median 16 days live) and 23 launched in the last 30 days; top proof is study (74%), top offer % off (41%).",
 "pending": false
 },
 {
@@ -2006,45 +2187,49 @@
 "site": "marinevitality.com.au",
 "market": "NA",
 "tier": "wide",
-"cards": 21,
-"ads": 21,
-"live": 7,
-"proven": 2,
-"new30": 3,
-"medianDays": 27,
+"cards": 57,
+"ads": 57,
+"live": 8,
+"proven": 4,
+"new30": 10,
+"medianDays": 19,
 "formats": {
-"video": 16,
-"carousel": 2,
-"image": 3
+"video": 38,
+"image": 16,
+"carousel": 3
 },
 "benefits": {
-"energy": 21,
-"skin/hair": 21,
-"gut": 8
+"energy": 57,
+"skin/hair": 48,
+"gut": 29,
+"sleep/stress": 3
 },
 "proof": {
-"expert/GP": 2,
-"reviews": 1
+"reviews": 7,
+"study": 5,
+"founder": 3,
+"expert/GP": 2
 },
 "offers": {
-"free shipping": 3,
-"subscription": 3,
-"% off": 2,
+"% off": 14,
+"subscription": 10,
+"free shipping": 8,
 "bundle": 1
 },
 "match": {
-"Collagen": 19,
-"Balance": 2
+"Collagen": 44,
+"Balance": 10,
+"Zen": 3
 },
-"raw": 49,
-"english": 47,
-"scoped": 21,
-"kept": 21,
+"raw": 128,
+"english": 126,
+"scoped": 57,
+"kept": 57,
 "drops": {
 "not English": 2,
-"no overlap": 26
+"no overlap": 69
 },
-"summary": "21 cards (7 live), mostly video (76%), led by energy (100%) and skin/hair (100%). 2 have run 60+ days (median 27 days live) and 3 launched in the last 30 days; top proof is expert/GP (10%), top offer free shipping (14%).",
+"summary": "57 cards (8 live), mostly video (67%), led by energy (100%) and skin/hair (84%). 4 have run 60+ days (median 19 days live) and 10 launched in the last 30 days; top proof is reviews (12%), top offer % off (25%).",
 "pending": false
 },
 {
@@ -2053,47 +2238,50 @@
 "site": "maryruthorganics.com",
 "market": "NA",
 "tier": "wide",
-"cards": 22,
-"ads": 22,
+"cards": 42,
+"ads": 42,
 "live": 11,
 "proven": 3,
-"new30": 11,
-"medianDays": 5,
+"new30": 20,
+"medianDays": 3,
 "formats": {
-"video": 16,
-"image": 6
+"video": 33,
+"image": 9
 },
 "benefits": {
-"skin/hair": 19,
-"energy": 7,
+"skin/hair": 39,
+"energy": 15,
 "sleep/stress": 1,
 "performance": 1
 },
 "proof": {
-"study": 5,
+"study": 12,
 "before-after": 2,
 "UGC testimonial": 1,
 "expert/GP": 1
 },
 "offers": {
-"% off": 1,
-"bundle": 1
+"% off": 13,
+"bundle": 13,
+"gift": 11
 },
 "match": {
-"Collagen": 13,
-"Balance": 7,
+"Collagen": 25,
+"Balance": 15,
 "Zen": 1,
 "Creatine": 1
 },
-"raw": 60,
-"english": 60,
-"scoped": 22,
-"kept": 22,
+"raw": 192,
+"english": 190,
+"scoped": 42,
+"kept": 42,
 "drops": {
-"no overlap": 25,
-"men-only": 13
+"no overlap": 134,
+"men-only": 13,
+"weight-loss": 1,
+"not English": 2
 },
-"summary": "22 cards (11 live), mostly video (73%), led by skin/hair (86%) and energy (32%). 3 have run 60+ days (median 5 days live) and 11 launched in the last 30 days; top proof is study (23%), top offer % off (5%).",
+"summary": "42 cards (11 live), mostly video (79%), led by skin/hair (93%) and energy (36%). 3 have run 60+ days (median 3 days live) and 20 launched in the last 30 days; top proof is study (29%), top offer % off (31%).",
 "pending": false
 },
 {
@@ -2102,47 +2290,50 @@
 "site": "metagenics.com.au",
 "market": "AU",
 "tier": "wide",
-"cards": 30,
-"ads": 32,
-"live": 29,
+"cards": 85,
+"ads": 89,
+"live": 61,
 "proven": 0,
-"new30": 29,
+"new30": 54,
 "medianDays": 9,
 "formats": {
-"video": 22,
-"image": 7,
+"video": 60,
+"image": 24,
 "carousel": 1
 },
 "benefits": {
-"sleep/stress": 24,
-"hormones/PMS": 10,
-"gut": 4,
-"energy": 3,
-"menopause": 3
+"sleep/stress": 62,
+"hormones/PMS": 31,
+"menopause": 13,
+"gut": 11,
+"energy": 5,
+"skin/hair": 1
 },
 "proof": {
-"expert/GP": 28,
-"study": 2
+"expert/GP": 83,
+"study": 10
 },
 "offers": {
-"bundle": 2,
-"% off": 1
+"bundle": 9,
+"% off": 7
 },
 "match": {
-"Zen": 25,
-"Meno": 3,
-"Balance": 2
+"Zen": 61,
+"Meno": 13,
+"Balance": 10,
+"Collagen": 1
 },
-"raw": 85,
-"english": 85,
-"scoped": 32,
-"kept": 32,
+"raw": 228,
+"english": 228,
+"scoped": 89,
+"kept": 89,
 "drops": {
-"weight-loss": 14,
-"no overlap": 38,
-"not in range": 1
+"weight-loss": 31,
+"no overlap": 105,
+"not in range": 2,
+"gut-only": 1
 },
-"summary": "30 cards (29 live), mostly video (73%), led by sleep/stress (80%) and hormones/PMS (33%). 0 have run 60+ days (median 9 days live) and 29 launched in the last 30 days; top proof is expert/GP (93%), top offer bundle (7%).",
+"summary": "85 cards (61 live), mostly video (71%), led by sleep/stress (73%) and hormones/PMS (36%). 0 have run 60+ days (median 9 days live) and 54 launched in the last 30 days; top proof is expert/GP (98%), top offer bundle (11%).",
 "pending": false
 },
 {
@@ -2151,37 +2342,43 @@
 "site": "getmighti.com",
 "market": "NA",
 "tier": "wide",
-"cards": 57,
-"ads": 66,
-"live": 55,
+"cards": 93,
+"ads": 100,
+"live": 0,
 "proven": 0,
-"new30": 55,
+"new30": 29,
 "medianDays": 9,
 "formats": {
-"image": 52,
-"video": 5
+"image": 83,
+"video": 10
 },
 "benefits": {
-"hormones/PMS": 55,
-"sleep/stress": 55,
-"energy": 2
+"sleep/stress": 66,
+"hormones/PMS": 64,
+"energy": 29,
+"performance": 1
 },
-"proof": {},
+"proof": {
+"founder": 1,
+"study": 1
+},
 "offers": {
-"bundle": 57
+"bundle": 70,
+"free shipping": 1
 },
 "match": {
-"Zen": 55,
-"Balance": 2
+"Zen": 64,
+"Balance": 29
 },
-"raw": 80,
-"english": 66,
-"scoped": 66,
-"kept": 66,
+"raw": 170,
+"english": 102,
+"scoped": 102,
+"kept": 100,
 "drops": {
-"not English": 14
+"not English": 68,
+"over cap": 2
 },
-"summary": "57 cards (55 live), mostly image (91%), led by hormones/PMS (96%) and sleep/stress (96%). 0 have run 60+ days (median 9 days live) and 55 launched in the last 30 days, top offer bundle (100%).",
+"summary": "93 cards (0 live), mostly image (89%), led by sleep/stress (71%) and hormones/PMS (69%). 0 have run 60+ days (median 9 days live) and 29 launched in the last 30 days; top proof is founder (1%), top offer bundle (75%).",
 "pending": false
 },
 {
@@ -2190,54 +2387,55 @@
 "site": "livemomentous.com",
 "market": "NA",
 "tier": null,
-"cards": 91,
+"cards": 94,
 "ads": 100,
-"live": 28,
-"proven": 8,
-"new30": 17,
-"medianDays": 13,
+"live": 13,
+"proven": 17,
+"new30": 38,
+"medianDays": 24,
 "formats": {
+"image": 30,
 "video": 63,
-"image": 26,
-"carousel": 2
+"carousel": 1
 },
 "benefits": {
-"performance": 63,
-"energy": 17,
-"sleep/stress": 13,
-"gut": 11,
-"skin/hair": 9,
-"hormones/PMS": 3
+"performance": 80,
+"energy": 28,
+"gut": 13,
+"sleep/stress": 7,
+"skin/hair": 3
 },
 "proof": {
-"study": 15,
-"expert/GP": 7,
-"UGC testimonial": 5
+"study": 29,
+"UGC testimonial": 14,
+"expert/GP": 8
 },
 "offers": {
-"% off": 12,
-"subscription": 9,
-"bundle": 4
+"% off": 17,
+"bundle": 10,
+"subscription": 4,
+"gift": 3
 },
 "match": {
-"Creatine": 57,
-"Balance": 14,
-"Zen": 13,
-"Collagen": 7
+"Creatine": 67,
+"Balance": 17,
+"Zen": 7,
+"Collagen": 3
 },
-"raw": 301,
-"english": 301,
-"scoped": 127,
+"raw": 939,
+"english": 939,
+"scoped": 422,
 "kept": 100,
 "drops": {
-"no overlap": 144,
-"gut-only": 9,
-"not in range": 8,
-"weight-loss": 2,
-"advertorial": 11,
-"over cap": 27
+"no overlap": 450,
+"gut-only": 14,
+"not in range": 14,
+"weight-loss": 12,
+"advertorial": 26,
+"men-only": 1,
+"over cap": 322
 },
-"summary": "91 cards (28 live), mostly video (69%), led by performance (69%) and energy (19%). 8 have run 60+ days (median 13 days live) and 17 launched in the last 30 days; top proof is study (16%), top offer % off (13%).",
+"summary": "94 cards (13 live), mostly video (67%), led by performance (85%) and energy (30%). 17 have run 60+ days (median 24 days live) and 38 launched in the last 30 days; top proof is study (31%), top offer % off (18%).",
 "pending": false
 },
 {
@@ -2246,43 +2444,48 @@
 "site": "moonbrew.co",
 "market": "NA",
 "tier": "wide",
-"cards": 58,
-"ads": 62,
-"live": 44,
-"proven": 4,
-"new30": 40,
-"medianDays": 7,
+"cards": 93,
+"ads": 100,
+"live": 39,
+"proven": 39,
+"new30": 39,
+"medianDays": 15,
 "formats": {
-"video": 35,
-"image": 22,
+"video": 67,
+"image": 25,
 "carousel": 1
 },
 "benefits": {
-"sleep/stress": 58,
-"gut": 2
+"sleep/stress": 93,
+"gut": 5,
+"energy": 5
 },
 "proof": {
-"UGC testimonial": 11,
-"expert/GP": 10,
-"before-after": 4,
-"reviews": 4,
-"study": 3
+"UGC testimonial": 20,
+"before-after": 17,
+"expert/GP": 14,
+"study": 6,
+"reviews": 1
 },
 "offers": {
-"% off": 2
+"% off": 6,
+"bundle": 4,
+"gift": 2
 },
 "match": {
-"Zen": 58
+"Zen": 93
 },
-"raw": 71,
-"english": 71,
-"scoped": 62,
-"kept": 62,
+"raw": 230,
+"english": 230,
+"scoped": 208,
+"kept": 100,
 "drops": {
-"advertorial": 7,
-"no overlap": 2
+"advertorial": 12,
+"no overlap": 8,
+"weight-loss": 2,
+"over cap": 108
 },
-"summary": "58 cards (44 live), mostly video (60%), led by sleep/stress (100%) and gut (3%). 4 have run 60+ days (median 7 days live) and 40 launched in the last 30 days; top proof is UGC testimonial (19%), top offer % off (3%).",
+"summary": "93 cards (39 live), mostly video (72%), led by sleep/stress (100%) and gut (5%). 39 have run 60+ days (median 15 days live) and 39 launched in the last 30 days; top proof is UGC testimonial (22%), top offer % off (6%).",
 "pending": false
 },
 {
@@ -2291,45 +2494,50 @@
 "site": "myvitamins.com",
 "market": "UK",
 "tier": null,
-"cards": 26,
-"ads": 26,
-"live": 17,
-"proven": 3,
-"new30": 9,
-"medianDays": 27,
+"cards": 98,
+"ads": 100,
+"live": 29,
+"proven": 27,
+"new30": 7,
+"medianDays": 30,
 "formats": {
-"video": 16,
-"image": 10
+"image": 55,
+"video": 43
 },
 "benefits": {
-"skin/hair": 18,
-"hormones/PMS": 5,
-"performance": 3,
-"gut": 2,
-"PCOS": 2,
-"energy": 2,
-"sleep/stress": 1
+"skin/hair": 84,
+"performance": 24,
+"hormones/PMS": 8,
+"energy": 5,
+"gut": 4,
+"sleep/stress": 4,
+"PCOS": 2
 },
 "proof": {
+"study": 4,
 "expert/GP": 1
 },
 "offers": {
-"bundle": 4,
-"% off": 2
+"% off": 11,
+"bundle": 10
 },
 "match": {
-"Collagen": 18,
-"Balance": 7,
-"Zen": 1
+"Collagen": 82,
+"Balance": 12,
+"Zen": 3,
+"Creatine": 1
 },
-"raw": 63,
-"english": 63,
-"scoped": 26,
-"kept": 26,
+"raw": 265,
+"english": 262,
+"scoped": 104,
+"kept": 100,
 "drops": {
-"no overlap": 37
+"no overlap": 157,
+"weight-loss": 1,
+"not English": 3,
+"over cap": 4
 },
-"summary": "26 cards (17 live), mostly video (62%), led by skin/hair (69%) and hormones/PMS (19%). 3 have run 60+ days (median 27 days live) and 9 launched in the last 30 days; top proof is expert/GP (4%), top offer bundle (15%).",
+"summary": "98 cards (29 live), mostly image (56%), led by skin/hair (86%) and performance (24%). 27 have run 60+ days (median 30 days live) and 7 launched in the last 30 days; top proof is study (4%), top offer % off (11%).",
 "pending": false
 },
 {
@@ -2338,47 +2546,54 @@
 "site": "naternalvitamins.com.au",
 "market": "AU",
 "tier": "wide",
-"cards": 47,
-"ads": 47,
-"live": 25,
-"proven": 5,
-"new30": 15,
-"medianDays": 19,
+"cards": 100,
+"ads": 100,
+"live": 35,
+"proven": 7,
+"new30": 35,
+"medianDays": 20,
 "formats": {
-"video": 20,
-"image": 27
+"image": 55,
+"video": 44,
+"carousel": 1
 },
 "benefits": {
-"fertility/pregnancy": 35,
-"postnatal": 23,
-"gut": 16,
-"energy": 11,
-"performance": 10,
-"sleep/stress": 1
+"fertility/pregnancy": 66,
+"postnatal": 41,
+"energy": 33,
+"gut": 29,
+"performance": 23,
+"sleep/stress": 10,
+"hormones/PMS": 3,
+"skin/hair": 1
 },
 "proof": {
-"study": 8,
-"expert/GP": 7,
-"founder": 2
+"expert/GP": 19,
+"study": 17,
+"founder": 5
 },
 "offers": {
-"% off": 2
+"bundle": 7,
+"subscription": 4,
+"% off": 4
 },
 "match": {
-"PPN": 34,
-"Creatine": 10,
-"Zen": 2,
-"Men's Prenatal": 1
+"PPN": 58,
+"Creatine": 20,
+"Balance": 11,
+"Zen": 7,
+"Men's Prenatal": 4
 },
-"raw": 64,
-"english": 63,
-"scoped": 47,
-"kept": 47,
+"raw": 184,
+"english": 181,
+"scoped": 129,
+"kept": 100,
 "drops": {
-"no overlap": 16,
-"not English": 1
+"no overlap": 52,
+"not English": 3,
+"over cap": 29
 },
-"summary": "47 cards (25 live), mostly image (57%), led by fertility/pregnancy (74%) and postnatal (49%). 5 have run 60+ days (median 19 days live) and 15 launched in the last 30 days; top proof is study (17%), top offer % off (4%).",
+"summary": "100 cards (35 live), mostly image (55%), led by fertility/pregnancy (66%) and postnatal (41%). 7 have run 60+ days (median 20 days live) and 35 launched in the last 30 days; top proof is expert/GP (19%), top offer bundle (7%).",
 "pending": false
 },
 {
@@ -2387,53 +2602,52 @@
 "site": "thisisneeded.com",
 "market": "NA",
 "tier": null,
-"cards": 91,
+"cards": 96,
 "ads": 100,
-"live": 51,
-"proven": 27,
-"new30": 33,
-"medianDays": 51,
+"live": 0,
+"proven": 43,
+"new30": 43,
+"medianDays": 59,
 "formats": {
-"image": 62,
-"video": 28,
-"carousel": 1
+"image": 59,
+"video": 37
 },
 "benefits": {
-"fertility/pregnancy": 59,
-"menopause": 30,
-"skin/hair": 29,
-"hormones/PMS": 28,
-"energy": 7,
-"postnatal": 2,
+"fertility/pregnancy": 68,
+"hormones/PMS": 35,
+"menopause": 22,
+"skin/hair": 17,
+"postnatal": 6,
+"energy": 5,
 "gut": 1
 },
 "proof": {
-"expert/GP": 25,
-"UGC testimonial": 7,
-"study": 3,
-"founder": 1
+"study": 34,
+"expert/GP": 23,
+"UGC testimonial": 12
 },
 "offers": {
-"% off": 3,
-"subscription": 3,
-"bundle": 3
+"% off": 34,
+"subscription": 23,
+"bundle": 2
 },
 "match": {
-"PPN": 52,
-"Meno": 30,
-"Balance": 6,
-"Collagen": 2,
+"PPN": 63,
+"Meno": 22,
+"Balance": 7,
+"Collagen": 3,
 "Men's Prenatal": 1
 },
-"raw": 411,
-"english": 411,
-"scoped": 402,
+"raw": 1056,
+"english": 1056,
+"scoped": 959,
 "kept": 100,
 "drops": {
-"no overlap": 9,
-"over cap": 302
+"no overlap": 94,
+"not in range": 3,
+"over cap": 859
 },
-"summary": "91 cards (51 live), mostly image (68%), led by fertility/pregnancy (65%) and menopause (33%). 27 have run 60+ days (median 51 days live) and 33 launched in the last 30 days; top proof is expert/GP (27%), top offer % off (3%).",
+"summary": "96 cards (0 live), mostly image (61%), led by fertility/pregnancy (71%) and hormones/PMS (36%). 43 have run 60+ days (median 59 days live) and 43 launched in the last 30 days; top proof is study (35%), top offer % off (35%).",
 "pending": false
 },
 {
@@ -2442,62 +2656,61 @@
 "site": "novomins.com",
 "market": "IE",
 "tier": null,
-"cards": 94,
+"cards": 96,
 "ads": 100,
-"live": 48,
-"proven": 3,
-"new30": 34,
-"medianDays": 16,
+"live": 28,
+"proven": 4,
+"new30": 43,
+"medianDays": 27,
 "formats": {
-"video": 32,
-"image": 61,
-"carousel": 1
+"image": 56,
+"video": 38,
+"carousel": 2
 },
 "benefits": {
-"skin/hair": 26,
-"sleep/stress": 26,
-"performance": 16,
-"hormones/PMS": 16,
-"menopause": 15,
-"energy": 13,
-"fertility/pregnancy": 9,
-"gut": 3
+"sleep/stress": 33,
+"skin/hair": 25,
+"performance": 17,
+"energy": 16,
+"hormones/PMS": 14,
+"menopause": 11,
+"gut": 2
 },
 "proof": {
-"UGC testimonial": 12,
-"study": 7,
+"UGC testimonial": 15,
+"study": 13,
 "before-after": 5,
-"expert/GP": 3
+"expert/GP": 1
 },
 "offers": {
-"% off": 20,
-"bundle": 19,
-"free shipping": 1,
+"bundle": 47,
+"% off": 26,
+"gift": 4,
+"free shipping": 2,
 "subscription": 1
 },
 "match": {
-"Zen": 26,
-"Balance": 22,
-"Collagen": 22,
-"Meno": 14,
-"PPN": 8,
-"Creatine": 2
+"Zen": 38,
+"Collagen": 23,
+"Balance": 21,
+"Meno": 11,
+"Creatine": 3
 },
-"raw": 771,
-"english": 673,
-"scoped": 148,
+"raw": 1473,
+"english": 1276,
+"scoped": 315,
 "kept": 100,
 "drops": {
-"kids": 173,
-"not in range": 244,
-"no overlap": 22,
-"weight-loss": 14,
-"gut-only": 68,
-"not English": 98,
-"men-only": 4,
-"over cap": 48
+"kids": 285,
+"not in range": 416,
+"no overlap": 128,
+"weight-loss": 28,
+"gut-only": 98,
+"not English": 197,
+"men-only": 6,
+"over cap": 215
 },
-"summary": "94 cards (48 live), mostly image (65%), led by skin/hair (28%) and sleep/stress (28%). 3 have run 60+ days (median 16 days live) and 34 launched in the last 30 days; top proof is UGC testimonial (13%), top offer % off (21%).",
+"summary": "96 cards (28 live), mostly image (58%), led by sleep/stress (34%) and skin/hair (26%). 4 have run 60+ days (median 27 days live) and 43 launched in the last 30 days; top proof is UGC testimonial (16%), top offer bundle (49%).",
 "pending": false
 },
 {
@@ -2506,57 +2719,100 @@
 "site": "opositiv.com",
 "market": "NA",
 "tier": null,
-"cards": 77,
+"cards": 86,
 "ads": 100,
-"live": 18,
-"proven": 29,
-"new30": 5,
-"medianDays": 42,
+"live": 44,
+"proven": 39,
+"new30": 33,
+"medianDays": 58,
 "formats": {
-"video": 23,
-"image": 54
+"image": 60,
+"video": 26
 },
 "benefits": {
-"performance": 21,
-"gut": 20,
-"sleep/stress": 19,
-"skin/hair": 19,
-"hormones/PMS": 19,
-"menopause": 18,
-"energy": 9,
-"postnatal": 3,
-"PCOS": 1
+"hormones/PMS": 28,
+"menopause": 28,
+"performance": 24,
+"skin/hair": 20,
+"sleep/stress": 18,
+"gut": 18,
+"energy": 14,
+"PCOS": 3,
+"fertility/pregnancy": 1,
+"postnatal": 1
 },
 "proof": {
-"study": 50,
-"reviews": 19,
-"expert/GP": 17,
-"UGC testimonial": 12,
-"before-after": 7
+"study": 59,
+"reviews": 24,
+"expert/GP": 21,
+"UGC testimonial": 11,
+"before-after": 4
 },
 "offers": {
-"subscription": 21,
-"% off": 17,
-"bundle": 7
+"% off": 27,
+"subscription": 9,
+"bundle": 9,
+"free shipping": 2
 },
 "match": {
-"Creatine": 21,
-"Balance": 20,
-"Meno": 18,
-"Collagen": 15,
-"PPN": 3
+"Meno": 28,
+"Creatine": 24,
+"Balance": 16,
+"Collagen": 11,
+"Zen": 5,
+"Men's Prenatal": 1,
+"PPN": 1
 },
-"raw": 623,
-"english": 619,
-"scoped": 225,
+"raw": 1369,
+"english": 1361,
+"scoped": 508,
 "kept": 100,
 "drops": {
-"weight-loss": 100,
-"no overlap": 294,
-"not English": 4,
-"over cap": 125
+"weight-loss": 129,
+"no overlap": 724,
+"not English": 8,
+"over cap": 408
 },
-"summary": "77 cards (18 live), mostly image (70%), led by performance (27%) and gut (26%). 29 have run 60+ days (median 42 days live) and 5 launched in the last 30 days; top proof is study (65%), top offer subscription (27%).",
+"summary": "86 cards (44 live), mostly image (70%), led by hormones/PMS (33%) and menopause (33%). 39 have run 60+ days (median 58 days live) and 33 launched in the last 30 days; top proof is study (69%), top offer % off (31%).",
+"pending": false
+},
+{
+"brand": "Obvi Health",
+"slug": "obvi-health",
+"site": "myobvi.com",
+"market": "NA",
+"tier": "wide",
+"cards": 12,
+"ads": 12,
+"live": 0,
+"proven": 0,
+"new30": 0,
+"medianDays": 3,
+"formats": {
+"video": 12
+},
+"benefits": {
+"skin/hair": 12,
+"energy": 5,
+"menopause": 1
+},
+"proof": {
+"UGC testimonial": 3
+},
+"offers": {},
+"match": {
+"Collagen": 8,
+"Balance": 4
+},
+"raw": 134,
+"english": 134,
+"scoped": 12,
+"kept": 12,
+"drops": {
+"weight-loss": 121,
+"advertorial": 1
+},
+"summary": "12 cards (0 live), mostly video (100%), led by skin/hair (100%) and energy (42%). 0 have run 60+ days (median 3 days live) and 0 launched in the last 30 days; top proof is UGC testimonial (25%), with no offer in most ads.",
 "pending": false
 },
 {
@@ -2565,36 +2821,41 @@
 "site": "magnesiumstore.com",
 "market": "IE",
 "tier": "wide",
-"cards": 22,
-"ads": 23,
-"live": 15,
-"proven": 4,
-"new30": 4,
-"medianDays": 47,
+"cards": 99,
+"ads": 100,
+"live": 35,
+"proven": 34,
+"new30": 8,
+"medianDays": 35,
 "formats": {
-"image": 11,
-"video": 11
+"video": 69,
+"image": 30
 },
 "benefits": {
-"sleep/stress": 22,
-"energy": 10,
-"gut": 3
+"sleep/stress": 98,
+"energy": 59,
+"gut": 21,
+"performance": 2
 },
 "proof": {
-"study": 7
+"study": 40,
+"reviews": 10,
+"UGC testimonial": 9,
+"founder": 7
 },
 "offers": {},
 "match": {
-"Zen": 22
+"Zen": 99
 },
-"raw": 24,
-"english": 23,
-"scoped": 23,
-"kept": 23,
+"raw": 133,
+"english": 132,
+"scoped": 132,
+"kept": 100,
 "drops": {
-"not English": 1
+"not English": 1,
+"over cap": 32
 },
-"summary": "22 cards (15 live), mostly image (50%), led by sleep/stress (100%) and energy (45%). 4 have run 60+ days (median 47 days live) and 4 launched in the last 30 days; top proof is study (32%), with no offer in most ads.",
+"summary": "99 cards (35 live), mostly video (70%), led by sleep/stress (99%) and energy (60%). 34 have run 60+ days (median 35 days live) and 8 launched in the last 30 days; top proof is study (40%), with no offer in most ads.",
 "pending": false
 },
 {
@@ -2603,45 +2864,52 @@
 "site": "pendulumlife.com",
 "market": "NA",
 "tier": "wide",
-"cards": 24,
-"ads": 24,
-"live": 24,
-"proven": 0,
-"new30": 24,
-"medianDays": 8,
+"cards": 66,
+"ads": 68,
+"live": 64,
+"proven": 15,
+"new30": 25,
+"medianDays": 35,
 "formats": {
-"image": 13,
-"video": 11
+"video": 29,
+"image": 37
 },
 "benefits": {
-"menopause": 17,
-"gut": 15,
-"energy": 7,
-"sleep/stress": 4,
-"hormones/PMS": 2
+"gut": 43,
+"menopause": 41,
+"energy": 22,
+"sleep/stress": 10,
+"hormones/PMS": 5,
+"skin/hair": 2,
+"fertility/pregnancy": 1
 },
 "proof": {
-"study": 6,
-"expert/GP": 5,
-"UGC testimonial": 2,
-"reviews": 2
+"expert/GP": 15,
+"study": 9,
+"UGC testimonial": 3,
+"reviews": 2,
+"before-after": 1
 },
-"offers": {},
+"offers": {
+"% off": 2
+},
 "match": {
-"Meno": 17,
-"Balance": 7
+"Meno": 41,
+"Balance": 22,
+"Collagen": 2,
+"PPN": 1
 },
-"raw": 91,
-"english": 87,
-"scoped": 24,
-"kept": 24,
+"raw": 384,
+"english": 375,
+"scoped": 68,
+"kept": 68,
 "drops": {
-"weight-loss": 26,
+"weight-loss": 103,
 "gut-only": 1,
-"no overlap": 36,
-"not English": 4
+"no overlap": 203,
+"not English": 9
 },
-"summary": "24 cards (24 live), mostly image (54%), led by menopause (71%) and gut (62%). 0 have run 60+ days (median 8 days live) and 24 launched in the last 30 days; top proof is study (25%), with no offer in most ads.",
+"summary": "66 cards (64 live), mostly image (56%), led by gut (65%) and menopause (62%). 15 have run 60+ days (median 35 days live) and 25 launched in the last 30 days; top proof is expert/GP (23%), top offer % off (3%).",
 "pending": false
 },
 {
@@ -2650,56 +2918,55 @@
 "site": "perelelhealth.com",
 "market": "NA",
 "tier": null,
-"cards": 93,
+"cards": 94,
 "ads": 100,
-"live": 87,
-"proven": 36,
-"new30": 40,
-"medianDays": 55,
+"live": 82,
+"proven": 53,
+"new30": 38,
+"medianDays": 167,
 "formats": {
-"video": 24,
-"image": 69
+"video": 19,
+"image": 74,
+"carousel": 1
 },
 "benefits": {
-"fertility/pregnancy": 78,
-"hormones/PMS": 11,
-"postnatal": 11,
-"skin/hair": 10,
-"PCOS": 7,
-"menopause": 7,
-"gut": 7,
-"performance": 6
+"fertility/pregnancy": 79,
+"hormones/PMS": 14,
+"postnatal": 12,
+"skin/hair": 12,
+"PCOS": 11,
+"menopause": 6,
+"gut": 6,
+"performance": 4
 },
 "proof": {
-"study": 49,
-"expert/GP": 44,
-"UGC testimonial": 21,
-"before-after": 2,
+"study": 60,
+"expert/GP": 56,
+"UGC testimonial": 16,
 "founder": 1,
-"press": 1
+"reviews": 1
 },
 "offers": {
-"bundle": 10,
-"% off": 1
+"bundle": 12,
+"% off": 12
 },
 "match": {
-"PPN": 68,
-"Collagen": 7,
-"Balance": 6,
+"PPN": 72,
+"Inositol": 7,
 "Meno": 6,
-"Creatine": 4,
-"Inositol": 2
+"Collagen": 6,
+"Balance": 3
 },
-"raw": 459,
-"english": 459,
-"scoped": 387,
+"raw": 1014,
+"english": 1014,
+"scoped": 798,
 "kept": 100,
 "drops": {
-"no overlap": 42,
-"advertorial": 30,
-"over cap": 287
+"no overlap": 95,
+"advertorial": 121,
+"over cap": 698
 },
-"summary": "93 cards (87 live), mostly image (74%), led by fertility/pregnancy (84%) and hormones/PMS (12%). 36 have run 60+ days (median 55 days live) and 40 launched in the last 30 days; top proof is study (53%), top offer bundle (11%).",
+"summary": "94 cards (82 live), mostly image (79%), led by fertility/pregnancy (84%) and hormones/PMS (15%). 53 have run 60+ days (median 167 days live) and 38 launched in the last 30 days; top proof is study (64%), top offer bundle (13%).",
 "pending": false
 },
 {
@@ -2708,46 +2975,48 @@
 "site": "primalqueen.com",
 "market": "NA",
 "tier": "wide",
-"cards": 30,
-"ads": 30,
-"live": 26,
-"proven": 7,
-"new30": 18,
-"medianDays": 24,
+"cards": 97,
+"ads": 100,
+"live": 93,
+"proven": 75,
+"new30": 1,
+"medianDays": 413,
 "formats": {
-"image": 16,
-"video": 14
+"video": 71,
+"image": 26
 },
 "benefits": {
-"energy": 25,
-"sleep/stress": 15,
-"hormones/PMS": 7,
-"gut": 6,
-"performance": 4,
+"energy": 92,
+"hormones/PMS": 69,
+"gut": 62,
+"sleep/stress": 19,
+"performance": 5,
 "skin/hair": 4,
 "menopause": 1
 },
 "proof": {
-"UGC testimonial": 11,
-"study": 10,
-"before-after": 7,
+"before-after": 31,
+"UGC testimonial": 28,
+"study": 14,
 "reviews": 1
 },
 "offers": {},
 "match": {
-"Balance": 24,
+"Balance": 91,
 "Collagen": 4,
 "Meno": 1,
 "Zen": 1
 },
-"raw": 100,
-"english": 100,
-"scoped": 30,
-"kept": 30,
+"raw": 445,
+"english": 445,
+"scoped": 125,
+"kept": 100,
 "drops": {
-"no overlap": 70
+"no overlap": 319,
+"weight-loss": 1,
+"over cap": 25
 },
-"summary": "30 cards (26 live), mostly image (53%), led by energy (83%) and sleep/stress (50%). 7 have run 60+ days (median 24 days live) and 18 launched in the last 30 days; top proof is UGC testimonial (37%), with no offer in most ads.",
+"summary": "97 cards (93 live), mostly video (73%), led by energy (95%) and hormones/PMS (71%). 75 have run 60+ days (median 413 days live) and 1 launched in the last 30 days; top proof is before-after (32%), with no offer in most ads.",
 "pending": false
 },
 {
@@ -2756,44 +3025,50 @@
 "site": "reviveactive.com",
 "market": "IE",
 "tier": null,
-"cards": 50,
-"ads": 54,
-"live": 31,
-"proven": 18,
-"new30": 7,
-"medianDays": 42,
+"cards": 92,
+"ads": 100,
+"live": 18,
+"proven": 23,
+"new30": 2,
+"medianDays": 24,
 "formats": {
-"image": 35,
-"carousel": 3,
-"video": 12
+"video": 24,
+"image": 62,
+"carousel": 6
 },
 "benefits": {
-"energy": 32,
-"sleep/stress": 10,
-"skin/hair": 5,
-"menopause": 3
+"energy": 59,
+"sleep/stress": 20,
+"skin/hair": 11,
+"menopause": 6,
+"performance": 3,
+"gut": 1,
+"hormones/PMS": 1
 },
 "proof": {
-"expert/GP": 8,
-"study": 7
+"study": 25,
+"expert/GP": 10
 },
-"offers": {},
+"offers": {
+"bundle": 8
+},
 "match": {
-"Balance": 30,
-"Zen": 12,
-"Collagen": 5,
-"Meno": 3
+"Balance": 53,
+"Zen": 22,
+"Collagen": 11,
+"Meno": 6
 },
-"raw": 66,
-"english": 66,
-"scoped": 54,
-"kept": 54,
+"raw": 232,
+"english": 232,
+"scoped": 155,
+"kept": 100,
 "drops": {
 "kids": 6,
-"not in range": 5,
-"no overlap": 1
+"not in range": 15,
+"no overlap": 56,
+"over cap": 55
 },
-"summary": "50 cards (31 live), mostly image (70%), led by energy (64%) and sleep/stress (20%). 18 have run 60+ days (median 42 days live) and 7 launched in the last 30 days; top proof is expert/GP (16%), with no offer in most ads.",
+"summary": "92 cards (18 live), mostly image (67%), led by energy (64%) and sleep/stress (22%). 23 have run 60+ days (median 24 days live) and 2 launched in the last 30 days; top proof is study (27%), top offer bundle (9%).",
 "pending": false
 },
 {
@@ -2802,45 +3077,47 @@
 "site": "revivecollagen.com",
 "market": "UK",
 "tier": "wide",
-"cards": 55,
-"ads": 57,
-"live": 44,
+"cards": 99,
+"ads": 100,
+"live": 15,
 "proven": 0,
-"new30": 44,
-"medianDays": 15,
+"new30": 55,
+"medianDays": 9,
 "formats": {
-"image": 17,
-"video": 38
+"video": 68,
+"image": 31
 },
 "benefits": {
-"skin/hair": 55,
-"sleep/stress": 13,
-"energy": 9,
-"menopause": 7
+"skin/hair": 99,
+"energy": 12,
+"menopause": 11,
+"sleep/stress": 9
 },
 "proof": {
-"study": 37,
+"study": 67,
 "press": 14,
-"reviews": 10,
+"reviews": 13,
 "UGC testimonial": 1
 },
 "offers": {
-"% off": 32,
-"subscription": 32
+"% off": 73,
+"subscription": 63
 },
 "match": {
-"Collagen": 48,
-"Meno": 5,
+"Collagen": 88,
+"Meno": 9,
 "Zen": 2
 },
-"raw": 59,
-"english": 57,
-"scoped": 57,
-"kept": 57,
+"raw": 202,
+"english": 200,
+"scoped": 199,
+"kept": 100,
 "drops": {
-"not English": 2
+"not English": 2,
+"no overlap": 1,
+"over cap": 99
 },
-"summary": "55 cards (44 live), mostly video (69%), led by skin/hair (100%) and sleep/stress (24%). 0 have run 60+ days (median 15 days live) and 44 launched in the last 30 days; top proof is study (67%), top offer % off (58%).",
+"summary": "99 cards (15 live), mostly video (69%), led by skin/hair (100%) and energy (12%). 0 have run 60+ days (median 9 days live) and 55 launched in the last 30 days; top proof is study (68%), top offer % off (74%).",
 "pending": false
 },
 {
@@ -2849,47 +3126,52 @@
 "site": "rhealsuperfoods.com",
 "market": "NA",
 "tier": "wide",
-"cards": 83,
-"ads": 88,
-"live": 81,
-"proven": 2,
-"new30": 75,
-"medianDays": 13,
+"cards": 99,
+"ads": 100,
+"live": 95,
+"proven": 26,
+"new30": 44,
+"medianDays": 50,
 "formats": {
-"video": 29,
-"image": 54
+"video": 59,
+"image": 40
 },
 "benefits": {
-"hormones/PMS": 51,
-"menopause": 46,
-"skin/hair": 30,
-"energy": 25,
-"sleep/stress": 23
+"hormones/PMS": 60,
+"energy": 46,
+"sleep/stress": 42,
+"skin/hair": 34,
+"menopause": 33,
+"gut": 1
 },
 "proof": {
-"study": 45,
-"UGC testimonial": 8
+"study": 53,
+"UGC testimonial": 15,
+"founder": 3,
+"before-after": 2
 },
 "offers": {
-"bundle": 15,
-"gift": 12
+"bundle": 9,
+"gift": 8,
+"subscription": 4,
+"% off": 2
 },
 "match": {
-"Balance": 42,
-"Meno": 25,
-"Collagen": 15,
-"Zen": 1
+"Balance": 51,
+"Collagen": 29,
+"Meno": 19
 },
-"raw": 100,
-"english": 100,
-"scoped": 88,
-"kept": 88,
+"raw": 343,
+"english": 343,
+"scoped": 295,
+"kept": 100,
 "drops": {
-"gut-only": 3,
-"advertorial": 8,
-"no overlap": 1
+"gut-only": 5,
+"advertorial": 41,
+"no overlap": 2,
+"over cap": 195
 },
-"summary": "83 cards (81 live), mostly image (65%), led by hormones/PMS (61%) and menopause (55%). 2 have run 60+ days (median 13 days live) and 75 launched in the last 30 days; top proof is study (54%), top offer bundle (18%).",
+"summary": "99 cards (95 live), mostly video (60%), led by hormones/PMS (61%) and energy (46%). 26 have run 60+ days (median 50 days live) and 44 launched in the last 30 days; top proof is study (54%), top offer bundle (9%).",
 "pending": false
 },
 {
@@ -2898,58 +3180,100 @@
 "site": "ritual.com",
 "market": "NA",
 "tier": null,
-"cards": 95,
+"cards": 91,
 "ads": 100,
-"live": 54,
-"proven": 9,
-"new30": 37,
+"live": 38,
+"proven": 19,
+"new30": 36,
 "medianDays": 15,
 "formats": {
-"video": 30,
-"image": 65
+"video": 33,
+"image": 58
 },
 "benefits": {
-"fertility/pregnancy": 42,
-"menopause": 27,
-"sleep/stress": 18,
-"hormones/PMS": 16,
-"skin/hair": 13,
-"postnatal": 12,
-"gut": 8,
-"performance": 4
+"fertility/pregnancy": 41,
+"menopause": 20,
+"postnatal": 16,
+"skin/hair": 14,
+"sleep/stress": 11,
+"hormones/PMS": 8,
+"performance": 6,
+"gut": 6,
+"energy": 1
 },
 "proof": {
-"study": 41,
-"UGC testimonial": 14,
-"expert/GP": 2,
-"founder": 1
+"study": 50,
+"UGC testimonial": 17,
+"before-after": 1,
+"expert/GP": 1
 },
 "offers": {
-"% off": 30,
-"gift": 12,
-"bundle": 10,
+"% off": 34,
+"bundle": 8,
+"gift": 8,
 "subscription": 1
 },
 "match": {
-"PPN": 46,
-"Meno": 26,
-"Zen": 11,
-"Collagen": 11,
+"PPN": 50,
+"Meno": 18,
+"Collagen": 12,
+"Zen": 7,
+"Creatine": 3,
 "Balance": 1
 },
-"raw": 633,
-"english": 633,
-"scoped": 365,
+"raw": 1192,
+"english": 1192,
+"scoped": 673,
 "kept": 100,
 "drops": {
-"no overlap": 190,
+"no overlap": 375,
 "advertorial": 14,
-"gut-only": 35,
-"men-only": 12,
-"weight-loss": 17,
-"over cap": 265
+"gut-only": 73,
+"men-only": 20,
+"weight-loss": 37,
+"over cap": 573
 },
-"summary": "95 cards (54 live), mostly image (68%), led by fertility/pregnancy (44%) and menopause (28%). 9 have run 60+ days (median 15 days live) and 37 launched in the last 30 days; top proof is study (43%), top offer % off (32%).",
+"summary": "91 cards (38 live), mostly image (64%), led by fertility/pregnancy (45%) and menopause (22%). 19 have run 60+ days (median 15 days live) and 36 launched in the last 30 days; top proof is study (55%), top offer % off (37%).",
+"pending": false
+},
+{
+"brand": "Seed",
+"slug": "seed",
+"site": "seed.com",
+"market": "NA",
+"tier": "heavy",
+"cards": 8,
+"ads": 8,
+"live": 8,
+"proven": 0,
+"new30": 8,
+"medianDays": 13,
+"formats": {
+"image": 2,
+"video": 6
+},
+"benefits": {
+"gut": 8,
+"sleep/stress": 8
+},
+"proof": {
+"study": 8
+},
+"offers": {
+"% off": 8
+},
+"match": {
+"Zen": 8
+},
+"raw": 193,
+"english": 193,
+"scoped": 8,
+"kept": 8,
+"drops": {
+"no overlap": 143,
+"weight-loss": 42
+},
+"summary": "8 cards (8 live), mostly video (75%), led by gut (100%) and sleep/stress (100%). 0 have run 60+ days (median 13 days live) and 8 launched in the last 30 days; top proof is study (100%), top offer % off (100%).",
 "pending": false
 },
 {
@@ -2958,51 +3282,55 @@
 "site": "semainehealth.com",
 "market": "NA",
 "tier": null,
-"cards": 99,
+"cards": 96,
 "ads": 100,
-"live": 85,
-"proven": 13,
-"new30": 73,
-"medianDays": 21,
+"live": 79,
+"proven": 51,
+"new30": 43,
+"medianDays": 68,
 "formats": {
-"video": 44,
-"image": 55
+"image": 37,
+"video": 59
 },
 "benefits": {
-"hormones/PMS": 87,
-"skin/hair": 51,
-"energy": 34,
-"sleep/stress": 29,
-"menopause": 24,
-"PCOS": 10
+"sleep/stress": 51,
+"menopause": 40,
+"hormones/PMS": 37,
+"gut": 32,
+"skin/hair": 9,
+"energy": 5,
+"PCOS": 2,
+"performance": 2
 },
 "proof": {
-"founder": 63,
-"study": 22,
-"UGC testimonial": 10,
-"before-after": 6,
-"reviews": 6,
-"expert/GP": 1
+"UGC testimonial": 21,
+"founder": 16,
+"study": 6,
+"reviews": 2,
+"expert/GP": 2,
+"before-after": 1
 },
 "offers": {
-"bundle": 1
+"% off": 3
 },
 "match": {
-"Balance": 78,
-"Meno": 12,
-"Zen": 9
+"Zen": 50,
+"Balance": 31,
+"Meno": 15
 },
-"raw": 507,
-"english": 507,
-"scoped": 196,
+"raw": 1045,
+"english": 1045,
+"scoped": 432,
 "kept": 100,
 "drops": {
-"no overlap": 101,
-"advertorial": 203,
-"weight-loss": 7,
-"over cap": 96
+"no overlap": 279,
+"advertorial": 291,
+"weight-loss": 27,
+"men-only": 6,
+"gut-only": 10,
+"over cap": 332
 },
-"summary": "99 cards (85 live), mostly image (56%), led by hormones/PMS (88%) and skin/hair (52%). 13 have run 60+ days (median 21 days live) and 73 launched in the last 30 days; top proof is founder (64%), top offer bundle (1%).",
+"summary": "96 cards (79 live), mostly video (61%), led by sleep/stress (53%) and menopause (42%). 51 have run 60+ days (median 68 days live) and 43 launched in the last 30 days; top proof is UGC testimonial (22%), top offer % off (3%).",
 "pending": false
 },
 {
@@ -3011,53 +3339,53 @@
 "site": "sisterlylab.com",
 "market": "IE",
 "tier": null,
-"cards": 99,
+"cards": 100,
 "ads": 100,
-"live": 62,
-"proven": 25,
-"new30": 33,
-"medianDays": 35,
+"live": 35,
+"proven": 55,
+"new30": 44,
+"medianDays": 64,
 "formats": {
-"image": 46,
-"video": 53
+"video": 41,
+"image": 59
 },
 "benefits": {
-"energy": 63,
-"hormones/PMS": 50,
-"skin/hair": 22,
-"sleep/stress": 21,
-"menopause": 12,
-"performance": 1,
-"fertility/pregnancy": 1
+"energy": 69,
+"hormones/PMS": 54,
+"sleep/stress": 17,
+"skin/hair": 14,
+"performance": 2,
+"menopause": 1
 },
 "proof": {
-"study": 17,
-"reviews": 13,
-"expert/GP": 12,
-"press": 7,
-"UGC testimonial": 3,
+"press": 23,
+"expert/GP": 16,
+"reviews": 11,
+"study": 9,
 "founder": 3,
-"before-after": 1
+"UGC testimonial": 1
 },
 "offers": {
-"% off": 16,
-"subscription": 8,
-"bundle": 4
+"% off": 22,
+"subscription": 18,
+"bundle": 3,
+"free shipping": 1
 },
 "match": {
-"Balance": 87,
-"Meno": 11,
-"Collagen": 1
+"Balance": 99,
+"Meno": 1
 },
-"raw": 162,
-"english": 162,
-"scoped": 160,
+"raw": 422,
+"english": 422,
+"scoped": 394,
 "kept": 100,
 "drops": {
-"no overlap": 2,
-"over cap": 60
+"no overlap": 16,
+"advertorial": 8,
+"men-only": 4,
+"over cap": 294
 },
-"summary": "99 cards (62 live), mostly video (54%), led by energy (64%) and hormones/PMS (51%). 25 have run 60+ days (median 35 days live) and 33 launched in the last 30 days; top proof is study (17%), top offer % off (16%).",
+"summary": "100 cards (35 live), mostly image (59%), led by energy (69%) and hormones/PMS (54%). 55 have run 60+ days (median 64 days live) and 44 launched in the last 30 days; top proof is press (23%), top offer % off (22%).",
 "pending": false
 },
 {
@@ -3066,85 +3394,96 @@
 "site": "spacegoods.com",
 "market": "UK",
 "tier": "wide",
-"cards": 53,
-"ads": 53,
-"live": 31,
-"proven": 21,
-"new30": 9,
-"medianDays": 24,
+"cards": 100,
+"ads": 100,
+"live": 78,
+"proven": 48,
+"new30": 36,
+"medianDays": 32,
 "formats": {
-"video": 26,
-"image": 27
+"video": 45,
+"image": 55
 },
 "benefits": {
-"sleep/stress": 52,
-"energy": 15,
-"gut": 8,
-"hormones/PMS": 8
+"energy": 76,
+"sleep/stress": 37,
+"performance": 28,
+"gut": 19,
+"hormones/PMS": 19,
+"skin/hair": 15
 },
 "proof": {
-"UGC testimonial": 14,
-"before-after": 4,
-"study": 1
+"UGC testimonial": 32,
+"study": 14,
+"before-after": 3
 },
 "offers": {
-"bundle": 53,
-"% off": 1,
+"bundle": 100,
+"% off": 4,
 "free shipping": 1
 },
 "match": {
-"Zen": 44,
-"Balance": 9
+"Balance": 57,
+"Zen": 30,
+"Collagen": 13
 },
-"raw": 56,
-"english": 56,
-"scoped": 53,
-"kept": 53,
+"raw": 353,
+"english": 345,
+"scoped": 324,
+"kept": 100,
 "drops": {
-"no overlap": 3
+"no overlap": 21,
+"not English": 8,
+"over cap": 224
 },
-"summary": "53 cards (31 live), mostly image (51%), led by sleep/stress (98%) and energy (28%). 21 have run 60+ days (median 24 days live) and 9 launched in the last 30 days; top proof is UGC testimonial (26%), top offer bundle (100%).",
+"summary": "100 cards (78 live), mostly image (55%), led by energy (76%) and sleep/stress (37%). 48 have run 60+ days (median 32 days live) and 36 launched in the last 30 days; top proof is UGC testimonial (32%), top offer bundle (100%).",
 "pending": false
 },
 {
 "brand": "Sunna Supplements",
 "slug": "sunna-supplements",
-"site": "us.sunnasupplements.com",
+"site": "sunnasupplements.com",
 "market": "NA",
 "tier": "wide",
-"cards": 55,
-"ads": 60,
-"live": 28,
-"proven": 7,
-"new30": 21,
-"medianDays": 5,
+"cards": 86,
+"ads": 100,
+"live": 42,
+"proven": 42,
+"new30": 42,
+"medianDays": 40,
 "formats": {
-"image": 34,
-"video": 21
+"image": 72,
+"video": 14
 },
 "benefits": {
-"skin/hair": 55,
-"energy": 13
+"skin/hair": 84,
+"energy": 38,
+"performance": 2,
+"sleep/stress": 2
 },
 "proof": {
-"reviews": 55,
-"study": 20
+"reviews": 41,
+"study": 37
 },
 "offers": {
-"gift": 55,
-"% off": 20
+"gift": 59,
+"% off": 53,
+"bundle": 17,
+"subscription": 3
 },
 "match": {
-"Collagen": 55
+"Collagen": 84,
+"Creatine": 2
 },
-"raw": 64,
-"english": 64,
-"scoped": 60,
-"kept": 60,
+"raw": 293,
+"english": 293,
+"scoped": 280,
+"kept": 100,
 "drops": {
-"advertorial": 4
+"advertorial": 13,
+"over cap": 180
 },
-"summary": "55 cards (28 live), mostly image (62%), led by skin/hair (100%) and energy (24%). 7 have run 60+ days (median 5 days live) and 21 launched in the last 30 days; top proof is reviews (100%), top offer gift (100%).",
+"summary": "86 cards (42 live), mostly image (84%), led by skin/hair (98%) and energy (44%). 42 have run 60+ days (median 40 days live) and 42 launched in the last 30 days; top proof is reviews (48%), top offer gift (69%).",
 "pending": false
 },
 {
@@ -3153,46 +3492,54 @@
 "site": "thecollagen.co",
 "market": "NA",
 "tier": "wide",
-"cards": 64,
-"ads": 67,
-"live": 63,
-"proven": 4,
-"new30": 58,
-"medianDays": 8,
+"cards": 93,
+"ads": 100,
+"live": 55,
+"proven": 54,
+"new30": 38,
+"medianDays": 330,
 "formats": {
-"video": 29,
-"image": 35
+"image": 57,
+"video": 35,
+"carousel": 1
 },
 "benefits": {
-"skin/hair": 64,
-"gut": 18,
-"performance": 7,
+"skin/hair": 93,
+"sleep/stress": 29,
+"energy": 28,
+"gut": 14,
+"performance": 3,
+"menopause": 3,
+"hormones/PMS": 2,
 "postnatal": 1
 },
 "proof": {
-"study": 32,
-"UGC testimonial": 11,
-"expert/GP": 7,
-"reviews": 6,
-"before-after": 3,
-"press": 2
+"study": 37,
+"UGC testimonial": 13,
+"reviews": 9,
+"before-after": 4,
+"expert/GP": 1,
+"press": 1
 },
 "offers": {
 "% off": 32
 },
 "match": {
-"Collagen": 64
+"Collagen": 67,
+"Balance": 24,
+"Zen": 2
 },
-"raw": 100,
-"english": 100,
-"scoped": 67,
-"kept": 67,
+"raw": 434,
+"english": 434,
+"scoped": 238,
+"kept": 100,
 "drops": {
-"gut-only": 4,
-"weight-loss": 28,
-"no overlap": 1
+"gut-only": 39,
+"weight-loss": 150,
+"no overlap": 7,
+"over cap": 138
 },
-"summary": "64 cards (63 live), mostly image (55%), led by skin/hair (100%) and gut (28%). 4 have run 60+ days (median 8 days live) and 58 launched in the last 30 days; top proof is study (50%), top offer % off (50%).",
+"summary": "93 cards (55 live), mostly image (61%), led by skin/hair (100%) and sleep/stress (31%). 54 have run 60+ days (median 330 days live) and 38 launched in the last 30 days; top proof is study (40%), top offer % off (34%).",
 "pending": false
 },
 {
@@ -3201,50 +3548,52 @@
 "site": "thegutco.com.au",
 "market": "AU",
 "tier": "wide",
-"cards": 43,
-"ads": 44,
-"live": 19,
-"proven": 6,
-"new30": 16,
-"medianDays": 20,
+"cards": 86,
+"ads": 87,
+"live": 11,
+"proven": 8,
+"new30": 18,
+"medianDays": 16,
 "formats": {
-"video": 35,
-"image": 8
+"video": 67,
+"image": 18,
+"carousel": 1
 },
 "benefits": {
-"skin/hair": 38,
-"gut": 32,
-"energy": 10,
-"performance": 9,
-"sleep/stress": 8,
+"skin/hair": 72,
+"gut": 68,
+"energy": 23,
+"performance": 16,
+"sleep/stress": 14,
 "hormones/PMS": 1
 },
 "proof": {
-"study": 9,
-"founder": 7,
-"expert/GP": 5,
+"study": 27,
+"founder": 10,
+"expert/GP": 6,
 "press": 1
 },
 "offers": {
-"bundle": 7,
-"% off": 1
+"% off": 16,
+"bundle": 14,
+"gift": 2
 },
 "match": {
-"Collagen": 37,
-"Zen": 5,
-"Balance": 1
+"Collagen": 66,
+"Zen": 11,
+"Balance": 9
 },
-"raw": 70,
-"english": 70,
-"scoped": 44,
-"kept": 44,
+"raw": 133,
+"english": 133,
+"scoped": 87,
+"kept": 87,
 "drops": {
-"gut-only": 4,
-"weight-loss": 6,
-"no overlap": 15,
+"gut-only": 8,
+"weight-loss": 13,
+"no overlap": 24,
 "advertorial": 1
 },
-"summary": "43 cards (19 live), mostly video (81%), led by skin/hair (88%) and gut (74%). 6 have run 60+ days (median 20 days live) and 16 launched in the last 30 days; top proof is study (21%), top offer bundle (16%).",
+"summary": "86 cards (11 live), mostly video (78%), led by skin/hair (84%) and gut (79%). 8 have run 60+ days (median 16 days live) and 18 launched in the last 30 days; top proof is study (31%), top offer % off (19%).",
 "pending": false
 },
 {
@@ -3253,57 +3602,59 @@
 "site": "thorne.com",
 "market": "NA",
 "tier": null,
-"cards": 94,
+"cards": 98,
 "ads": 100,
-"live": 57,
-"proven": 7,
-"new30": 33,
-"medianDays": 25,
+"live": 39,
+"proven": 11,
+"new30": 40,
+"medianDays": 21,
 "formats": {
-"image": 77,
-"video": 14,
-"carousel": 3
+"image": 60,
+"video": 36,
+"carousel": 2
 },
 "benefits": {
-"sleep/stress": 47,
-"performance": 33,
-"energy": 16,
-"skin/hair": 5,
-"hormones/PMS": 2,
-"fertility/pregnancy": 2,
-"menopause": 2,
-"gut": 1
+"performance": 43,
+"sleep/stress": 36,
+"energy": 19,
+"hormones/PMS": 12,
+"menopause": 8,
+"skin/hair": 6,
+"gut": 3,
+"fertility/pregnancy": 2
 },
 "proof": {
-"study": 17,
-"UGC testimonial": 4,
-"expert/GP": 1
+"study": 20,
+"UGC testimonial": 12,
+"expert/GP": 7,
+"press": 3
 },
 "offers": {
-"subscription": 7,
-"% off": 3
+"% off": 4,
+"subscription": 4
 },
 "match": {
-"Zen": 46,
-"Creatine": 28,
-"Balance": 11,
-"Collagen": 5,
-"PPN": 2,
-"Meno": 2
+"Creatine": 39,
+"Zen": 27,
+"Balance": 16,
+"Meno": 8,
+"Collagen": 6,
+"PPN": 2
 },
-"raw": 500,
-"english": 500,
-"scoped": 191,
+"raw": 1122,
+"english": 1120,
+"scoped": 490,
 "kept": 100,
 "drops": {
-"not in range": 32,
-"no overlap": 243,
-"weight-loss": 22,
-"men-only": 6,
-"gut-only": 6,
-"over cap": 91
+"not in range": 65,
+"no overlap": 500,
+"weight-loss": 42,
+"men-only": 11,
+"gut-only": 12,
+"not English": 2,
+"over cap": 390
 },
-"summary": "94 cards (57 live), mostly image (82%), led by sleep/stress (50%) and performance (35%). 7 have run 60+ days (median 25 days live) and 33 launched in the last 30 days; top proof is study (18%), top offer subscription (7%).",
+"summary": "98 cards (39 live), mostly image (61%), led by performance (44%) and sleep/stress (37%). 11 have run 60+ days (median 21 days live) and 40 launched in the last 30 days; top proof is study (20%), top offer % off (4%).",
 "pending": false
 },
 {
@@ -3312,50 +3663,50 @@
 "site": "ausnz.vidaglow.com",
 "market": "UK",
 "tier": null,
-"cards": 98,
+"cards": 95,
 "ads": 100,
-"live": 52,
-"proven": 29,
-"new30": 7,
-"medianDays": 50,
+"live": 2,
+"proven": 37,
+"new30": 40,
+"medianDays": 55,
 "formats": {
-"image": 56,
-"video": 39,
-"carousel": 3
+"video": 43,
+"image": 52
 },
 "benefits": {
-"skin/hair": 98,
+"skin/hair": 94,
 "energy": 20,
-"sleep/stress": 5,
-"gut": 2,
-"performance": 1
+"menopause": 2,
+"sleep/stress": 1
 },
 "proof": {
-"study": 20,
-"press": 7,
-"UGC testimonial": 5,
-"reviews": 4,
-"before-after": 2
+"study": 39,
+"press": 10,
+"UGC testimonial": 9,
+"founder": 3,
+"reviews": 2
 },
 "offers": {
-"% off": 8,
-"gift": 6,
-"bundle": 3,
-"subscription": 3
+"% off": 30,
+"subscription": 7,
+"bundle": 6,
+"gift": 2
 },
 "match": {
-"Collagen": 98
+"Collagen": 92,
+"Meno": 2,
+"Zen": 1
 },
-"raw": 280,
-"english": 280,
-"scoped": 219,
+"raw": 968,
+"english": 968,
+"scoped": 761,
 "kept": 100,
 "drops": {
-"weight-loss": 9,
-"no overlap": 52,
-"over cap": 119
+"weight-loss": 34,
+"no overlap": 173,
+"over cap": 661
 },
-"summary": "98 cards (52 live), mostly image (57%), led by skin/hair (100%) and energy (20%). 29 have run 60+ days (median 50 days live) and 7 launched in the last 30 days; top proof is study (20%), top offer % off (8%).",
+"summary": "95 cards (2 live), mostly image (55%), led by skin/hair (99%) and energy (21%). 37 have run 60+ days (median 55 days live) and 40 launched in the last 30 days; top proof is study (41%), top offer % off (32%).",
 "pending": false
 },
 {
@@ -3364,49 +3715,49 @@
 "site": "vitabiotics.com",
 "market": "UK",
 "tier": null,
-"cards": 67,
-"ads": 67,
-"live": 22,
-"proven": 5,
-"new30": 7,
-"medianDays": 8,
+"cards": 99,
+"ads": 100,
+"live": 56,
+"proven": 55,
+"new30": 44,
+"medianDays": 495,
 "formats": {
-"image": 64,
-"video": 3
+"image": 83,
+"video": 16
 },
 "benefits": {
-"sleep/stress": 55,
-"skin/hair": 5,
-"energy": 4,
-"menopause": 3,
-"performance": 2,
-"hormones/PMS": 1
+"sleep/stress": 71,
+"skin/hair": 12,
+"menopause": 9,
+"energy": 7
 },
 "proof": {
-"UGC testimonial": 14,
-"before-after": 1
+"study": 44,
+"UGC testimonial": 27
 },
 "offers": {
-"bundle": 60,
-"% off": 1
+"bundle": 54,
+"% off": 44
 },
 "match": {
-"Zen": 55,
-"Collagen": 5,
-"Balance": 4,
-"Meno": 3
+"Zen": 72,
+"Collagen": 12,
+"Meno": 9,
+"Balance": 6
 },
-"raw": 239,
-"english": 195,
-"scoped": 67,
-"kept": 67,
+"raw": 1386,
+"english": 1333,
+"scoped": 234,
+"kept": 100,
 "drops": {
-"no overlap": 94,
-"not English": 44,
+"no overlap": 937,
+"not English": 53,
 "men-only": 10,
-"not in range": 24
+"not in range": 136,
+"kids": 16,
+"over cap": 134
 },
-"summary": "67 cards (22 live), mostly image (96%), led by sleep/stress (82%) and skin/hair (7%). 5 have run 60+ days (median 8 days live) and 7 launched in the last 30 days; top proof is UGC testimonial (21%), top offer bundle (90%).",
+"summary": "99 cards (56 live), mostly image (84%), led by sleep/stress (72%) and skin/hair (12%). 55 have run 60+ days (median 495 days live) and 44 launched in the last 30 days; top proof is study (44%), top offer bundle (55%).",
 "pending": false
 },
 {
@@ -3415,61 +3766,63 @@
 "site": "wildnutrition.com",
 "market": "UK",
 "tier": null,
-"cards": 98,
+"cards": 96,
 "ads": 100,
-"live": 23,
-"proven": 4,
-"new30": 21,
-"medianDays": 26,
+"live": 73,
+"proven": 43,
+"new30": 34,
+"medianDays": 50,
 "formats": {
-"video": 61,
-"image": 34,
-"carousel": 3
+"video": 43,
+"image": 51,
+"carousel": 2
 },
 "benefits": {
-"sleep/stress": 68,
-"skin/hair": 52,
-"fertility/pregnancy": 43,
-"postnatal": 40,
-"energy": 31,
-"menopause": 8,
-"hormones/PMS": 8,
-"performance": 7
+"fertility/pregnancy": 38,
+"sleep/stress": 28,
+"skin/hair": 27,
+"energy": 27,
+"postnatal": 17,
+"hormones/PMS": 17,
+"menopause": 13,
+"performance": 12,
+"gut": 8
 },
 "proof": {
-"study": 30,
-"UGC testimonial": 20,
-"press": 17,
-"expert/GP": 6
+"press": 38,
+"study": 26,
+"expert/GP": 12,
+"UGC testimonial": 9,
+"reviews": 1
 },
 "offers": {
-"% off": 60,
-"bundle": 3,
-"free shipping": 1,
+"% off": 54,
+"bundle": 7,
 "subscription": 1
 },
 "match": {
-"Collagen": 48,
-"Zen": 22,
-"PPN": 9,
-"Meno": 7,
-"Creatine": 6,
-"Balance": 6
+"PPN": 28,
+"Collagen": 25,
+"Zen": 17,
+"Balance": 14,
+"Meno": 11,
+"Creatine": 1
 },
-"raw": 716,
-"english": 716,
-"scoped": 468,
+"raw": 1789,
+"english": 1788,
+"scoped": 1210,
 "kept": 100,
 "drops": {
-"no overlap": 130,
-"weight-loss": 95,
-"advertorial": 16,
-"men-only": 1,
-"not in range": 5,
-"kids": 1,
-"over cap": 368
+"no overlap": 282,
+"weight-loss": 253,
+"advertorial": 21,
+"men-only": 2,
+"not in range": 18,
+"kids": 2,
+"not English": 1,
+"over cap": 1110
 },
-"summary": "98 cards (23 live), mostly video (62%), led by sleep/stress (69%) and skin/hair (53%). 4 have run 60+ days (median 26 days live) and 21 launched in the last 30 days; top proof is study (31%), top offer % off (61%).",
+"summary": "96 cards (73 live), mostly image (53%), led by fertility/pregnancy (40%) and sleep/stress (29%). 43 have run 60+ days (median 50 days live) and 34 launched in the last 30 days; top proof is press (40%), top offer % off (56%).",
 "pending": false
 },
 {
@@ -3478,42 +3831,44 @@
 "site": "getwinks.com",
 "market": "NA",
 "tier": "heavy",
-"cards": 12,
-"ads": 12,
-"live": 12,
+"cards": 30,
+"ads": 30,
+"live": 11,
 "proven": 0,
-"new30": 11,
-"medianDays": 30,
+"new30": 1,
+"medianDays": 28,
 "formats": {
-"video": 10,
+"video": 28,
 "image": 2
 },
 "benefits": {
-"sleep/stress": 12,
-"energy": 4,
-"hormones/PMS": 4
+"sleep/stress": 30,
+"hormones/PMS": 12,
+"energy": 11
 },
 "proof": {
-"study": 12,
-"expert/GP": 2
+"study": 30,
+"expert/GP": 4
 },
 "offers": {
-"% off": 9,
-"gift": 8,
-"free shipping": 1
+"% off": 25,
+"gift": 23,
+"free shipping": 2,
+"subscription": 1
 },
 "match": {
-"Zen": 12
+"Zen": 30
 },
-"raw": 21,
-"english": 21,
-"scoped": 12,
-"kept": 12,
+"raw": 103,
+"english": 103,
+"scoped": 33,
+"kept": 30,
 "drops": {
 "no overlap": 1,
-"advertorial": 8
+"advertorial": 69,
+"over cap": 3
 },
-"summary": "12 cards (12 live), mostly video (83%), led by sleep/stress (100%) and energy (33%). 0 have run 60+ days (median 30 days live) and 11 launched in the last 30 days; top proof is study (100%), top offer % off (75%).",
+"summary": "30 cards (11 live), mostly video (93%), led by sleep/stress (100%) and hormones/PMS (40%). 0 have run 60+ days (median 28 days live) and 1 launched in the last 30 days; top proof is study (100%), top offer % off (83%).",
 "pending": false
 },
 {
@@ -3522,51 +3877,52 @@
 "site": "womaness.com",
 "market": "NA",
 "tier": null,
-"cards": 70,
-"ads": 77,
-"live": 5,
-"proven": 3,
-"new30": 2,
-"medianDays": 10,
+"cards": 93,
+"ads": 100,
+"live": 8,
+"proven": 8,
+"new30": 4,
+"medianDays": 26,
 "formats": {
-"video": 40,
-"image": 30
+"video": 55,
+"image": 38
 },
 "benefits": {
-"menopause": 55,
-"skin/hair": 47,
-"hormones/PMS": 23,
-"energy": 7,
-"sleep/stress": 7
+"skin/hair": 64,
+"menopause": 60,
+"hormones/PMS": 30,
+"sleep/stress": 16,
+"energy": 15,
+"performance": 1
 },
 "proof": {
-"study": 23,
-"expert/GP": 22,
-"UGC testimonial": 8,
-"before-after": 2
+"study": 30,
+"UGC testimonial": 24,
+"expert/GP": 15,
+"before-after": 3
 },
 "offers": {
-"% off": 35,
-"subscription": 21,
-"bundle": 13,
-"free shipping": 4
+"% off": 25,
+"bundle": 22,
+"subscription": 14
 },
 "match": {
-"Collagen": 39,
+"Collagen": 46,
 "Meno": 18,
-"Zen": 7,
-"Balance": 6
+"Zen": 15,
+"Balance": 14
 },
-"raw": 107,
-"english": 107,
-"scoped": 77,
-"kept": 77,
+"raw": 323,
+"english": 323,
+"scoped": 268,
+"kept": 100,
 "drops": {
-"no overlap": 28,
-"advertorial": 1,
-"men-only": 1
+"no overlap": 50,
+"advertorial": 3,
+"men-only": 2,
+"over cap": 168
 },
-"summary": "70 cards (5 live), mostly video (57%), led by menopause (79%) and skin/hair (67%). 3 have run 60+ days (median 10 days live) and 2 launched in the last 30 days; top proof is study (33%), top offer % off (50%).",
+"summary": "93 cards (8 live), mostly video (59%), led by skin/hair (69%) and menopause (65%). 8 have run 60+ days (median 26 days live) and 4 launched in the last 30 days; top proof is study (32%), top offer % off (27%).",
 "pending": false
 },
 {
@@ -3575,47 +3931,48 @@
 "site": "innosupps.com",
 "market": "NA",
 "tier": "wide",
-"cards": 48,
-"ads": 52,
-"live": 7,
+"cards": 75,
+"ads": 79,
+"live": 9,
 "proven": 0,
-"new30": 7,
-"medianDays": 13,
+"new30": 2,
+"medianDays": 6,
 "formats": {
-"image": 31,
-"video": 17
+"image": 53,
+"video": 22
 },
 "benefits": {
-"sleep/stress": 48,
-"hormones/PMS": 44,
-"energy": 39,
-"gut": 12,
-"performance": 2,
-"menopause": 1
+"sleep/stress": 74,
+"hormones/PMS": 70,
+"energy": 63,
+"gut": 33,
+"menopause": 12,
+"performance": 5
 },
 "proof": {
-"study": 41,
-"expert/GP": 19,
-"reviews": 10,
-"founder": 5,
-"UGC testimonial": 2
+"study": 64,
+"expert/GP": 25,
+"UGC testimonial": 12,
+"reviews": 12,
+"founder": 5
 },
 "offers": {
-"% off": 38,
-"bundle": 18
+"% off": 51,
+"bundle": 22
 },
 "match": {
-"Balance": 43,
-"Zen": 5
+"Balance": 64,
+"Zen": 10,
+"Creatine": 1
 },
-"raw": 82,
-"english": 82,
-"scoped": 52,
-"kept": 52,
+"raw": 141,
+"english": 141,
+"scoped": 79,
+"kept": 79,
 "drops": {
-"weight-loss": 30
+"weight-loss": 62
 },
-"summary": "48 cards (7 live), mostly image (65%), led by sleep/stress (100%) and hormones/PMS (92%). 0 have run 60+ days (median 13 days live) and 7 launched in the last 30 days; top proof is study (85%), top offer % off (79%).",
+"summary": "75 cards (9 live), mostly image (71%), led by sleep/stress (99%) and hormones/PMS (93%). 0 have run 60+ days (median 6 days live) and 2 launched in the last 30 days; top proof is study (85%), top offer % off (68%).",
 "pending": false
 },
 {
@@ -3624,20 +3981,20 @@
 "site": "trywomenli.com",
 "market": "NA",
 "tier": "wide",
-"cards": 4,
-"ads": 4,
-"live": 4,
+"cards": 8,
+"ads": 8,
+"live": 1,
 "proven": 0,
-"new30": 4,
-"medianDays": 19,
+"new30": 3,
+"medianDays": 24,
 "formats": {
-"image": 1,
+"image": 5,
 "video": 3
 },
 "benefits": {
-"gut": 4,
-"hormones/PMS": 4,
-"sleep/stress": 3,
+"hormones/PMS": 8,
+"gut": 5,
+"sleep/stress": 4,
 "energy": 1,
 "performance": 1
 },
@@ -3647,16 +4004,16 @@
 },
 "offers": {},
 "match": {
-"Balance": 4
+"Balance": 8
 },
-"raw": 54,
-"english": 54,
-"scoped": 4,
-"kept": 4,
+"raw": 145,
+"english": 145,
+"scoped": 8,
+"kept": 8,
 "drops": {
-"no overlap": 50
+"no overlap": 137
 },
-"summary": "4 cards (4 live), mostly video (75%), led by gut (100%) and hormones/PMS (100%). 0 have run 60+ days (median 19 days live) and 4 launched in the last 30 days; top proof is UGC testimonial (25%), with no offer in most ads.",
+"summary": "8 cards (1 live), mostly image (62%), led by hormones/PMS (100%) and gut (62%). 0 have run 60+ days (median 24 days live) and 3 launched in the last 30 days; top proof is UGC testimonial (12%), with no offer in most ads.",
 "pending": false
 },
 {
@@ -3665,47 +4022,49 @@
 "site": "heights.com",
 "market": "UK",
 "tier": "wide",
-"cards": 79,
-"ads": 79,
-"live": 70,
-"proven": 5,
-"new30": 67,
-"medianDays": 8,
+"cards": 97,
+"ads": 100,
+"live": 88,
+"proven": 50,
+"new30": 42,
+"medianDays": 238,
 "formats": {
-"video": 49,
-"image": 30
+"video": 34,
+"image": 63
 },
 "benefits": {
-"energy": 78,
-"sleep/stress": 54,
-"performance": 28
+"energy": 90,
+"sleep/stress": 76,
+"menopause": 5,
+"gut": 3,
+"performance": 1
 },
 "proof": {
-"study": 73,
-"expert/GP": 60,
-"UGC testimonial": 15,
-"reviews": 2,
-"before-after": 2,
-"press": 1
+"expert/GP": 67,
+"study": 57,
+"UGC testimonial": 17,
+"reviews": 16,
+"before-after": 7
 },
 "offers": {
-"gift": 2,
-"bundle": 1,
-"subscription": 1
+"bundle": 9,
+"gift": 6,
+"free shipping": 1
 },
 "match": {
 "Balance": 61,
-"Zen": 18
+"Zen": 36
 },
-"raw": 100,
-"english": 100,
-"scoped": 79,
-"kept": 79,
+"raw": 394,
+"english": 394,
+"scoped": 303,
+"kept": 100,
 "drops": {
-"no overlap": 17,
-"weight-loss": 4
+"no overlap": 87,
+"weight-loss": 4,
+"over cap": 203
 },
-"summary": "79 cards (70 live), mostly video (62%), led by energy (99%) and sleep/stress (68%). 5 have run 60+ days (median 8 days live) and 67 launched in the last 30 days; top proof is study (92%), top offer gift (3%).",
+"summary": "97 cards (88 live), mostly image (65%), led by energy (93%) and sleep/stress (78%). 50 have run 60+ days (median 238 days live) and 42 launched in the last 30 days; top proof is expert/GP (69%), top offer bundle (9%).",
 "pending": false
 },
 {
