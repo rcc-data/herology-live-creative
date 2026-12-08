@@ -6,6 +6,7 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmtN = n => (n == null || isNaN(n) ? '0' : Number(n).toLocaleString('en-IE'));
+  const eur = n => '€' + (n >= 10000 ? (n / 1000).toFixed(0) + 'k' : n >= 1000 ? (n / 1000).toFixed(1) + 'k' : Math.round(n || 0));
   const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
   const BATCH = 48;
   const PRODUCTS = ['Balance', 'PPN', 'Meno', 'Zen', 'Collagen', 'Inositol', 'Creatine', "Men's Prenatal"];
@@ -39,7 +40,7 @@
     const [a, b] = await Promise.all([fetch('data/ads.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('ads.json HTTP ' + r.status); return r.json(); }),
       fetch('data/brands.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('brands.json HTTP ' + r.status); return r.json(); })]);
     const F = a.fields;
-    S.meta = { built: a.built, today: a.today, pending: a.pending || [], gaps: a.gaps || [], gapsBy: a.gapsByMarket || {}, memberHooks: a.memberHooks || {},
+    S.meta = { built: a.built, today: a.today, pending: a.pending || [], gaps: a.gaps || [], gapsBy: a.gapsByMarket || {}, memberHooks: a.memberHooks || {}, hgi: a.hgInsights || null,
       markets: a.markets || { IE: 'Ireland' } };
     MK_ORDER = Object.keys(S.meta.markets);
     S.cards = a.cards.map(row => { const o = {}; F.forEach((k, i) => (o[k] = row[i])); return prep(o); });
@@ -83,7 +84,7 @@
   function filtered(base, F = S.f, skip) { const t = terms(); return base.filter(c => qMatch(c, t) && fMatch(c, F, skip)); }
   function sorted(arr) {
     const s = S.sort;
-    const k = s === 'proven' ? c => -(c.proven || 0) : s === 'longest' ? c => -(c.days || 0) : c => -(Date.parse(c.start || 0) || 0);
+    const k = s === 'revenue' ? c => -((c.ht && c.ht.rev) || 0) : s === 'proven' ? c => -(c.proven || 0) : s === 'longest' ? c => -(c.days || 0) : c => -(Date.parse(c.start || 0) || 0);
     return arr.slice().sort((a, b) => k(a) - k(b) || (b.proven || 0) - (a.proven || 0));
   }
   function fToQS() {
@@ -170,7 +171,8 @@
       <div class="cd-cb">
         <div class="t"><span class="b ${c.hg ? 'hg' : ''}" title="${esc(c.mkt)}">${LG(c.brand, 18)}${esc(c.brand)}</span><span>${fmtN(c.days)}d${c.status === 'active' ? ' · live' : ''}</span></div>
         ${small ? '' : `<p class="h">${esc(hl)}</p>`}
-        ${small ? '' : `<div class="cd-pills">${c.match && c.match !== 'none' ? `<span class="cd-pill m">${esc(c.match)}</span>` : ''}${(c.vf || []).slice(0, 1).map(x => `<span class="cd-pill t">${esc(x)}</span>`).join('')}${(c.benefit || []).filter(x => x !== 'other').slice(0, 1).map(x => `<span class="cd-pill">${esc(x)}</span>`).join('')}${n}</div>`}
+        ${c.ht && c.ht.spend ? `<div class="cd-res"><b>${eur(c.ht.rev)}</b> revenue · ${fmtN(Math.round(c.ht.purch))} purchases · ${c.ht.roas != null ? c.ht.roas.toFixed(2) : '–'} ROAS</div>` : ''}
+        ${small ? '' : `<div class="cd-pills">${c.match && c.match !== 'none' ? `<span class="cd-pill m">${esc(c.match)}</span>` : ''}${(c.vf || []).slice(0, 1).map(x => `<span class="cd-pill t">${esc(x)}</span>`).join('')}${c.ht ? `<span class="cd-pill a">${esc(c.ht.angle)}</span>` : (c.benefit || []).filter(x => x !== 'other').slice(0, 1).map(x => `<span class="cd-pill">${esc(x)}</span>`).join('')}${n}</div>`}
       </div></article>`;
   }
   let IO = null, MORE = null, G = null;
@@ -254,11 +256,12 @@
 
   // ------------------------------------------------------------ Discover
   function bar(host, base, opts = {}) {
+    if (!opts.revSort && S.sort === 'revenue') S.sort = 'newest';
     const fc = FKEYS.reduce((n, k) => n + S.f[k].size, 0);
     host.innerHTML = `<div class="cd-bar">
       <label class="cd-search">${ICON.search}<input id="cd-q" type="search" placeholder="Search hooks, copy, brands, ingredients" value="${esc(S.q)}" aria-label="Search ads"></label>
       <button class="cd-btn" id="cd-fbtn" aria-expanded="false">${ICON.filter} Filters${fc ? ' · ' + fc : ''}</button>
-      <select class="cd-sel" id="cd-sort" aria-label="Sort"><option value="newest">Newest</option><option value="proven">Proven score</option><option value="longest">Longest running</option></select>
+      <select class="cd-sel" id="cd-sort" aria-label="Sort">${opts.revSort ? '<option value="revenue">Revenue (all time)</option>' : ''}<option value="newest">Newest</option><option value="proven">Proven score</option><option value="longest">Longest running</option></select>
       <span class="cd-count" id="cd-count"></span></div>
       <div class="cd-row2">${opts.hgToggle ? `<label class="cd-sw"><input type="checkbox" id="cd-inchg" ${S.incHg ? 'checked' : ''}><span></span>Include Herology</label>` : ''}<label class="cd-sw"><input type="checkbox" id="cd-auto" ${S.auto ? 'checked' : ''}><span></span>Autoplay videos</label>
       <div class="cd-vfq" id="cd-vfq" role="group" aria-label="Benefit"></div></div>
@@ -297,9 +300,28 @@
     bar($('#cd-db'), S.incHg ? S.cards : S.cards.filter(c => !c.hg), { hgToggle: true });
   }
   function vHerology(m) {
-    const hg = S.cards.filter(c => c.hg);
-    m.innerHTML = `<div class="cd-h"><div><h2>Herology</h2><p>Herology's own ads with spend from the Creative Hub (${fmtN(hg.length)} cards), with the same hooks, tags and Motion-style filters as the market. Compare against the market in Herology vs market.</p></div></div><div id="cd-db"></div>`;
-    bar($('#cd-db'), hg, { skip: 'brand' });
+    const all = S.cards.filter(c => c.hg);
+    const I = S.meta.hgi;
+    const th = I && S.hgTheme != null ? I.themes[S.hgTheme] : null;
+    const ids = th ? new Set(th.ids) : null;
+    const hg = ids ? all.filter(c => ids.has(c.id)) : all;
+    if (!m.dataset.hgsort && S.sort === 'newest') { S.sort = 'revenue'; m.dataset.hgsort = '1'; }
+    const tbl = (name, rows) => `<section class="cd-panel cd-hgt"><h3>${esc(name)}</h3><table><thead><tr><th></th><th>Revenue</th><th>Purchases</th><th>ROAS</th><th>Ads</th></tr></thead><tbody>${rows.map(r => `<tr${r.roas >= (I.totals.roas + 0.2) ? ' class="hi"' : r.roas < I.totals.roas - 0.5 ? ' class="lo"' : ''}><td>${esc(r.name)}</td><td>${eur(r.rev)}</td><td>${fmtN(r.purch)}</td><td>${r.roas.toFixed(2)}</td><td>${fmtN(r.concepts)}</td></tr>`).join('')}</tbody></table></section>`;
+    const ins = I ? `<section class="cd-hgi">
+      <div class="cd-hgi-h"><h3 class="disp">What has worked</h3><p>${esc(I.window)}. ${fmtN(I.totals.concepts)} ads with results: <b>${eur(I.totals.rev)}</b> revenue, <b>${fmtN(I.totals.purch)}</b> purchases, <b>${I.totals.roas.toFixed(2)}</b> ROAS. Ranked by revenue and purchases, ROAS second.</p></div>
+      ${I.themes.map((t, i) => `<article class="cd-gap cd-th${S.hgTheme === i ? ' on' : ''}"><div class="gh"><span class="rk">${i + 1}</span><h3>${esc(t.title)}</h3><span class="cd-pill m">${esc(t.dim)}</span></div>
+        <div class="cd-thm"><span><b>${eur(t.rev)}</b> revenue</span><span><b>${fmtN(t.purch)}</b> purchases</span><span><b>${t.roas.toFixed(2)}</b> ROAS</span><span><b>${fmtN(t.concepts)}</b> ads</span><span>${eur(t.revPer)} per ad</span></div>
+        <p class="why">${esc(t.why)}</p><div class="cd-next"><b>Build next</b><ul>${t.next.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+        ${strip(t.examples.map(id => S.byId[id]).filter(Boolean), 'hgth' + i)}
+        <button class="cd-btn" data-hgth="${i}">${S.hgTheme === i ? 'Show all Herology ads' : `Show all ${fmtN(t.ids.length)} ads in this theme`}</button></article>`).join('')}
+      <section class="cd-panel cd-less"><h3>Do less of</h3><p class="sub">Lowest returns per ad; fine as support, not worth new builds.</p>${I.doLess.map(d => `<div class="cd-lr"><span>${esc(d.name)}</span><span>${eur(d.rev)} from ${fmtN(d.concepts)} ads · ${d.roas.toFixed(2)} ROAS</span></div>`).join('')}</section>
+      <details class="cd-hgd"><summary>Results by tag</summary><div class="cd-hgts">${Object.entries(I.tables).map(([k, v]) => tbl(k, v)).join('')}</div><p class="sub">${I.notes.map(esc).join(' ')}</p></details>
+    </section>` : '';
+    m.innerHTML = `<div class="cd-h"><div><h2>Herology</h2><p>Herology's own ads (${fmtN(all.length)} cards), tagged by angle, hook type, who's on camera and style, with all-time revenue, purchases and ROAS from Meta. Sort by revenue to see the winners; compare against the market in Herology vs market.</p></div></div>${ins}
+      ${th ? `<div class="cd-note"><b>Showing theme: ${esc(th.title)}</b> (${fmtN(hg.length)} cards). <button class="cd-chip" data-hgth="${S.hgTheme}">Show all <i>✕</i></button></div>` : ''}<div id="cd-db"></div>`;
+    $$('[data-hgth]', m).forEach(b => b.addEventListener('click', () => { const i = +b.dataset.hgth; S.hgTheme = S.hgTheme === i ? null : i; vHerology(m); const db = $('#cd-db'); if (S.hgTheme != null && db) db.scrollIntoView({ behavior: 'smooth' }); }));
+    watchImgs(m);
+    bar($('#cd-db'), hg, { skip: 'brand', revSort: true });
   }
 
   // ------------------------------------------------------------ filters drawer

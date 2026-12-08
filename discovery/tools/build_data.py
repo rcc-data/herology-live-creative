@@ -794,3 +794,8 @@ print(f"cards {len(out)}  ads {len(ads)}  media jobs {len(jobs_u)}  video ads {l
 if SHOW_DOUBTFUL:
     json.dump(doubt, open("/tmp/cd_doubt.json", "w"), ensure_ascii=False, indent=0)
     print(f"doubtful language: {len(doubt)} -> /tmp/cd_doubt.json")
+
+# ---------------------------------------------------------------- Herology tab tags + winning themes (7 Dec 2026)
+if os.path.exists(os.path.join(D, "raw", "herology_meta_alltime.json")):
+    import runpy
+    runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "herology_tags.py"))

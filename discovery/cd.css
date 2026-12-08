@@ -342,3 +342,30 @@
   .cd .cd-bens .br{grid-template-columns:minmax(0,1fr);gap:4px}
   .cd .cd-hkg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cd .cd-hk .tx{font-size:14px}
 }
+/* Herology tab: results + winning themes (7 Dec 2026) */
+.cd .cd-res{font-size:12px;color:var(--ink-muted);margin:4px 0 2px}
+.cd .cd-res b{color:var(--gold);font-weight:600}
+.cd .cd-pill.a{border-color:var(--gold);color:var(--ink)}
+.cd .cd-hgi{margin:0 0 22px}
+.cd .cd-hgi-h h3{font-size:22px;margin:0}
+.cd .cd-hgi-h p{color:var(--ink-muted);font-size:13px;margin:4px 0 14px}
+.cd .cd-hgi-h p b{color:var(--ink)}
+.cd .cd-th.on{border-color:var(--gold)}
+.cd .cd-thm{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-muted);margin:6px 0 2px}
+.cd .cd-thm b{color:var(--ink);font-size:15px}
+.cd .cd-next{font-size:13px;margin:0 0 10px}
+.cd .cd-next b{display:block;margin-bottom:2px}
+.cd .cd-next ul{margin:0;padding-left:18px;color:var(--ink-soft)}
+.cd .cd-next li{margin:2px 0}
+.cd .cd-th .cd-btn{margin-top:10px}
+.cd .cd-less .cd-lr{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-top:1px solid var(--line)}
+.cd .cd-less .cd-lr span:last-child{color:var(--ink-muted)}
+.cd .cd-hgd{margin-top:12px}
+.cd .cd-hgd summary{cursor:pointer;font-weight:600;padding:8px 0}
+.cd .cd-hgts{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
+.cd .cd-hgt table{width:100%;border-collapse:collapse;font-size:12.5px}
+.cd .cd-hgt th{text-align:right;color:var(--ink-muted);font-weight:500;padding:4px 6px}
+.cd .cd-hgt td{text-align:right;padding:4px 6px;border-top:1px solid var(--line)}
+.cd .cd-hgt td:first-child,.cd .cd-hgt th:first-child{text-align:left}
+.cd .cd-hgt tr.hi td:first-child{color:var(--gold)}
+.cd .cd-hgt tr.lo td{color:var(--ink-muted)}
