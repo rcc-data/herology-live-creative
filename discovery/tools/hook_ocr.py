@@ -25,8 +25,11 @@ def ocr(img):
                 ImageOps.grayscale(big)]
     toks = {}
     for v in variants:
-        r = subprocess.run(["tesseract", "stdin", "stdout", "--psm", "11", "-l", "eng", "tsv"], input=_jpeg(v),
-                           capture_output=True, timeout=120)
+        try:
+            r = subprocess.run(["tesseract", "stdin", "stdout", "--psm", "11", "-l", "eng", "tsv"], input=_jpeg(v),
+                               capture_output=True, timeout=90, env=dict(os.environ, OMP_THREAD_LIMIT="1"))
+        except subprocess.TimeoutExpired:
+            continue
         for ln in r.stdout.decode("utf-8", "ignore").splitlines()[1:]:
             p = ln.split("\t")
             if len(p) < 12:
@@ -127,7 +130,7 @@ def do(item):
     try:
         fr = frames(path, len(labs))
     except Exception:
-        return name, meta, None, None
+        return name, None, None, None
     hook_lines, all_lines = [], []
     for lab, im in zip(labs, fr):
         ls = ocr(im)
@@ -154,7 +157,7 @@ todo = [it for it in items if not all(i in res for i in it[1]["ids"])]
 print("sheets", len(items), "todo", len(todo), flush=True)
 with cf.ThreadPoolExecutor(os.cpu_count() or 4) as ex:
     for n, (name, meta, h, o) in enumerate(ex.map(do, todo), 1):
-        if h is None and o is None and meta is None:
+        if meta is None:
             continue
         v = {"h": h[:300] if h else None, "o": o[:600] if o else None, "k": "text" if h else "visual", "f": fmt(h), "src": "ocr"}
         for i in meta["ids"]:

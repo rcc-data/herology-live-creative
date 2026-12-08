@@ -34,6 +34,7 @@ jobs:
           PARTS: "8"
         run: python3 -u discovery/tools/hook_ocr.py sheets hooks_ocr_p${{ matrix.part }}.json
       - name: Push result
+        if: always()
         run: |
           B="cd-hooks/ocr-${{ inputs.run }}-p${{ matrix.part }}"
           mkdir out && cp hooks_ocr_p${{ matrix.part }}.json out/ && cd out && git init -q -b "$B" && git add -A \
