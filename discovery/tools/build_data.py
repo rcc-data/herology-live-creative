@@ -492,8 +492,11 @@ for gi, grp in enumerate(copy_groups):
     cards += mine
 
 
+MEDIA_V = "?v=" + TODAY.strftime("%Y%m%d")  # cache-buster: stale browser cache entries for r2.dev URLs hang (7 Dec 2026)
+
+
 def media_url(a, key, fallback):
-    return (R2 + key) if key in done else fallback
+    return (R2 + key + MEDIA_V) if key in done else fallback
 
 
 jobs = []
